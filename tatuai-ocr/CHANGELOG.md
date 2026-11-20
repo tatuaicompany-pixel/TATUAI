@@ -1,5 +1,14 @@
 # Changelog
 
+## 5.6.0 — 2026-11-20
+
+Métricas no canto da tela, nos dois modos.
+
+- **Visual**: cartão translúcido no canto superior direito da câmera com latência da última leitura, latência média, precisão estimada (confiança do motor de OCR, 0–100) e número de leituras da sessão (últimas 50). `camera_ocr` passa a gravar `latency_ms` na avaliação.
+- **Auditivo**: cartão no canto superior direito com latência do Whisper (última e mediana da última hora), confiança média da revisão das legendas e trechos (total e % incertos), atualizado a cada 2 s pelo novo `GET /api/v1/whisper/metrics` do Tatu_Whisper (só números agregados, sem texto das aulas; sem login, servidor só em 127.0.0.1).
+- "Precisão" é uma estimativa (confiança do motor / da revisão): acurácia de verdade exige o texto correto para comparar.
+- Testes: `tests/test_launcher_metrics.py`; no Tatu_Whisper, `backend/tests/test_metrics.py`.
+
 ## 5.5.2 — 2026-11-19
 
 Preparado para rodar em qualquer Windows 10/11 x64 (repositório + instalador + zip de Release).

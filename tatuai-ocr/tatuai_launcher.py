@@ -171,6 +171,69 @@ def draw_icon(img, center, size, kind, color):
     return Image.composite(Image.new("RGB", (w, h), _rgb(color)), img, mask)
 
 
+_FONT_CACHE: dict = {}
+
+
+def _pil_font(size: int, bold: bool = False):
+    """Segoe UI do Windows para o texto desenhado em imagens (cartão de métricas sobre o vídeo)."""
+    from PIL import ImageFont
+
+    key = (size, bold)
+    if key not in _FONT_CACHE:
+        fonts = Path(os.environ.get("WINDIR", r"C:\Windows")) / "Fonts"
+        for name in (("seguisb.ttf", "segoeuib.ttf") if bold else ("segoeui.ttf",)):
+            try:
+                _FONT_CACHE[key] = ImageFont.truetype(str(fonts / name), size)
+                break
+            except OSError:
+                continue
+        else:
+            _FONT_CACHE[key] = ImageFont.load_default()
+    return _FONT_CACHE[key]
+
+
+def fmt_seconds(ms) -> str:
+    """1234.5 -> '1,2 s' (vírgula decimal, como no resto da interface)."""
+    if ms is None:
+        return "—"
+    return f"{ms / 1000:.1f} s".replace(".", ",") if ms >= 100 else f"{ms:.0f} ms"
+
+
+def fmt_percent(value) -> str:
+    """0.97 ou 97 -> '97%'."""
+    if value is None:
+        return "—"
+    value = float(value)
+    return f"{value * 100 if value <= 1 else value:.0f}%"
+
+
+def draw_metrics_chip(img, title: str, rows: list, margin: int = 14):
+    """Cartão branco translúcido no canto superior direito de uma imagem PIL: título + linhas (rótulo, valor)."""
+    from PIL import Image, ImageDraw
+
+    title_font, label_font, value_font = _pil_font(15, True), _pil_font(14), _pil_font(15, True)
+    line = 25
+    probe = ImageDraw.Draw(img)
+    label_w = max((probe.textlength(label, font=label_font) for label, _ in rows), default=0)
+    value_w = max((probe.textlength(value, font=value_font) for _, value in rows), default=0)
+    width = int(max(label_w + 18 + value_w, probe.textlength(title, font=title_font)) + 32)
+    height = 40 + line * len(rows) + 8
+    x1 = img.width - margin - width
+    y1 = margin
+    base = img.convert("RGBA")
+    layer = Image.new("RGBA", base.size, (0, 0, 0, 0))
+    draw = ImageDraw.Draw(layer)
+    draw.rounded_rectangle((x1, y1, x1 + width, y1 + height), radius=14, fill=(255, 255, 255, 226),
+                           outline=(*_rgb(BLUE), 70), width=1)
+    draw.text((x1 + 16, y1 + 10), title, font=title_font, fill=(*_rgb(BLUE_DARK), 255))
+    for index, (label, value) in enumerate(rows):
+        y = y1 + 40 + line * index
+        draw.text((x1 + 16, y), label, font=label_font, fill=(*_rgb(MUTED), 255))
+        vw = draw.textlength(value, font=value_font)
+        draw.text((x1 + width - 16 - vw, y - 1), value, font=value_font, fill=(*_rgb(FG), 255))
+    return Image.alpha_composite(base, layer).convert("RGB")
+
+
 def paint_circle(img, center, radius, fill):
     """Círculo antisserrilhado pintado por cima de img (PIL)."""
     from PIL import Image
@@ -836,6 +899,12 @@ class Launcher:
         self.video.pack(anchor="n")
         self._video_text = None
         self._frame_mask = None
+        # Métricas do canto do vídeo (modo visual): últimas 50 leituras desta sessão.
+        from collections import deque
+
+        self._lat_hist: deque = deque(maxlen=50)
+        self._conf_hist: deque = deque(maxlen=50)
+        self._placeholder_base = None
 
         # Pastas por matéria (captures\Biologia, captures\Química...): blocos grandes que abrem no Explorer.
         folder_head = tk.Frame(left, bg=BG)
@@ -943,9 +1012,24 @@ class Launcher:
         tk.Label(inner, text="Legendas ao vivo", font=(FONT, 22, "bold"), fg=FG, bg=PANEL, anchor="w").pack(fill="x")
         tk.Label(inner, text="O Tatu_Whisper transcreve a aula pelo microfone e mostra as legendas numa barra lateral "
                              "do EduTrack, no navegador. Fechar o TATUAI encerra as legendas.",
-                 font=(FONT, 10), fg=MUTED, bg=PANEL, anchor="w", justify="left", wraplength=760).pack(fill="x")
+                 font=(FONT, 10), fg=MUTED, bg=PANEL, anchor="w", justify="left", wraplength=500).pack(fill="x")
         self.hearing_status = tk.Label(inner, font=(FONT, 13, "bold"), fg=BLUE_DARK, bg=PANEL, anchor="w",
-                                       justify="left", wraplength=760)
+                                       justify="left", wraplength=500)
+        # Canto superior direito: métricas das legendas (do /api/v1/whisper/metrics, a cada 2 s).
+        panel = RoundPanel(inner, fill=SOFT, radius=18, pad=14, width=300, height=200)
+        panel.place(relx=1.0, x=0, y=0, anchor="ne")
+        tk.Label(panel.inner, text="Métricas das legendas", font=(FONT, 10, "bold"), fg=BLUE_DARK, bg=SOFT,
+                 anchor="w").grid(row=0, column=0, columnspan=2, sticky="w", pady=(0, 4))
+        self.hearing_metric_values = {}
+        for row, name in enumerate(("Latência (última)", "Latência mediana", "Confiança da revisão", "Trechos",
+                                    "Trechos incertos"), 1):
+            tk.Label(panel.inner, text=name, font=(FONT, 9), fg=MUTED, bg=SOFT, anchor="w").grid(
+                row=row, column=0, sticky="w")
+            value = tk.Label(panel.inner, text="—", font=(FONT, 10, "bold"), fg=FG, bg=SOFT, anchor="e")
+            value.grid(row=row, column=1, sticky="e", padx=(12, 0))
+            self.hearing_metric_values[name] = value
+        panel.inner.grid_columnconfigure(1, weight=1)
+        self._metrics_busy = False
         self.hearing_status.pack(fill="x", pady=(18, 8))
         self.hearing_checks = tk.Frame(inner, bg=PANEL)
         self.hearing_checks.pack(fill="x")
@@ -958,6 +1042,39 @@ class Launcher:
         self.hearing_stop = Rounded(buttons, text="Encerrar legendas", command=self._stop_captions, fill=SOFT,
                                     fg=RED, font=(FONT, 11, "bold"), height=46, padx=22)
         self._hearing_buttons(())
+
+    def _refresh_hearing_metrics(self) -> None:
+        """No modo auditivo, busca as métricas do Tatu_Whisper a cada 2 s (numa thread: a UI não espera a rede)."""
+        if self.mode == "hearing" and not self._metrics_busy:
+            self._metrics_busy = True
+
+            def fetch():
+                import json
+
+                data = None
+                try:
+                    with urllib.request.urlopen("http://127.0.0.1:8000/api/v1/whisper/metrics", timeout=1.5) as r:
+                        data = json.loads(r.read().decode("utf-8"))
+                except Exception:
+                    pass
+                self.ui_calls.put(lambda: self._apply_hearing_metrics(data))
+
+            threading.Thread(target=fetch, daemon=True).start()
+        self.root.after(2000, self._refresh_hearing_metrics)
+
+    def _apply_hearing_metrics(self, data) -> None:
+        self._metrics_busy = False
+        values = self.hearing_metric_values
+        if not data:
+            for label in values.values():
+                label.configure(text="—")
+            return
+        segments, uncertain = int(data.get("segments") or 0), int(data.get("uncertain") or 0)
+        values["Latência (última)"].configure(text=fmt_seconds(data.get("last_stt_ms")))
+        values["Latência mediana"].configure(text=fmt_seconds((data.get("stt_ms") or {}).get("p50")))
+        values["Confiança da revisão"].configure(text=fmt_percent(data.get("confidence_mean")))
+        values["Trechos"].configure(text=str(segments))
+        values["Trechos incertos"].configure(text=f"{round(100 * uncertain / segments)}%" if segments else "—")
 
     def _hearing_buttons(self, names) -> None:
         for name in ("open", "retry", "stop"):
@@ -1214,13 +1331,14 @@ class Launcher:
         from PIL import ImageTk
 
         self.video.delete("all")
-        if getattr(self, "_placeholder_img", None) is None:
+        if self._placeholder_base is None:
             # Fundo em degradê azul-claro → branco, com um círculo de "lente" no centro.
             img = render_card(PREVIEW_W, PREVIEW_H, 26, SOFT, BG, 0, (SOFT, "#f8fbff"))
             img = paint_circle(img, (PREVIEW_W // 2, PREVIEW_H // 2 - 18), 34, "#d6e6fd")
             img = paint_circle(img, (PREVIEW_W // 2, PREVIEW_H // 2 - 18), 22, PANEL)
             img = paint_circle(img, (PREVIEW_W // 2, PREVIEW_H // 2 - 18), 11, BLUE)
-            self._placeholder_img = ImageTk.PhotoImage(img)
+            self._placeholder_base = img
+        self._placeholder_img = ImageTk.PhotoImage(self._with_metrics(self._placeholder_base))
         self.video.create_image(0, 0, anchor="nw", image=self._placeholder_img)
         self.video.create_text(PREVIEW_W / 2, PREVIEW_H / 2 + 38, text=text, font=(FONT, 12, "bold"), fill=MUTED)
         self._video_text = text
@@ -1238,6 +1356,28 @@ class Launcher:
             self._frame_mask = big.resize((PREVIEW_W, PREVIEW_H), Image.LANCZOS)
             self._frame_bg = Image.new("RGB", (PREVIEW_W, PREVIEW_H), BG)
         return Image.composite(Image.fromarray(frame), self._frame_bg, self._frame_mask)
+
+    def _visual_metrics_rows(self) -> list:
+        lat, conf = self._lat_hist, self._conf_hist
+        return [
+            ("Latência (última)", fmt_seconds(lat[-1] if lat else None)),
+            ("Latência média", fmt_seconds(sum(lat) / len(lat) if lat else None)),
+            ("Precisão estimada", fmt_percent(conf[-1] if conf else None)),
+            ("Leituras", str(len(lat))),
+        ]
+
+    def _with_metrics(self, img):
+        """Cartão de métricas no canto superior direito do vídeo (ou do quadro de câmera desligada)."""
+        return draw_metrics_chip(img, "Métricas da leitura", self._visual_metrics_rows())
+
+    def _record_metrics(self, evaluation: dict, has_text: bool) -> None:
+        latency = evaluation.get("latency_ms")
+        if latency is not None:
+            self._lat_hist.append(float(latency))
+        # Confiança do motor de OCR (0-100): estimativa de acerto; só faz sentido quando algo foi lido.
+        confidence = (evaluation.get("text") or {}).get("engine_confidence")
+        if has_text and confidence is not None:
+            self._conf_hist.append(float(confidence))
 
     def show_off(self) -> None:
         self._photo = None
@@ -1257,6 +1397,7 @@ class Launcher:
             self.badge.set(text="FALHA NA LEITURA", fill=RED)
             self.badge_detail.configure(text=status)
             return
+        self._record_metrics(evaluation, bool(text.strip()))
         if not text.strip():
             self.badge.set(text="NENHUM TEXTO LIDO", fill=AMBER)
             self.badge_detail.configure(text="O quadro tinha texto, mas nada foi reconhecido. Aproxime ou melhore a luz.")
@@ -1283,7 +1424,7 @@ class Launcher:
             if frame is not None:
                 from PIL import ImageTk
 
-                photo = ImageTk.PhotoImage(self._rounded_frame(frame))
+                photo = ImageTk.PhotoImage(self._with_metrics(self._rounded_frame(frame)))
                 if self._video_text is not None or self._photo is None:
                     self.video.delete("all")
                     self._video_text = None
@@ -1422,6 +1563,7 @@ class Launcher:
         self.root.after(40, self._refresh)
         self.root.after(50, self._refresh_voice)
         self.root.after(60, self._refresh_folders)
+        self.root.after(500, self._refresh_hearing_metrics)
         self.root.mainloop()
 
 

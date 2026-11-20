@@ -162,6 +162,8 @@ class CameraOCR:
 
             evaluation = evaluate_report(report, precheck, forced)
             evaluation["text_presence"] = text_info
+            # Métricas do canto da tela (launcher): tempo da leitura e confiança do motor.
+            evaluation["latency_ms"] = round(float(report.actual_latency_ms or 0.0), 1)
             evaluation["interruptions"] = camera_events + evaluation["interruptions"]
             evaluation["comparison"] = compare_texts(self.last_text, report.text or "")
             # Matéria escolar antes de tudo: decide a pasta da captura (captures\Biologia\...).

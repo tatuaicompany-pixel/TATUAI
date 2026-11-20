@@ -53,6 +53,34 @@ def health():
     return {"status": "ok", "module": "tatu_whisper", "version": VERSION}
 
 
+def metrics_snapshot(reg: Registry, window_s: float = 3600.0) -> dict:
+    """Só números agregados (sem texto, sem áudio, sem usuário): latência da transcrição e confiança da revisão."""
+    stages = telemetry.summary(time.time() - window_s)
+    sessions = list(reg.sessions.values())
+    segs = [s for sess in sessions for s in sess.segments]
+    reviewed = [s for s in segs if s.review in ("corrected", "unchanged", "uncertain")]
+    confs = [s.confidence for s in reviewed if s.confidence is not None]
+    newest = max(sessions, key=lambda s: s.updated_at, default=None)
+    last = newest.stt.get("last_latency_s") if newest else None
+    return {
+        "stt_ms": stages.get("groq_stt", {"n": 0}),      # chamada ao Whisper (Groq)
+        "chunk_ms": stages.get("chunk", {"n": 0}),        # tempo total no servidor por bloco de áudio
+        "last_stt_ms": round(last * 1000, 1) if last else None,
+        "segments": len(segs), "reviewed": len(reviewed),
+        "uncertain": sum(s.review == "uncertain" for s in segs),
+        "confidence_mean": round(sum(confs) / len(confs), 3) if confs else None,
+        "active_sessions": sum(s.status == "active" for s in sessions),
+        "at": time.time(),
+    }
+
+
+@router.get("/metrics")
+def metrics():
+    # Sem login de propósito: o EduTrack só escuta em 127.0.0.1 e aqui não sai nenhum conteúdo das aulas.
+    # Usado pelo canto de métricas do TATUAI (modo auditivo).
+    return metrics_snapshot(registry)
+
+
 def _status() -> dict:
     key, source = api_key()
     conn = dict(groq.connection)
