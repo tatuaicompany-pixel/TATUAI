@@ -119,7 +119,10 @@ if (Test-Path (Join-Path $LensModels "PP-OCRv5_mobile_det\inference.onnx")) {
 
 # Runtime do Visual C++ junto do torch: roda em PCs sem o Redistributable instalado.
 $vcArgs = @()
-foreach ($dll in "vcruntime140.dll", "vcruntime140_1.dll", "msvcp140.dll", "msvcp140_1.dll", "vcomp140.dll") {
+# Lista completa do VC++ 2015-2022: o torch_cpu.dll do torch 2.15 importa vcruntime140_threads.dll, que falta num
+# Windows limpo (achado no teste do Windows Sandbox: "Error loading torch\lib\shm.dll or one of its dependencies").
+foreach ($dll in "vcruntime140.dll", "vcruntime140_1.dll", "vcruntime140_threads.dll", "msvcp140.dll", "msvcp140_1.dll",
+                 "msvcp140_2.dll", "msvcp140_atomic_wait.dll", "msvcp140_codecvt_ids.dll", "concrt140.dll", "vcomp140.dll") {
     $src = Join-Path $env:WINDIR "System32\$dll"
     if (Test-Path $src) {
         $vcArgs += "--add-binary", "$src;.", "--add-binary", "$src;torch\lib"
