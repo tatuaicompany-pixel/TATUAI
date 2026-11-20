@@ -1,5 +1,15 @@
 # Changelog
 
+## 5.5.2 — 2026-11-19
+
+Preparado para rodar em qualquer Windows 10/11 x64 (repositório + instalador + zip de Release).
+
+- `build-exe.ps1` sem caminhos desta máquina: acha a pasta com `LENS NEXT(vfinal)` subindo pelas pastas, acha o Python 3.12 (LocalAppData, Program Files ou `py -3.12`), reinstala dependências que faltem e usa as versões exatas do build testado (`requirements-build.lock.txt`, torch 2.15.0 CPU). `-InstallModels` baixa os pesos PP-OCRv5 do HuggingFace (SHA256 conferido).
+- Corrigido para PCs novos: no PowerShell 5.1, um `import` que falha com stderr redirecionado e `$ErrorActionPreference = "Stop"` interrompia o script (`Invoke-Quiet`).
+- `TatuaiOCR.exe --modo visual|auditivo` abre direto num modo.
+- `scripts/gerar-release.ps1`: zip do executável para o GitHub Releases, sem a pasta `data` (capturas e histórico), com `.sha256`.
+- Fora deste projeto (pasta `publicar` da área de trabalho): `exportar-repo.ps1` monta o repositório único (tatuai-ocr, LENS NEXT, EduTrack, Tatu_Whisper) sem segredos nem dados pessoais e faz um commit local; `raiz\instalar.ps1` instala tudo num Windows novo; `sandbox\` testa o zip num Windows limpo sem rede.
+
 ## 5.5.1 — 2026-11-19
 
 Leitura em voz alta **sem ElevenLabs**: vozes do próprio Windows, offline e sem custo (`ocr_engine/tts/windows_voice.py`).
