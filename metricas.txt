@@ -1,0 +1,94 @@
+MÉTRICAS DO TATUAI
+
+Este arquivo reúne as métricas dos dois modos do TATUAI, medidas em 20 de novembro de 2026. O modo visual foi medido com o uso real da câmera. O modo auditivo foi medido com um teste de verdade, usando áudios de aula com o texto correto de cada um, o que permite calcular a acurácia real das legendas.
+
+
+PARTE 1. MODO VISUAL (câmera que lê textos)
+
+De onde vêm os números
+
+Os números vêm das 119 leituras que a câmera fez num computador, gravadas pelo próprio programa a cada leitura. São leituras do uso real, como placas, a foto de um currículo e páginas lidas de longe, e não um teste controlado. Em 114 dessas leituras o programa reconheceu algum texto.
+
+Quanto tempo cada leitura leva
+
+Em média, cada leitura levou 9,5 segundos, do momento em que a câmera captura a imagem até o texto aparecer na tela. A mediana foi de 9,2 segundos. A leitura mais rápida levou 1,2 segundo e a mais lenta, 62 segundos. A meta do programa é ler em menos de 1,7 segundo, e 102 das 119 leituras, ou 86%, ficaram acima disso.
+
+Quase todo esse tempo, em média 8,1 segundos, é gasto numa única etapa: o reconhecimento das letras pelo motor de leitura PP-OCRv5. As outras etapas somam menos de 1 segundo. A detecção de letra de mão leva 0,36 segundo, o detector que procura texto antes da captura leva 0,30 segundo, a análise de qualidade da imagem leva 0,14 segundo, o preparo da página leva 0,09 segundo e carregar a imagem leva 0,03 segundo.
+
+Quão certo o programa acha que acertou
+
+No modo visual, o programa não tem como saber com certeza se acertou cada palavra, porque para isso precisaria do texto correto para comparar. O que ele tem é uma estimativa de confiança dada pelo próprio motor de leitura. Em média, essa precisão estimada foi de 76%, com mediana de 78%. Nas melhores leituras chegou a quase 100% e nas piores ficou em 6%. A confiança calibrada, que corrige essa estimativa, ficou em média em 73%.
+
+A nota final de qualidade das leituras, numa escala de 0 a 100, ficou em média em 68. As palavras lidas fazem sentido quase sempre: a nota de plausibilidade ficou em média em 94. Os caracteres que o programa não conseguiu decifrar foram poucos, 3,9% em média.
+
+Os acentos são um ponto fraco. Na maioria das leituras eles foram preservados por completo, com mediana de 100%, mas nas leituras ruins eles se perderam, o que puxou a média para 63%.
+
+Em média, cada leitura tinha 21 linhas de texto, e o programa ficou em dúvida sobre 16 delas. Isso mostra que muitas leituras foram de páginas inteiras, vistas de longe ou com pouca luz.
+
+Como estava a imagem da câmera
+
+A qualidade das imagens ficou em média em 70, numa escala de 0 a 100, e a nota de legibilidade da câmera ficou em 66. O maior problema foi a iluminação: as imagens estavam escuras, com brilho médio de 72 numa escala que vai até 255. O contraste ficou em 58. As imagens estavam retas, com inclinação de 0 grau, e sem reflexo de luz.
+
+Por causa disso, 63% das leituras receberam o veredito de duvidosa, 33% foram consideradas legíveis e 4% foram interrompidas. Pelo nível de qualidade do motor, 24% das imagens eram boas, 54% razoáveis e 23% ruins.
+
+O que foi lido
+
+Em média, cada leitura trouxe 257 caracteres, ou 48 palavras. A maior parte das leituras, 71%, estava em português. Em 28% delas o idioma não pôde ser identificado, quase sempre porque o texto era curto demais, como uma placa.
+
+Quanto às matérias escolares, 82% das leituras ficaram em Outros, porque não eram material de escola. Entre as que eram, 10% foram de Matemática, 4% de História e 4% de Biologia.
+
+O motor principal, o LENS NEXT, foi responsável por 96% das leituras. O motor reserva, o EasyOCR, só entrou em 4% dos casos, quando o principal não encontrou texto. A escrita latina foi identificada em 97% das leituras. O programa encontrou letra de mão em 5% das leituras e corrigiu uma página que estava de cabeça para baixo.
+
+
+PARTE 2. MODO AUDITIVO (legendas ao vivo)
+
+Como foi medido
+
+Foram usados os 10 áudios de aula do teste do Tatu_Whisper, com 466 segundos de fala no total, quase 8 minutos. Todos são sobre fotossíntese, e cada um tem o texto exato do que foi falado. Cada áudio foi quebrado em blocos de 14 segundos e passou pelo mesmo caminho das legendas reais: primeiro a transcrição pelo Whisper, na Groq, e depois a revisão por inteligência artificial. Ao todo foram 39 blocos de áudio.
+
+A acurácia foi medida pela taxa de erro de palavras: a porcentagem de palavras que saíram diferentes do texto correto. Quanto menor, melhor.
+
+Uma diferença em relação ao uso real: o site das legendas limpa o ruído do microfone antes de enviar o áudio, e este teste enviou o áudio ruidoso direto. Por isso, nos cenários com ruído, o resultado real tende a ser um pouco melhor que o medido aqui.
+
+Quanto tempo a legenda leva
+
+Cada bloco de 14 segundos de áudio foi transcrito em média em 0,47 segundo, com mediana de 0,44 segundo. O mais rápido levou 0,29 segundo e o mais lento, 0,85 segundo. Nove em cada dez blocos ficaram abaixo de 0,65 segundo. Ou seja, a legenda aparece menos de meio segundo depois que cada trecho de fala termina. A revisão por inteligência artificial levou em média 2 segundos por aula e roda em segundo plano, sem atrasar a legenda. Nenhuma chamada à Groq falhou.
+
+Quão certas ficaram as legendas
+
+Considerando os 10 cenários, o Whisper errou em média 10,3% das palavras, e a mediana foi de 5,5%. Depois da revisão por inteligência artificial, o erro médio caiu para 9,2%. Sem o cenário de conversa paralela, que é um caso à parte, o erro médio foi de 4,9% antes da revisão e de 4,1% depois dela. Ou seja, as legendas acertam cerca de 96 de cada 100 palavras.
+
+Os termos técnicos da aula, como fotossíntese, cloroplastos, clorofila e glicose, foram acertados em 99 de 103 ocorrências, ou 96%.
+
+A revisão por inteligência artificial corrigiu 9 dos 60 trechos de legenda e marcou 2 como incertos. Quando corrigiu algo, a confiança média dela foi de 95,9%. Nos trechos em que a legenda já estava certa, ela não mudou nada. A revisão também identificou a matéria da aula como Biologia em 9 dos 10 áudios.
+
+Resultado de cada cenário
+
+Com voz limpa, o Whisper errou 5,5% das palavras, e a revisão não mudou nada.
+
+Com barulho de ventilador, o erro também foi de 5,5%: o ruído não atrapalhou.
+
+Com ar-condicionado, o Whisper errou 6,8%, e a revisão baixou o erro para 5,5%.
+
+Com zumbido elétrico forte, o erro foi de apenas 1,4%.
+
+Com conversa paralela em português e inglês, o resultado foi ruim: 58,9% de erro, e 54,8% depois da revisão. O motivo é que o Whisper legendou também as frases das pessoas conversando ao fundo, como "minha mãe disse que vai chover", misturadas à fala do professor. A fala do professor em si foi reconhecida, inclusive 9 dos 10 termos técnicos.
+
+Com a voz distante, atenuada e com eco de sala, o erro foi de 5,5%.
+
+Com reverberação forte, de sala grande, o erro também foi de 5,5%.
+
+Com ruído intenso de ventilador, conversa, teclado e trânsito ao mesmo tempo, o Whisper errou 11,0%, e a revisão baixou o erro para 8,2%.
+
+Com fala rápida, as legendas saíram perfeitas, com 0% de erro.
+
+Com terminologia acadêmica densa, o Whisper errou 2,9%, e a revisão corrigiu tudo, chegando a 0% de erro.
+
+
+CONCLUSÕES
+
+No modo visual, o programa está lento: cerca de 9,5 segundos por leitura, quase tudo gasto no reconhecimento das letras em páginas com muitas linhas. Dá para acelerar dizendo ao programa que o texto é sempre em português e lendo as linhas em grupos. A iluminação é o que mais atrapalha a qualidade: com mais luz, a precisão e a preservação dos acentos devem melhorar bastante. Quando a imagem é boa, o programa lê bem.
+
+No modo auditivo, as legendas são rápidas e precisas: aparecem em menos de meio segundo e acertam cerca de 96% das palavras, inclusive com ruído de ventilador, ar-condicionado, eco e voz distante. A revisão por inteligência artificial ajuda nos casos mais difíceis, como ruído intenso e termos técnicos. O ponto fraco é a conversa paralela: o sistema legenda todas as vozes da sala, não só a do professor. Um microfone perto do professor, ou de lapela, resolve isso na prática.
+
+Observação: no modo visual, a precisão é uma estimativa do próprio programa, porque não existe o texto correto para comparar numa leitura ao vivo. No modo auditivo, a acurácia é real, medida contra o texto exato de cada áudio.
