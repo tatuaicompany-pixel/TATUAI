@@ -1,0 +1,2613 @@
+cer,cer_normalized,confidence,deletions,engine,engine_lines,engine_version,error,exact_match,exact_match_normalized,f1,hyp_chars,image,image_hash,image_height,image_width,insertions,language,latency_ms,load_ms,matches,precision,recall,ref_chars,ref_lines,sample_id,status,substitutions,variant,variant_geometry,wer,wer_normalized,reference,hypothesis
+0.31958762886597936,0.2903225806451613,0.8244,21,ppocr-current,8,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.7630057803468209,76,IMG_0001.JPG.jpeg,34cd9832b4013738349c43b0a0b6de8fbfa45b726225173e73fa93a3e5bd296f,1200,1600,0,unknown,5230.1,805.0,66,0.868421052631579,0.6804123711340206,97,7,1,ok,10,original,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.7619047619047619,0.7619047619047619,"ABCDEFGHIJ 
+KLMNOPQRSTUV 
+WXYZ 
+
+abcdefghij
+klmnopqrstuv
+wxyz 
+
+... * ,; : / , ~ + () ? - _ ! . =","ABCDEFGHIJ
+KLMNOPQRSTUV
+WXYZ
+abcdefghij
+Kimnopqrstuv
+wXyz
+* *,ii/,~+1)?-—1e="
+0.6166666666666667,0.6101694915254238,0.9169,100,ppocr-current,6,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.5307692307692309,80,IMG_0002.JPG.jpeg,197b7dd1105106af4a65978967e95dd2e5a531772915a629535436bca8ffbb0b,886,1461,0,unknown,3886.8,805.0,69,0.8625,0.38333333333333336,180,7,2,ok,11,original,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.9885057471264368,0.9885057471264368,"a b c d e f g h i j k l m
+n o p q r s t u v w x y z 
+
+1 2 3 4 5 6 7 8 9
+
+A B C D E F G H I J K L M
+N O P Q R S T U V W X Y Z 
+
+a b C D E F G H I J K L M N 
+
+O P Q R S T U V W X Y Z","wy yrybpsqo
+1234567890
+ABCDEFGHIJKLM
+NOPQRSTUVWXYZ
+2bCDEFGHiJKLMN
+O PQRSTUVWX YZ"
+0.488,0.488,0.9184,57,ppocr-current,7,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.6632124352331606,68,IMG_0003.JPG.jpeg,77824c4c4ff0c8b4f617a70ed0b9e3d6bccf525a33a1cdf3a3365cdbfe92bdee,1600,1468,0,unknown,5123.1,805.0,64,0.9411764705882353,0.512,125,7,3,ok,4,original,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",1.0,1.0,"a b c d e f g h i
+j k l m n o p q r s
+t u v w x y z
+
+A B C D E F G H I
+J K L M N O P Q R S
+T U V W X Y Z
+
+1 2 3 4 5 6 7 8 9 0","abcdefghi
+Jk/mnopgrs
+tuvWxyz
+ABCDEFGHI
+JKLMNOPQRS
+TUVWXYZ
+1234567890"
+0.5166666666666667,0.5042735042735043,0.8824,45,ppocr-current,12,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.5948717948717949,75,IMG_0004.JPG.JPG,4d464d016ee7f8ea96d048be3e70813909a9034760d72496860b97de59071de8,924,736,0,unknown,3625.6,805.0,58,0.7733333333333333,0.48333333333333334,120,9,4,ok,17,original,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.9245283018867925,0.9245283018867925,"alfabeto
+
+a b c d e f g h i
+j k l m n o p
+q r s t u v w x 
+y z.
+
+A B C D E F G H 
+I J K L M N O P
+Q R S T U V W X 
+Y Z.
+","alfabeto
+y6taoo
+i jklmnop
+9 r ST U V W X
+y Z
+ABCDEFGH
+1JKLMNOP
+QRSTUVWX
+YZ."
+0.5327102803738317,0.5238095238095238,0.9462,50,ppocr-current,6,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.6097560975609756,57,IMG_005.JPG.jpg,85007c097d070c5fd9fdb951aac6c40cb7e4773c8d107279a251c92d7b632362,736,736,0,unknown,2986.4,805.0,50,0.8771929824561403,0.4672897196261682,107,6,5,ok,7,original,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",1.0,1.0,"a b c d e f g h i j
+k l m n o p q r s t 
+u v w x y z
+
+A B C D E F G H I J
+K L M N O P Q R S T 
+U V W X Y Z
+","abcdefghij
+klmnopQrst
+UVWXYZ
+ABCDEFGHIJ
+KLMNOPQRST
+UVWXYZ"
+0.24050632911392406,0.24050632911392406,0.9087,11,ppocr-current,6,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.8400000000000001,71,IMG_006.JPG.jpeg,3752b240beecc95f1c09ac705df201f14084410b379c6a77f0774d33fe55f56a,929,1382,3,unknown,4659.1,805.0,63,0.8873239436619719,0.7974683544303798,79,6,6,ok,5,original,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.8666666666666667,0.8666666666666667,"ABCDEFGHI
+JKLMNOPQR
+STUVWXYZ
+1 2 3 4 5 6 7 8 9 0
+
+abcdefghijklmn
+opqrstuvwxyz
+
+","ABCDEFGHI
+JKLMNOPQR
+S+ UVWX Y Z
+1234567890
+a bcdefghijklmn opqrs+uvwxyz"
+0.5454545454545454,0.5454545454545454,0.8881,45,ppocr-current,3,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.6106870229007634,43,IMG_007.JPG.jpeg,0108ed56e71de1722e1f169e35a070477f16c13fd01ac15bf94c60a3d0196ff3,406,1599,0,unknown,5333.6,805.0,40,0.9302325581395349,0.45454545454545453,88,4,7,ok,3,original,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",1.0,1.0,"a b c d e f g h i j k l m n
+o p r s t u v w x y z
+ABCDEFGHIJKLMNOPQRSTUV
+WXYZ 1234567890","abcdefghigklmn
+opqrot uv wxy
+WXYZ1234567890"
+0.10619469026548672,0.10619469026548672,0.9406,1,ppocr-current,4,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.9074889867841409,114,IMG_008.JPG.jpeg,89672e8ab6f8e64761e560380c0b1c3078ba453a2da28db7852d118950ff3767,504,1599,2,pt,4643.3,805.0,103,0.9035087719298246,0.911504424778761,113,2,8,ok,9,original,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.42105263157894735,0.42105263157894735,"② Biblioteca de anúncios (pesquisar cria-tivos que já estão rodando à mais de 1 semana).
+③ Modelagem do criativo.","② Biblioteca de anuincios (pesquisar cria-
+Tivos que ga estas rodando à mais de1
+semana).
+③ modelagim do criativo."
+0.696969696969697,0.7022900763358778,0.7058,76,ppocr-current,9,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.42553191489361697,56,IMG_009.JPG.jpeg,c3a5d6881b1b8410f3c0ab7e21bd92169cb81d5871e4d0f18ed75be093d64bdd,263,1600,0,pt,6295.3,805.0,40,0.7142857142857143,0.30303030303030304,132,1,9,ok,16,original,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",1.0,1.0," Você está no caminho certo! Explore mais seus conhecimentos prévios para articulá-los à sua argumentação, fortalecendo sua autoria.","Sou 又 inl cunt! Explrve 
+ c unios aticube-bs
+lortalecend"
+0.028169014084507043,0.0,0.9966,2,ppocr-current,5,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,True,0.9857142857142858,69,IMG_010.JPG.jpeg,56548c2209808a90c79c75351e56a7e58559a04c72ffb4240e4ed1127ede516d,394,536,0,en,2737.5,805.0,69,1.0,0.971830985915493,71,5,10,ok,0,original,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.0,0.0,"If you could teach 
+every child one 
+value, what would
+it be?
+One word.","If you could teach
+every child one
+value, what would
+it be?
+One word."
+0.2744186046511628,0.2688679245283019,0.8546,9,ppocr-current,4,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.7871853546910755,222,IMG_011.JPG.jpeg,607a5ca6f633394dd5cfdf2502dd5ad2b109aa4bf11131ba0664829431ef7999,316,1599,16,pt,5804.2,805.0,172,0.7747747747747747,0.8,215,4,11,ok,34,original,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.8064516129032258,0.8064516129032258,"David Harvey, em sua obra ""A condição pós-moderna"", 
+utiliza-se de um conceito específico para se referir ao aumento 
+da velocidade nas trocas comerciais e de informações em escala mundial: 
+compressão espaço-tempo.","Dovis Harnrey,em sua aura ""C condizã ypos -moderna"",
+utilip-se de em cnceito especipico para se repirir so aumoto
+do valiudade mas trrss comerciais e de inpormogés e de
+inprmayts em escala mundial: compressão espago -Impe."
+0.30120481927710846,0.296969696969697,0.8996,41,ppocr-current,3,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.8013698630136986,126,IMG_012.JPG.jpeg,e005366a6b6140c3e3ca78536a00ac71a8c264550da2e125419500aa3ee04d65,352,1600,1,pt,5031.6,805.0,117,0.9285714285714286,0.7048192771084337,166,4,12,ok,8,original,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.5333333333333333,0.5333333333333333,"O gráfico 3. Pois a Amilase (enzimas) 
+a aparecer a partir da terceira semana e conti-
+nua a aumentar a sua concentração, demonstran-
+do o início do consumo da ração.","a aparucer g partior a terceira semana e conti-
+nua a aumentar d sua concentrasão. demonstran
+do o inicio do corsumo da raçãos"
+1.0,1.0,,17,ppocr-current,0,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,,0,IMG_013.JPG.jpeg,82112fbb5fff56e96a7edd975b3f66558501a3c65aea86d2d04646d2f43d1398,233,1600,0,unknown,5451.8,805.0,0,,0.0,17,1,13,ok,0,original,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",1.0,1.0,O Poder da Oração,
+0.5454545454545454,0.5454545454545454,0.6335,3,ppocr-current,1,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.4878048780487805,19,IMG_014.JPG.jpeg,ec675df92ad6fb2339e9bf65e5607ea5f8e438ff2ee1940032fdebc855c1ea76,197,1582,0,unknown,3382.1,805.0,10,0.5263157894736842,0.45454545454545453,22,1,14,ok,9,original,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",1.0,1.0,O LIVRO : Os Elementos,0 luvo. O5 Elemanis
+0.10982658959537572,0.10982658959537572,0.9101,12,ppocr-current,4,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.9285714285714286,163,IMG_015.JPG.png,91dc38320098c0c5cdeb1286cea018c27ca211e42bf8fedca7be4f91c6f224ac,348,1096,2,pt,4665.6,805.0,156,0.9570552147239264,0.9017341040462428,173,4,15,ok,5,original,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.2222222222222222,0.2222222222222222,"MÉDIA ARITMÉTICA
+para calcular a média aritmética simples de um conjunto
+de dados, deve-se adicionar todos os seus valores e dividir
+pela quantidade de dados desse conjunto.","MÉDIA ARITMÉTICA
+• para calcular a média aritmética simples de um conjunto
+de dados, de-se adicionar Todos os seus valores e dividir
+pela guoed de ds de  conjunto."
+0.16455696202531644,0.1592356687898089,0.8554,11,ppocr-current,7,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.8655737704918033,147,IMG_016.PNG.png,35de67b2543cb3364c9c0d71bfa6a9a6143d1ada5bd2a3d4dae391c90e537d1f,752,897,0,unknown,3284.5,805.0,132,0.8979591836734694,0.8354430379746836,158,7,16,ok,15,original,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.5833333333333334,0.5833333333333334,"Prof. SANDRO CURIÓ
+ANÁLISE COMBINATÓRIA
+→PRINCIPIO MULTIPLICATIVO
+Ex1: 5 CAMISAS, 3 CALÇAS E 2 PARES
+DE SAPATOS.
+DE QUANTAS FORMAS DISTINTAS 
+POSSO ME VESTIR?","PRof. SANDRO CURIO
+ANALISE COMBINATORIA
+PRINCIPiO MULTipLIcATIUO
+Ex: SCAMISAS, 3 CALCAS E 2 PARES
+Dt o
+DE AUANTAS FORMAS DISTiNTAS
+POSSO ME VESTIR?"
+0.32142857142857145,0.2897196261682243,0.9336,32,ppocr-current,6,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.7916666666666667,80,IMG_017.JPG.JPG,571d2c8fc1b53dfeb975af658123e0028a7a0f9f009de3a78fdc4f2578555990,734,736,0,es,2737.1,805.0,76,0.95,0.6785714285714286,112,6,17,ok,4,original,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.47368421052631576,0.47368421052631576,"""La risa no tiene tiempo, 
+-luisman
+la imaginación 
+no tiene edad 
+y los sueños son para siempre"".
+		Walt Disney","-luismun
+la imaginación
+no tiene edad
+y los suenos son
+para siempre""
+Wali Disney"
+0.7328767123287672,0.7482517482517482,0.8927,25,ppocr-current,7,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.3235294117647059,126,IMG_018.JPG.jpg,cd41400e787fc5f3587079bf1eb9ac5a38836bd34ca6cafb04ca34da98847888,533,695,5,pt,3189.9,805.0,44,0.3492063492063492,0.3013698630136986,146,6,18,ok,77,original,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.9666666666666667,0.9666666666666667,"Entre ter e ser, 
+prefiro ser. A essência 
+tem valor, as coisas
+tem preço. Todo mundo pode ter
+o que você tem, mas ninguém 
+pode ser o que você é.","pode ser o que vocé e. podé ter o que você tem, mas ninguém Entre ter e ser,    w prefiro ser. A essência tem valor, ás coisas"
+0.6956521739130435,0.6818181818181818,0.8583,15,ppocr-current,1,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.4516129032258065,8,IMG_019.PNG,3967648d953b0ab2c587585a497f7056850430188ca6dafa5a7c8336f52e4094,2833,2000,0,unknown,8403.7,805.0,7,0.875,0.30434782608695654,23,1,19,ok,1,original,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",1.0,1.0, Vivere Senza Rimpianti,rimpinte
+0.2564102564102564,0.2564102564102564,0.8306,16,ppocr-current,15,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.7851458885941645,182,IMG_020.JPG,e56c1a25697008d283ebb1bc12d51857a45abd82ade5f374b56f6b70d63c76a2,1410,924,3,pt,4632.7,805.0,148,0.8131868131868132,0.7589743589743589,195,7,20,ok,31,original,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.6486486486486487,0.6486486486486487,""" A regra é clara:
+— Pessoas curadas curam;
+— Pessoas bonitas elogiam;
+— Atletas incentivam;
+— Ricos apoiam;
+— Felizes inspiram.
+E quem não tem nada de bom para oferecer: julga e enche o saco. ""
+","A leora e clava:
+Pessoas auradas
+wmm
+Pessoas bonitas
+llociam;
+— Atletos inantivam;
+Ricos apoiom;
+一 Felizes inspirom.
+wn onou w mb S
+rada de bom para
+oferecer: juloa e n
+enche o saco."
+0.20440251572327045,0.19230769230769232,0.8691,33,ppocr-current,19,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.8524590163934426,292,IMG_021.JPG,136de974c621665b61b8d91e1f6ad3bbc05d01cfb5b5473c2233bdc2f5cd8a7e,1103,736,7,pt,3845.5,805.0,260,0.8904109589041096,0.8176100628930818,318,15,21,ok,25,original,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.5370370370370371,0.5370370370370371,"""TEM GENTE QUE FALA
+QUE NÃO GOSTA DE MIM.
+EU ENTENDO.
+DEVE SER ASTIGMATISMO.
+AQUELE PROBLEMA 
+COM BRILHO.
+PORQUE QUANDO O REFLEXO
+É FORTE DEMAIS, QUEM NÃO TEM FILTRO INTERNO
+SE INCOMODA MESMO.
+BRILHO NATURAL, 
+LUZ PRÓPRIA, 
+E MUITA ALEGRIA DE VIDA 
+DESEQUILIBRAM QUEM 
+FAZ O MAL, VIVE NA SOMBRA...
+AQUI É VIDA REAL.""	
+","11
+TEM GENTE QUE FALA
+QUE NAO GOSTA DE mIM
+UN D
+DEVE SER ASTIGMATISMO
+AQVELE PROBLEMA
+Com BRiLHO.
+PORQUE UUANDO O REFUEXO
+E FORTE DEMIAIS, QUEM
+NAO TEM FiLTRO INTERNO
+SE INCOmODA mESmO.
+BRILHO NATURAL,
+WZ PRO PRIA,
+E MUITA PLE GRIA DEVIDA
+ anm
+FAZ O MAL, VIVE NA
+SOMBRA...
+i
+AQUI E VIDA REAL."
+0.18983050847457628,0.17869415807560138,0.8891,10,ppocr-current,11,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.838160136286201,292,IMG_022.JPG,6bc1d1e83049759518dd3abad6b2eebf9900d47c8c9f538dd350eb0a8d234dac,837,720,7,pt,3287.1,805.0,246,0.8424657534246576,0.8338983050847457,295,10,22,ok,39,original,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.4,0.4,"""Quem não conhece sua história
+ vai falar mal do seu momento, e
+ quem fala mal do seu
+ momento não merece fazer parte
+ da sua história.
+
+Uma pessoa infeliz sente prazer
+em falar mal da vida do
+outro, por isso, continua no
+mesmo lugar. Quem é feliz
+VIVE! Quem é infeliz vive vendo o outro viver.""",""""" Duem não conhece sua historia
+vai falar mal do seu momento, e
+m opr pou roop wmtor
+momento não merece fazer parte
+da sua historia.
+Uma pessoa infeliz sente prazer
+op opa op goun ropof wr
+outro, por isso, contimua no
+mesmo hugar. huem i feliz
+VIVE! Duem é infeliz. vive
+vendo o outro viver"""
+0.2808988764044944,0.27167630057803466,0.8385,44,ppocr-current,9,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.8205128205128204,134,IMG_023.JPG,a60601ac88052debe55eb34db66e12f5b19304d7451121c2df1ac62797b04afe,304,236,0,es,2978.1,805.0,128,0.9552238805970149,0.7191011235955056,178,9,23,ok,6,original,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.29411764705882354,0.29411764705882354,"""Solo hay dos maneras 
+de vivir tu vida. 
+Una de ellas es,
+Como si nada fuera 
+un milagro y la otra es 
+Como si todo fuera un Milagro""
+
+Albert Einstein 
+Físico alemán
+Jean Ladera","""Solo hay dos maneras
+de vivir tu vida.
+Una de ellas es,
+Como si nada fuera un
+m  h m
+Como si todo fuera un
+Milagro""
+Fisico alemán
+arn"
+0.9484210526315789,0.9478168264110756,0.8999,861,ppocr-current,5,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.09432146294513956,89,IMG_024.JPG,ad0e36af176e80586e2dd2b326d78db56d6d79baa012b6a399616f5c1b43f4d4,724,724,0,fr,2459.9,805.0,49,0.550561797752809,0.05157894736842105,950,20,24,ok,40,original,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",1.0,1.0,"La natune est le cadeau le plus précieux de la 
+Tenne. Elle nous entoune de beauté, d'harmonie 
+et de vie. Des rayons donés du soleil matinal à la 
+douce leven angentée de la lune, chaque aspect 
+de la natune neflite l'émerveillement et la sénérité. 
+Les fonets vendoyantes, les niviènes qui coulent, les 
+montagnes majestueuses, les Fleurs colorées, les
+et le chant des oiseaux créent un monde à la
+Fois enchanteur et inspinant. La nature n'est 
+pas seulement belle, elle est aussi essentielle à 
+notre existence. Elle nous Fourmit l'ain frais
+que nous nespinons, l'eau. purme que nous burons
+le sol fentile qui produit notre nourniture et
+d'innombrables resounces qui soutiennet la vie.
+Les saisons appontant divensité et charme au 
+monde natural. Le printemps courne la fenne
+de fleurs et de nenouveau, l'été apponte chaleun et abondance, 
+l'automne colone les paysages 
+de feintes dorées, et l'hiver les necouvne d'um
+voile de calme et de beauté.","A a B b b c D d Ee FF
+Gg Sl h Jijj K k L l
+MmNnOoPpQq Rr
+Ss TtU uNv Ww T x
+YyZz1234567890"
+0.9163636363636364,0.915129151291513,0.7968,199,ppocr-current,8,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.13105413105413105,76,IMG_025.PNG.png,b2992f43c46c7784d57f24260c4de4110496e1dddbda1cf91393e10464801540,627,605,0,en,2829.8,805.0,23,0.3026315789473684,0.08363636363636363,275,7,25,ok,53,original,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",1.0,1.0,"Ta secede from the Union and set up another
+government would cause war.
+If go to war with the United 
+States, you wice never you as she has the money conquer her, 
+and the men. 
+If she does not whip you by guns, powder, and steel, she wice starve 
+you to death. -Sam Houston.","Aquiline
+ABC& F
+GHJJL
+MNOPLRSJ
+u88xyz
+abcdofghisklm
+nofgrstuvuxyz
+123y56g8go"
+0.7828282828282829,0.6082949308755761,0.6751,266,ppocr-current,10,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.32699619771863114,130,IMG_026.JPG,3af239e5bb17a1902db2d992cff186bc130606907d11da2a1ced283a19606d18,764,563,0,unknown,3073.5,805.0,86,0.6615384615384615,0.21717171717171718,396,9,26,ok,44,original,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.9295774647887324,0.9295774647887324,"       A   A   A   B   B   c   C   d   D   e   E   f   F
+
+       g   G  h   H   i  I   k   K  l   L   m  M
+
+       m M  n N   O   O  p P   p  Q   q
+
+       r   R   s   S   t   T   t  V U V   V
+
+       X   X   X   Y   Y   Z   Z   &   &   &
+
+
+        ~: Ludouicus Vicentin. scribebat :~
+
+                + Rome anno domíní +
+
+                     • MDXXII •
+       	     Abcdefghijklmnopqrstuvwxyz.","AubacfoecTn GGHHRII
+NNOTPRe
+RRSSTTJVUV
+xyydad
+: Ludouicus Vicentin.foribebat:
++ Rome anno domíní 
+·MDXXII
+Aabdefngmnmnoprfumey.
+rf"
+0.34146341463414637,0.22580645161290322,0.9424,193,ppocr-current,16,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.7653910149750416,505,IMG_027.JPG,9ec0b50e5fd520f463c256864e87dcd323d87030e072cf8e179b37a446c03bd5,1568,1003,1,unknown,4810.5,805.0,460,0.9108910891089109,0.6599713055954088,697,16,27,ok,44,original,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.7109375,0.7109375,"                 LITTERA DABREVI
+
+
+     A a b c d e e f g g h i k l m n o p q r s s t u x y z
+             ~: Marcus Antonius Casanova :~
+
+	Pierij vates, laudem sí opera ista merentur,
+	Praxiteli nostro carmina pauca date.
+	Non placet hoc; nostri pietas laudanda Coryti est;
+	Qui dicat haec; nisí vos forsan utruqe monet;
+	Debetis saltem Dijs carmina, ni quoque, et istis
+	Illa datis, iam nos mollia saxa sumus.
+
+ 	Aa Bb C c d D Ee Ff  Gg Hh Ii
+        K Ll Mm Nn O Pp Qq R R S
+        S Tt U Vv X X Y Z & F & r & r
+
+
+       Ludovicus vicentinus scribebat Romae anno
+
+                    salutis MDXXIIII
+
+
+       Dilecto filio Ludovico de Henricis laico
+
+              Vicentino familiari nostro.","LITTERA DABREVI
+Aabcde'fgghiklmnopqrstuxyz
+~: MarcusAntonius asanova:~
+Pierij vates, laudem Siopera ifta merentur,
+Praxiteli noftro carmina pauca date.
+Non placet hoc; noftri pietas laudanda Coryt eft;
+Q ui dicat hæc; nifi vos forfan utruqe monet ;
+Debetis Saltem Dijs carmina,ni quodç,et iftis
+Illa datis, iam nos mollia Saxa Sumus.
+AABBCCDDEEF℉GGHHJ1
+KLLMMNNOPPQ&RRS
+STTUVYXXYZ&E&R
+Ludovicus vicentinus Scribebat Romae anno
+SII  sniIS
+Dilecto filio Ludovico de Henricis laico
+Vicentino familiari nostro."
+0.0,0.0,0.9821,0,ppocr-current,4,rapidocr 3.10.0 · onnxruntime 1.31.1,,True,True,1.0,100,IMG_028.JPG,9959a661032274d1164d6d44df6d97bdd00add5576ddda06d18ac10188ba1e43,1104,736,0,en,1769.7,805.0,100,1.0,1.0,100,4,28,ok,0,original,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.0,0.0,"Ships dont sink because
+of the water around them,
+ships sink because of the
+water that gets in them.","Ships dont sink because
+of the water around them,
+ships sink because of the
+water that gets in them."
+0.0691358024691358,0.06218905472636816,0.9327,23,ppocr-current,14,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.9607097591888467,384,IMG_029.JPG,6b142ad8db36dc8b493f2ae3ae2921abe608731a063630889a086e32b2abebea,500,386,2,en,3951.1,805.0,379,0.9869791666666666,0.9358024691358025,405,14,29,ok,3,original,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.16417910447761194,0.16417910447761194,"Dear Mr. Fairbank:
+After the mastery of
+the letter forms, the running or cursive
+element in handwriting is the most
+important. It keeps the writing from
+becoming too self conscious and brings
+grace, style and personality.
+Let your hand run as fast as 
+you can while keeping your letters
+regular and consistunt
+Write, as the late Stanley Morison
+says he wrote, ""straight off:"" 
+Sincerely yours
+ James Hayes","n
+After the mastery of
+the letter forms, the running or cursive
+element imn handwriting is the most
+important. 1t keeps thé writing from
+becoming too self conscious and brings
+grace, style and personality.
+Let your hand run as fast as
+you can while keping your letters
+reqular and consistunt.
+Write, as the late Stanley Morison
+says he wrote, straight off:
+Sincerely yours
+James Hayes"
+0.11019283746556474,0.09845288326300984,0.9349,61,ppocr-current,19,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.9295977011494253,666,IMG_030.JPG,e44f177e6f8238342f889bac01a7b48bc329d093754bf828f908f5cf27b0aa6b,981,736,1,es,4362.2,805.0,647,0.9714714714714715,0.8911845730027548,726,18,30,ok,18,original,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.18181818181818182,0.18181818181818182,"Caligrafía & valores 3
+Hércules y el carretero – Fábula de Esopo
+Un carretero conducía su carro por un caminho
+lleno de barro. De pronto, las ruedas se hundieron
+de tal manera que ni i el el esfuerzo de los caballos conseguía desatascarlas.
+El hombre se quedó sin hacer nada, y de vez en cuando invocaba a 
+Hércules para que le ayudase.
+
+Al fin fue el mismísimo Dios quien se presentó 
+ante él y le dijo:
+-""Hombre, cuando arrimes la rueda y espolees a tus 
+caballos, entonces podrás llamar a Hércules para que te
+ayude. Si no eres capaz de mover un dedo para 
+ayudarte a ti mismo, no esperes que ni Hércules 
+ni nadie acuda a socorrerte.""
+sccorosit.
+
+Moraleja: El cielo ayuda a los que se ayudan a 
+sí mismos.
+				     -Esopo.","Caligrafia & valores 3
+Hércules y el carretero - Fabula de Esopo
+Un carretero conducía su carro por un camino
+lleno de barro. De pronto, las ruedas se hundieron
+de tal manera que ni el esfuerzo de los caballos
+conseguía desatascarlas. El hombre se quedó sin
+hacer nada, y de vez en cuando invocaba a
+Hércules para que le ayudase.
+Al fin fue el mismísimo Dios quien se presentó
+:  d h e do:
+—""Hombre, cuando arrimes la rueda y espolees a tus
+caballos, entonces podrás llamar a Hércules para que te
+d    s & ss   
+ayudarte a ti mismo, no esperes que ni Hércules
+ni nadie acuda a socorrerte'.""
+scororte.
+Moraleja: El cielo ayuda a los que se ayudan a
+sí mismos.
+-Esopo."
+0.30927835051546393,0.27956989247311825,0.8386,22,ppocr-current,8,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.7790697674418604,75,IMG_0001.JPG.jpeg,34cd9832b4013738349c43b0a0b6de8fbfa45b726225173e73fa93a3e5bd296f,1200,1600,0,unknown,3342.3,805.0,67,0.8933333333333333,0.6907216494845361,97,7,1,ok,8,grayscale,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.7619047619047619,0.7619047619047619,"ABCDEFGHIJ 
+KLMNOPQRSTUV 
+WXYZ 
+
+abcdefghij
+klmnopqrstuv
+wxyz 
+
+... * ,; : / , ~ + () ? - _ ! . =","ABCDEFGHIJ
+KLMNOPQRSTUV
+WXYZ
+abcdefghij
+Kimnopqrstuv
+Wxyz
+* *,j:/,~+1)?--1="
+0.5722222222222222,0.576271186440678,0.8884,92,ppocr-current,6,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.5746268656716418,88,IMG_0002.JPG.jpeg,197b7dd1105106af4a65978967e95dd2e5a531772915a629535436bca8ffbb0b,886,1461,0,unknown,3927.8,805.0,77,0.875,0.42777777777777776,180,7,2,ok,11,grayscale,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.9770114942528736,0.9770114942528736,"a b c d e f g h i j k l m
+n o p q r s t u v w x y z 
+
+1 2 3 4 5 6 7 8 9
+
+A B C D E F G H I J K L M
+N O P Q R S T U V W X Y Z 
+
+a b C D E F G H I J K L M N 
+
+O P Q R S T U V W X Y Z","wy y   ry ofopsyo
+1234567890
+ABCDEFGHIJKLM
+NOPQRSTUVWXYZ
+2 bCDEFGHiJKLMN
+O PQ RSTUVWX YZ"
+0.496,0.496,0.9103,57,ppocr-current,7,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.6528497409326425,68,IMG_0003.JPG.jpeg,77824c4c4ff0c8b4f617a70ed0b9e3d6bccf525a33a1cdf3a3365cdbfe92bdee,1600,1468,0,unknown,4047.0,805.0,63,0.9264705882352942,0.504,125,7,3,ok,5,grayscale,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",1.0,1.0,"a b c d e f g h i
+j k l m n o p q r s
+t u v w x y z
+
+A B C D E F G H I
+J K L M N O P Q R S
+T U V W X Y Z
+
+1 2 3 4 5 6 7 8 9 0","abcdefghi
+Jklmnopgrs
+tuVWxyZ
+ABCDEFGHI
+JKLMNOPQRS
+TUVWXYZ
+1234567890"
+0.5,0.48717948717948717,0.8978,42,ppocr-current,11,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.6060606060606061,78,IMG_0004.JPG.JPG,4d464d016ee7f8ea96d048be3e70813909a9034760d72496860b97de59071de8,924,736,0,unknown,2978.9,805.0,60,0.7692307692307693,0.5,120,9,4,ok,18,grayscale,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.9056603773584906,0.9056603773584906,"alfabeto
+
+a b c d e f g h i
+j k l m n o p
+q r s t u v w x 
+y z.
+
+A B C D E F G H 
+I J K L M N O P
+Q R S T U V W X 
+Y Z.
+","alfabeto
+y6tapoq0 i jklmnop
+9 r ST U V W X
+y Z
+A BCDEFGH
+1JKLMNOP
+QRSTUVWX
+YZ."
+0.5327102803738317,0.5238095238095238,0.9423,50,ppocr-current,6,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.6097560975609756,57,IMG_005.JPG.jpg,85007c097d070c5fd9fdb951aac6c40cb7e4773c8d107279a251c92d7b632362,736,736,0,unknown,2159.7,805.0,50,0.8771929824561403,0.4672897196261682,107,6,5,ok,7,grayscale,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",1.0,1.0,"a b c d e f g h i j
+k l m n o p q r s t 
+u v w x y z
+
+A B C D E F G H I J
+K L M N O P Q R S T 
+U V W X Y Z
+","abcdefghij
+klmnopQrst
+UVWXYZ
+ABCDEFGHIJ
+KLMNOPQRST
+UVWXYZ"
+0.3037974683544304,0.3037974683544304,0.8866,11,ppocr-current,6,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.8129032258064517,76,IMG_006.JPG.jpeg,3752b240beecc95f1c09ac705df201f14084410b379c6a77f0774d33fe55f56a,929,1382,8,unknown,3794.6,805.0,63,0.8289473684210527,0.7974683544303798,79,6,6,ok,5,grayscale,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.8,0.8,"ABCDEFGHI
+JKLMNOPQR
+STUVWXYZ
+1 2 3 4 5 6 7 8 9 0
+
+abcdefghijklmn
+opqrstuvwxyz
+
+","ABCDEFGHI
+JKLMNOPQR
+S+ U V WX Y Z
+1234567890
+a b cd e fghisklmn opqrstuvwxyz"
+0.5113636363636364,0.5113636363636364,0.8586,39,ppocr-current,3,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.6474820143884893,51,IMG_007.JPG.jpeg,0108ed56e71de1722e1f169e35a070477f16c13fd01ac15bf94c60a3d0196ff3,406,1599,2,unknown,3802.3,805.0,45,0.8823529411764706,0.5113636363636364,88,4,7,ok,4,grayscale,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.7142857142857143,0.7142857142857143,"a b c d e f g h i j k l m n
+o p r s t u v w x y z
+ABCDEFGHIJKLMNOPQRSTUV
+WXYZ 1234567890","ebcdefghigklmm
+o p q r o t u v w x y
+WXYZ1234567890"
+0.11504424778761062,0.11504424778761062,0.9365,1,ppocr-current,4,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.8986784140969163,114,IMG_008.JPG.jpeg,89672e8ab6f8e64761e560380c0b1c3078ba453a2da28db7852d118950ff3767,504,1599,2,pt,4256.5,805.0,102,0.8947368421052632,0.9026548672566371,113,2,8,ok,10,grayscale,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.42105263157894735,0.42105263157894735,"② Biblioteca de anúncios (pesquisar cria-tivos que já estão rodando à mais de 1 semana).
+③ Modelagem do criativo.","② Biblioteca de anuincios (pesquisar cria-
+Tivos que gi estas rodando à mais de1
+semana).
+③ modelagin do criativo."
+0.6060606060606061,0.6030534351145038,0.8667,64,ppocr-current,6,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.5199999999999999,68,IMG_009.JPG.jpeg,c3a5d6881b1b8410f3c0ab7e21bd92169cb81d5871e4d0f18ed75be093d64bdd,263,1600,0,pt,5040.4,805.0,52,0.7647058823529411,0.3939393939393939,132,1,9,ok,16,grayscale,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",1.0,1.0," Você está no caminho certo! Explore mais seus conhecimentos prévios para articulá-los à sua argumentação, fortalecendo sua autoria.","ou caminto certs! Explrve n
+ws conhecimantes arlicube-bs
+ontalecends"
+0.028169014084507043,0.0,0.9964,2,ppocr-current,5,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,True,0.9857142857142858,69,IMG_010.JPG.jpeg,56548c2209808a90c79c75351e56a7e58559a04c72ffb4240e4ed1127ede516d,394,536,0,en,2488.7,805.0,69,1.0,0.971830985915493,71,5,10,ok,0,grayscale,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.0,0.0,"If you could teach 
+every child one 
+value, what would
+it be?
+One word.","If you could teach
+every child one
+value, what would
+it be?
+One word."
+0.27906976744186046,0.27358490566037735,0.8541,11,ppocr-current,4,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.7917620137299771,222,IMG_011.JPG.jpeg,607a5ca6f633394dd5cfdf2502dd5ad2b109aa4bf11131ba0664829431ef7999,316,1599,18,pt,4345.6,805.0,173,0.7792792792792793,0.8046511627906977,215,4,11,ok,31,grayscale,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.7741935483870968,0.7741935483870968,"David Harvey, em sua obra ""A condição pós-moderna"", 
+utiliza-se de um conceito específico para se referir ao aumento 
+da velocidade nas trocas comerciais e de informações em escala mundial: 
+compressão espaço-tempo.","Dovtis Harey,em sua ara ""C condizã yes-moederna"",
+utilip-se de em conceito espcipico para se repirir so aumonto
+do valiudade mas trores comerciais e de inpormogoés e de
+inprmagots em escalo mundial: compressão espago -Impo"
+0.30120481927710846,0.296969696969697,0.9302,42,ppocr-current,3,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.8000000000000002,124,IMG_012.JPG.jpeg,e005366a6b6140c3e3ca78536a00ac71a8c264550da2e125419500aa3ee04d65,352,1600,0,pt,4100.1,805.0,116,0.9354838709677419,0.6987951807228916,166,4,12,ok,8,grayscale,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.5333333333333333,0.5333333333333333,"O gráfico 3. Pois a Amilase (enzimas) 
+a aparecer a partir da terceira semana e conti-
+nua a aumentar a sua concentração, demonstran-
+do o início do consumo da ração.","a aparucer a partin a turceira semana e conti-
+nua a aumentar d sua concentrasão. demonstran
+do o inicio do corsumo da ração"
+1.0,1.0,,17,ppocr-current,0,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,,0,IMG_013.JPG.jpeg,82112fbb5fff56e96a7edd975b3f66558501a3c65aea86d2d04646d2f43d1398,233,1600,0,unknown,4789.1,805.0,0,,0.0,17,1,13,ok,0,grayscale,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",1.0,1.0,O Poder da Oração,
+0.5,0.5,0.6267,2,ppocr-current,1,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.5238095238095238,20,IMG_014.JPG.jpeg,ec675df92ad6fb2339e9bf65e5607ea5f8e438ff2ee1940032fdebc855c1ea76,197,1582,0,unknown,2506.2,805.0,11,0.55,0.5,22,1,14,ok,9,grayscale,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",1.0,1.0,O LIVRO : Os Elementos,0 lano . (s Elemeres
+0.09248554913294797,0.09248554913294797,0.8947,2,ppocr-current,4,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.9221902017291066,174,IMG_015.JPG.png,91dc38320098c0c5cdeb1286cea018c27ca211e42bf8fedca7be4f91c6f224ac,348,1096,3,pt,4593.0,805.0,160,0.9195402298850575,0.9248554913294798,173,4,15,ok,11,grayscale,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.2962962962962963,0.2962962962962963,"MÉDIA ARITMÉTICA
+para calcular a média aritmética simples de um conjunto
+de dados, deve-se adicionar todos os seus valores e dividir
+pela quantidade de dados desse conjunto.","MÉDIA ARITMÉTICA
+• para calcular a média aritmética simples de um conjunto
+de dados, deve-se adicionar Todes os sers valores e dividin
+pela quoedide de dodes dese s conjunto."
+0.22784810126582278,0.2229299363057325,0.843,10,ppocr-current,7,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.7973856209150328,148,IMG_016.PNG.png,35de67b2543cb3364c9c0d71bfa6a9a6143d1ada5bd2a3d4dae391c90e537d1f,752,897,0,unknown,2299.7,805.0,122,0.8243243243243243,0.7721518987341772,158,7,16,ok,26,grayscale,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.5833333333333334,0.5833333333333334,"Prof. SANDRO CURIÓ
+ANÁLISE COMBINATÓRIA
+→PRINCIPIO MULTIPLICATIVO
+Ex1: 5 CAMISAS, 3 CALÇAS E 2 PARES
+DE SAPATOS.
+DE QUANTAS FORMAS DISTINTAS 
+POSSO ME VESTIR?","PRof. SANDRO CURIO
+ANALISE COMBINATORIA
+PRiNcipio MUnTipLicAtIvO
+x: SCAMISAS, 3 CALCAS E 2 PARES
+Dtt os
+DE AUANTAS FORMAS DISTiNTAS
+POSSO ME VESTIR?"
+0.4107142857142857,0.38317757009345793,0.8909,37,ppocr-current,6,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.7127659574468085,76,IMG_017.JPG.JPG,571d2c8fc1b53dfeb975af658123e0028a7a0f9f009de3a78fdc4f2578555990,734,736,1,es,2560.6,805.0,67,0.881578947368421,0.5982142857142857,112,6,17,ok,8,grayscale,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.631578947368421,0.631578947368421,"""La risa no tiene tiempo, 
+-luisman
+la imaginación 
+no tiene edad 
+y los sueños son para siempre"".
+		Walt Disney","-luismun
+la imaginación
+no tiene edad
+us snms sy h
+para siempre""
+Wali Disney"
+0.3356164383561644,0.3356643356643357,0.9613,27,ppocr-current,6,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.7368421052631579,120,IMG_018.JPG.jpg,cd41400e787fc5f3587079bf1eb9ac5a38836bd34ca6cafb04ca34da98847888,533,695,1,pt,2858.4,805.0,98,0.8166666666666667,0.6712328767123288,146,6,18,ok,21,grayscale,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.5,0.5,"Entre ter e ser, 
+prefiro ser. A essência 
+tem valor, as coisas
+tem preço. Todo mundo pode ter
+o que você tem, mas ninguém 
+pode ser o que você é.","Entre ter e ser, prefiro ser. Aessência tem valor, ás coisas
+pode ser o que vocé e. pode ter o que você tem, mas ninguém"
+1.0,1.0,,23,ppocr-current,0,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,,0,IMG_019.PNG,3967648d953b0ab2c587585a497f7056850430188ca6dafa5a7c8336f52e4094,2833,2000,0,unknown,6656.1,805.0,0,,0.0,23,1,19,ok,0,grayscale,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",1.0,1.0, Vivere Senza Rimpianti,
+0.20512820512820512,0.20512820512820512,0.8287,13,ppocr-current,15,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.84375,189,IMG_020.JPG,e56c1a25697008d283ebb1bc12d51857a45abd82ade5f374b56f6b70d63c76a2,1410,924,7,pt,2904.2,805.0,162,0.8571428571428571,0.8307692307692308,195,7,20,ok,20,grayscale,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.5405405405405406,0.5405405405405406,""" A regra é clara:
+— Pessoas curadas curam;
+— Pessoas bonitas elogiam;
+— Atletas incentivam;
+— Ricos apoiam;
+— Felizes inspiram.
+E quem não tem nada de bom para oferecer: julga e enche o saco. ""
+","A regpra e clavva:
+1 Pessoas auradas
+wmm
+Pessoas bonitas
+llociam;
+— Atletos inantivarm;
+Ricos apoiom;
+一 Felizes inspirom.
+& quem não tem
+rada de bom para
+oferecer: jiulopa e U
+enche o saco."
+0.20125786163522014,0.1891025641025641,0.8653,32,ppocr-current,19,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.8543371522094927,293,IMG_021.JPG,136de974c621665b61b8d91e1f6ad3bbc05d01cfb5b5473c2233bdc2f5cd8a7e,1103,736,7,pt,3228.6,805.0,261,0.8907849829351536,0.8207547169811321,318,15,21,ok,25,grayscale,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.5370370370370371,0.5370370370370371,"""TEM GENTE QUE FALA
+QUE NÃO GOSTA DE MIM.
+EU ENTENDO.
+DEVE SER ASTIGMATISMO.
+AQUELE PROBLEMA 
+COM BRILHO.
+PORQUE QUANDO O REFLEXO
+É FORTE DEMAIS, QUEM NÃO TEM FILTRO INTERNO
+SE INCOMODA MESMO.
+BRILHO NATURAL, 
+LUZ PRÓPRIA, 
+E MUITA ALEGRIA DE VIDA 
+DESEQUILIBRAM QUEM 
+FAZ O MAL, VIVE NA SOMBRA...
+AQUI É VIDA REAL.""	
+","11
+TEM GENTE QUE FALA
+QUE NAO GOSTA DE mIM
+UNNND
+DEVE SER ASTIGMATISMO
+AQVELE PROBLEMA
+Com BRiLHO.
+PORQUE UUANDO O REFUEXO
+E FORTE DEMIAIS, QUEM
+NAO TEM FiLTRO INTERNO
+SE INCOmODA mESmO.
+BRILHO NATURAL,
+WZ PRO PRIA,
+E MUITA PLE GRIA DEVIDA
+ anm
+FAZ O MAL, VIVE NA
+SOMBRA...
+i
+AQUI E VIDA REAL."
+0.19322033898305085,0.18213058419243985,0.8918,11,ppocr-current,11,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.8341880341880342,290,IMG_022.JPG,6bc1d1e83049759518dd3abad6b2eebf9900d47c8c9f538dd350eb0a8d234dac,837,720,6,pt,2994.2,805.0,244,0.8413793103448276,0.8271186440677966,295,10,22,ok,40,grayscale,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.41818181818181815,0.41818181818181815,"""Quem não conhece sua história
+ vai falar mal do seu momento, e
+ quem fala mal do seu
+ momento não merece fazer parte
+ da sua história.
+
+Uma pessoa infeliz sente prazer
+em falar mal da vida do
+outro, por isso, continua no
+mesmo lugar. Quem é feliz
+VIVE! Quem é infeliz vive vendo o outro viver.""",""""" Duem não conhece sua historia
+vai falar mal do seu momento, e
+m opr pou oop wmtor
+momento não merece fazer parte
+da sua historia.
+Uma pessa infeliz sente prazer
+op opa op goun ropof wr
+outro, por isso, contimma no
+mesmo hugar. huem i feliz
+VIVE! Duem é infeliz. vive
+vendo o outro viver"""
+0.1853932584269663,0.17341040462427745,0.8457,27,ppocr-current,10,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.8814589665653495,151,IMG_023.JPG,a60601ac88052debe55eb34db66e12f5b19304d7451121c2df1ac62797b04afe,304,236,0,es,2704.5,805.0,145,0.9602649006622517,0.8146067415730337,178,9,23,ok,6,grayscale,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.23529411764705882,0.23529411764705882,"""Solo hay dos maneras 
+de vivir tu vida. 
+Una de ellas es,
+Como si nada fuera 
+un milagro y la otra es 
+Como si todo fuera un Milagro""
+
+Albert Einstein 
+Físico alemán
+Jean Ladera","""Solo hay dos maneras
+de vivir tu vida.
+Una de ellas es,
+Como si nada fuera un
+m   h a
+Como si todo fuera un
+Milagro""
+Albert Einstein
+Fisico alemán
+arn"
+0.9515789473684211,0.9510117145899893,0.8609,863,ppocr-current,5,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.08871745419479268,87,IMG_024.JPG,ad0e36af176e80586e2dd2b326d78db56d6d79baa012b6a399616f5c1b43f4d4,724,724,0,fr,2002.3,805.0,46,0.5287356321839081,0.04842105263157895,950,20,24,ok,41,grayscale,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",1.0,1.0,"La natune est le cadeau le plus précieux de la 
+Tenne. Elle nous entoune de beauté, d'harmonie 
+et de vie. Des rayons donés du soleil matinal à la 
+douce leven angentée de la lune, chaque aspect 
+de la natune neflite l'émerveillement et la sénérité. 
+Les fonets vendoyantes, les niviènes qui coulent, les 
+montagnes majestueuses, les Fleurs colorées, les
+et le chant des oiseaux créent un monde à la
+Fois enchanteur et inspinant. La nature n'est 
+pas seulement belle, elle est aussi essentielle à 
+notre existence. Elle nous Fourmit l'ain frais
+que nous nespinons, l'eau. purme que nous burons
+le sol fentile qui produit notre nourniture et
+d'innombrables resounces qui soutiennet la vie.
+Les saisons appontant divensité et charme au 
+monde natural. Le printemps courne la fenne
+de fleurs et de nenouveau, l'été apponte chaleun et abondance, 
+l'automne colone les paysages 
+de feintes dorées, et l'hiver les necouvne d'um
+voile de calme et de beauté.","A'a Bb bc D d Ee FF
+Gg Hl h Jijj Kk Ll
+Mm NnOoPpQq Rr
+Ss TtU uNv Ww ib x
+Yy331234567890"
+0.9163636363636364,0.915129151291513,0.7968,199,ppocr-current,8,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.13105413105413105,76,IMG_025.PNG.png,b2992f43c46c7784d57f24260c4de4110496e1dddbda1cf91393e10464801540,627,605,0,en,2509.8,805.0,23,0.3026315789473684,0.08363636363636363,275,7,25,ok,53,grayscale,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",1.0,1.0,"Ta secede from the Union and set up another
+government would cause war.
+If go to war with the United 
+States, you wice never you as she has the money conquer her, 
+and the men. 
+If she does not whip you by guns, powder, and steel, she wice starve 
+you to death. -Sam Houston.","Aquiline
+ABC& F
+GHJJL
+MNOPLRSJ
+u88xyz
+abcdofghisklm
+nofgrstuvuxyz
+123y56g8go"
+0.7828282828282829,0.6082949308755761,0.6751,266,ppocr-current,10,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.32699619771863114,130,IMG_026.JPG,3af239e5bb17a1902db2d992cff186bc130606907d11da2a1ced283a19606d18,764,563,0,unknown,2827.4,805.0,86,0.6615384615384615,0.21717171717171718,396,9,26,ok,44,grayscale,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.9295774647887324,0.9295774647887324,"       A   A   A   B   B   c   C   d   D   e   E   f   F
+
+       g   G  h   H   i  I   k   K  l   L   m  M
+
+       m M  n N   O   O  p P   p  Q   q
+
+       r   R   s   S   t   T   t  V U V   V
+
+       X   X   X   Y   Y   Z   Z   &   &   &
+
+
+        ~: Ludouicus Vicentin. scribebat :~
+
+                + Rome anno domíní +
+
+                     • MDXXII •
+       	     Abcdefghijklmnopqrstuvwxyz.","AubacfoecTn GGHHRII
+NNOTPRe
+RRSSTTJVUV
+xyydad
+: Ludouicus Vicentin.foribebat:
++ Rome anno domíní 
+·MDXXII
+Aabdefngmnmnoprfumey.
+rf"
+0.3428981348637016,0.22580645161290322,0.9366,193,ppocr-current,16,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.7637271214642264,505,IMG_027.JPG,9ec0b50e5fd520f463c256864e87dcd323d87030e072cf8e179b37a446c03bd5,1568,1003,1,unknown,3941.4,805.0,459,0.9089108910891089,0.6585365853658537,697,16,27,ok,45,grayscale,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.7109375,0.7109375,"                 LITTERA DABREVI
+
+
+     A a b c d e e f g g h i k l m n o p q r s s t u x y z
+             ~: Marcus Antonius Casanova :~
+
+	Pierij vates, laudem sí opera ista merentur,
+	Praxiteli nostro carmina pauca date.
+	Non placet hoc; nostri pietas laudanda Coryti est;
+	Qui dicat haec; nisí vos forsan utruqe monet;
+	Debetis saltem Dijs carmina, ni quoque, et istis
+	Illa datis, iam nos mollia saxa sumus.
+
+ 	Aa Bb C c d D Ee Ff  Gg Hh Ii
+        K Ll Mm Nn O Pp Qq R R S
+        S Tt U Vv X X Y Z & F & r & r
+
+
+       Ludovicus vicentinus scribebat Romae anno
+
+                    salutis MDXXIIII
+
+
+       Dilecto filio Ludovico de Henricis laico
+
+              Vicentino familiari nostro.","LITTERA DABREVI
+Aabcde'fgghiklmnopqrstuxyz
+~: MarcusAntonius asanova:~
+Pierij vates,laudem Si opera ifta merentur,
+Praxiteli noftro carmina pauca date.
+Non placet hoc; nostri pietas laudanda Coryt eft;
+Q ui dicat hæc; nifi vos forfan utruge monet ;
+Debetis Saltem Dijs carmina, ni quod3, et iftis
+Illa datis, iam nos mollia Saxa Sumus.
+AABBCCDDEEF℉GGHHJ1
+KLLMMNNOPPO&RRS
+STTUVYXXYZ&E&
+Ludovicus Vicentinus Scribebat Romae anno
+SI s sniS
+Dilecto filio Ludovico de Henricis laico
+Vicentino familiari nostro."
+0.0,0.0,0.9915,0,ppocr-current,4,rapidocr 3.10.0 · onnxruntime 1.31.1,,True,True,1.0,100,IMG_028.JPG,9959a661032274d1164d6d44df6d97bdd00add5576ddda06d18ac10188ba1e43,1104,736,0,en,1580.5,805.0,100,1.0,1.0,100,4,28,ok,0,grayscale,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.0,0.0,"Ships dont sink because
+of the water around them,
+ships sink because of the
+water that gets in them.","Ships dont sink because
+of the water around them,
+ships sink because of the
+water that gets in them."
+0.0691358024691358,0.06218905472636816,0.9327,23,ppocr-current,14,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.9607097591888467,384,IMG_029.JPG,6b142ad8db36dc8b493f2ae3ae2921abe608731a063630889a086e32b2abebea,500,386,2,en,2984.3,805.0,379,0.9869791666666666,0.9358024691358025,405,14,29,ok,3,grayscale,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.16417910447761194,0.16417910447761194,"Dear Mr. Fairbank:
+After the mastery of
+the letter forms, the running or cursive
+element in handwriting is the most
+important. It keeps the writing from
+becoming too self conscious and brings
+grace, style and personality.
+Let your hand run as fast as 
+you can while keeping your letters
+regular and consistunt
+Write, as the late Stanley Morison
+says he wrote, ""straight off:"" 
+Sincerely yours
+ James Hayes","n
+After the mastery of
+the letter forms, the running or cursive
+element imn handwriting is the most
+important. 1t keeps thé writing from
+becoming too self conscious and brings
+grace, style and personality.
+Let your hand run as fast as
+you can while keping your letters
+reqular and consistunt.
+Write, as the late Stanley Morison
+says he wrote, straight off:
+Sincerely yours
+James Hayes"
+0.06336088154269973,0.0450070323488045,0.9511,34,ppocr-current,19,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.9590973201692524,692,IMG_030.JPG,e44f177e6f8238342f889bac01a7b48bc329d093754bf828f908f5cf27b0aa6b,981,736,0,es,3373.1,805.0,680,0.9826589595375722,0.9366391184573003,726,18,30,ok,12,grayscale,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.10606060606060606,0.10606060606060606,"Caligrafía & valores 3
+Hércules y el carretero – Fábula de Esopo
+Un carretero conducía su carro por un caminho
+lleno de barro. De pronto, las ruedas se hundieron
+de tal manera que ni i el el esfuerzo de los caballos conseguía desatascarlas.
+El hombre se quedó sin hacer nada, y de vez en cuando invocaba a 
+Hércules para que le ayudase.
+
+Al fin fue el mismísimo Dios quien se presentó 
+ante él y le dijo:
+-""Hombre, cuando arrimes la rueda y espolees a tus 
+caballos, entonces podrás llamar a Hércules para que te
+ayude. Si no eres capaz de mover un dedo para 
+ayudarte a ti mismo, no esperes que ni Hércules 
+ni nadie acuda a socorrerte.""
+sccorosit.
+
+Moraleja: El cielo ayuda a los que se ayudan a 
+sí mismos.
+				     -Esopo.","Caligrafia & valores 3
+Hércules y el carretero - Fabula de Esopo
+Un carretero conducía su carro por un camino
+lleno de barro. De pronto, las ruedas se hundieron
+de tal manera que ni el esfuerzo de los caballos
+conseguía desatascarlas. El hombre se quedó sin
+hacer nada, y de vez en cuando invocaba a
+Hércules para que le ayudase.
+Al fin fue el mismísimo Dios quien se presentó
+n  h e o:
+—""Hombre, cuando arrimes la rueda y espolees a tus
+caballos, entonces podrás llamar a Hércules para que te
+ayude. Si no eres capaz de mover un dedo para
+ayudarte a ti mismo, no esperes que ni Hércules
+ni nadie acuda a socorrerte.""
+scoorte.
+Moraleja: El cielo ayuda a los que se ayudan a
+si mismos.
+-Esopo."
+0.29896907216494845,0.26881720430107525,0.9363,24,ppocr-current,7,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.7999999999999999,73,IMG_0001.JPG.jpeg,34cd9832b4013738349c43b0a0b6de8fbfa45b726225173e73fa93a3e5bd296f,1200,1600,0,unknown,2892.7,805.0,68,0.9315068493150684,0.7010309278350515,97,7,1,ok,5,autocontrast,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.7619047619047619,0.7619047619047619,"ABCDEFGHIJ 
+KLMNOPQRSTUV 
+WXYZ 
+
+abcdefghij
+klmnopqrstuv
+wxyz 
+
+... * ,; : / , ~ + () ? - _ ! . =","ABCDEFGHIJ
+KLMNOPQRSTUV
+WXYZ
+abcdefghij
+kimnopqrstuv
+wxyz
+*,j:/,~+1)?-—1="
+0.5666666666666667,0.559322033898305,0.8732,87,ppocr-current,7,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.5714285714285715,93,IMG_0002.JPG.jpeg,197b7dd1105106af4a65978967e95dd2e5a531772915a629535436bca8ffbb0b,886,1461,0,unknown,3639.6,805.0,78,0.8387096774193549,0.43333333333333335,180,7,2,ok,15,autocontrast,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.9885057471264368,0.9885057471264368,"a b c d e f g h i j k l m
+n o p q r s t u v w x y z 
+
+1 2 3 4 5 6 7 8 9
+
+A B C D E F G H I J K L M
+N O P Q R S T U V W X Y Z 
+
+a b C D E F G H I J K L M N 
+
+O P Q R S T U V W X Y Z","wy yry8fpsqo
+nopqrsfuoxyg
+1234567890
+ABCDEFGHIJKLM
+NOPQRSTUVWXYZ
+a bCDEFGHiJKLMN
+OPQRSTUVWXYZ"
+0.504,0.504,0.8979,57,ppocr-current,7,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.6424870466321244,68,IMG_0003.JPG.jpeg,77824c4c4ff0c8b4f617a70ed0b9e3d6bccf525a33a1cdf3a3365cdbfe92bdee,1600,1468,0,unknown,3588.6,805.0,62,0.9117647058823529,0.496,125,7,3,ok,6,autocontrast,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",1.0,1.0,"a b c d e f g h i
+j k l m n o p q r s
+t u v w x y z
+
+A B C D E F G H I
+J K L M N O P Q R S
+T U V W X Y Z
+
+1 2 3 4 5 6 7 8 9 0","abcdefghi
+Jklmnopgrs
+tUvWXy=
+ABCDEFGHI
+JKLMNOPQRS
+TUVWXYZ
+1234567890"
+0.44166666666666665,0.42735042735042733,0.9495,43,ppocr-current,10,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.6802030456852792,77,IMG_0004.JPG.JPG,4d464d016ee7f8ea96d048be3e70813909a9034760d72496860b97de59071de8,924,736,0,unknown,2929.8,805.0,67,0.8701298701298701,0.5583333333333333,120,9,4,ok,10,autocontrast,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.8867924528301887,0.8867924528301887,"alfabeto
+
+a b c d e f g h i
+j k l m n o p
+q r s t u v w x 
+y z.
+
+A B C D E F G H 
+I J K L M N O P
+Q R S T U V W X 
+Y Z.
+","alfabeto
+ab cdef gh
+i jklmnop
+9 r S T U V W X
+A BCDEFGH
+1JKLMNOP
+QRSTUVWX
+YZ."
+0.514018691588785,0.5047619047619047,0.9278,50,ppocr-current,6,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.6341463414634145,57,IMG_005.JPG.jpg,85007c097d070c5fd9fdb951aac6c40cb7e4773c8d107279a251c92d7b632362,736,736,0,unknown,2442.2,805.0,52,0.9122807017543859,0.48598130841121495,107,6,5,ok,5,autocontrast,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",1.0,1.0,"a b c d e f g h i j
+k l m n o p q r s t 
+u v w x y z
+
+A B C D E F G H I J
+K L M N O P Q R S T 
+U V W X Y Z
+","abcdefghij
+klmnopQrst
+UVWXyz
+ABCDEFGHIJ
+KLMNOPQRST
+UVWXYZ"
+0.25316455696202533,0.25316455696202533,0.8895,11,ppocr-current,6,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.8344370860927153,72,IMG_006.JPG.jpeg,3752b240beecc95f1c09ac705df201f14084410b379c6a77f0774d33fe55f56a,929,1382,4,unknown,3566.4,805.0,63,0.875,0.7974683544303798,79,6,6,ok,5,autocontrast,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",1.0,1.0,"ABCDEFGHI
+JKLMNOPQR
+STUVWXYZ
+1 2 3 4 5 6 7 8 9 0
+
+abcdefghijklmn
+opqrstuvwxyz
+
+","ABCDEFGH I
+JKLMNOPQR
+S+U VWXYZ
+1234567890
+a bc de fghijklmn
+@pqrst0vwxyz"
+0.625,0.625,0.8641,36,ppocr-current,4,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.6103896103896105,66,IMG_007.JPG.jpeg,0108ed56e71de1722e1f169e35a070477f16c13fd01ac15bf94c60a3d0196ff3,406,1599,14,unknown,3479.0,805.0,47,0.7121212121212122,0.5340909090909091,88,4,7,ok,5,autocontrast,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.9642857142857143,0.9642857142857143,"a b c d e f g h i j k l m n
+o p r s t u v w x y z
+ABCDEFGHIJKLMNOPQRSTUV
+WXYZ 1234567890","ancdefghigklmn
+ABGDEFGHIJKLMNOPORSTUV WXYZ1234567890 o pqrot uvwxy"
+0.09734513274336283,0.09734513274336283,0.9344,1,ppocr-current,4,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.911504424778761,113,IMG_008.JPG.jpeg,89672e8ab6f8e64761e560380c0b1c3078ba453a2da28db7852d118950ff3767,504,1599,1,pt,4047.7,805.0,103,0.911504424778761,0.911504424778761,113,2,8,ok,9,autocontrast,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.42105263157894735,0.42105263157894735,"② Biblioteca de anúncios (pesquisar cria-tivos que já estão rodando à mais de 1 semana).
+③ Modelagem do criativo.","② Biblioteca de aníncios (pesquisar cria-
+Tivos que ga estas rodando à mais de1
+semana).
+③ modelagim do criativo."
+0.4090909090909091,0.40458015267175573,0.7535,39,ppocr-current,9,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.6933333333333334,93,IMG_009.JPG.jpeg,c3a5d6881b1b8410f3c0ab7e21bd92169cb81d5871e4d0f18ed75be093d64bdd,263,1600,0,pt,5209.6,805.0,78,0.8387096774193549,0.5909090909090909,132,1,9,ok,15,autocontrast,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.8888888888888888,0.8888888888888888," Você está no caminho certo! Explore mais seus conhecimentos prévios para articulá-los à sua argumentação, fortalecendo sua autoria.","ou está n camino certs! Explrve mais
+sws conhecimants cnios r
+a suo p lentalecend sue autoria"
+0.028169014084507043,0.0,0.9885,2,ppocr-current,5,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,True,0.9857142857142858,69,IMG_010.JPG.jpeg,56548c2209808a90c79c75351e56a7e58559a04c72ffb4240e4ed1127ede516d,394,536,0,en,2090.0,805.0,69,1.0,0.971830985915493,71,5,10,ok,0,autocontrast,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.0,0.0,"If you could teach 
+every child one 
+value, what would
+it be?
+One word.","If you could teach
+every child one
+value, what would
+it be?
+One word."
+0.2837209302325581,0.2783018867924528,0.8167,9,ppocr-current,4,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.7835990888382688,224,IMG_011.JPG.jpeg,607a5ca6f633394dd5cfdf2502dd5ad2b109aa4bf11131ba0664829431ef7999,316,1599,18,pt,5182.4,805.0,172,0.7678571428571429,0.8,215,4,11,ok,34,autocontrast,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.7419354838709677,0.7419354838709677,"David Harvey, em sua obra ""A condição pós-moderna"", 
+utiliza-se de um conceito específico para se referir ao aumento 
+da velocidade nas trocas comerciais e de informações em escala mundial: 
+compressão espaço-tempo.","Davtisd Hlirey, em sua oura ""a condizas yos-modorna"",
+utilip-se de em conceito especipico para se repirir so aummto
+do valudade mas trrss comerciais e de inpormogoes e de
+inprmagses em escalo mundial: compressão espago -Impe"
+0.3313253012048193,0.32727272727272727,0.8903,41,ppocr-current,3,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.7671232876712328,126,IMG_012.JPG.jpeg,e005366a6b6140c3e3ca78536a00ac71a8c264550da2e125419500aa3ee04d65,352,1600,1,pt,4299.0,805.0,112,0.8888888888888888,0.6746987951807228,166,4,12,ok,13,autocontrast,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.6,0.6,"O gráfico 3. Pois a Amilase (enzimas) 
+a aparecer a partir da terceira semana e conti-
+nua a aumentar a sua concentração, demonstran-
+do o início do consumo da ração.","a aparucer a partifi a turceira semana e conti-
+nua a aum entay d sua concentrasão. demonstran
+do o inicio do corsumo da racao"
+0.6470588235294118,0.6470588235294118,0.7777,3,ppocr-current,4,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.43749999999999994,15,IMG_013.JPG.jpeg,82112fbb5fff56e96a7edd975b3f66558501a3c65aea86d2d04646d2f43d1398,233,1600,1,unknown,5368.5,805.0,7,0.4666666666666667,0.4117647058823529,17,1,13,ok,7,autocontrast,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",1.0,1.0,O Poder da Oração,voel dc oracd 1
+0.5,0.5,0.6319,4,ppocr-current,1,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.55,18,IMG_014.JPG.jpeg,ec675df92ad6fb2339e9bf65e5607ea5f8e438ff2ee1940032fdebc855c1ea76,197,1582,0,unknown,3902.1,805.0,11,0.6111111111111112,0.5,22,1,14,ok,7,autocontrast,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",1.0,1.0,O LIVRO : Os Elementos,0 luno. O Elemenis
+0.11560693641618497,0.10982658959537572,0.8867,7,ppocr-current,4,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.9090909090909092,168,IMG_015.JPG.png,91dc38320098c0c5cdeb1286cea018c27ca211e42bf8fedca7be4f91c6f224ac,348,1096,2,pt,4364.1,805.0,155,0.9226190476190477,0.8959537572254336,173,4,15,ok,11,autocontrast,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.37037037037037035,0.37037037037037035,"MÉDIA ARITMÉTICA
+para calcular a média aritmética simples de um conjunto
+de dados, deve-se adicionar todos os seus valores e dividir
+pela quantidade de dados desse conjunto.","MÉDIA ARITMÉTICA
+• para calular a média aritmética simples de um conjunto
+de dados,de-se dicionar Todos os seus valores e dividir
+pela guododode d cdods dese  conjunto."
+0.2088607594936709,0.20382165605095542,0.8454,9,ppocr-current,7,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.8143322475570032,149,IMG_016.PNG.png,35de67b2543cb3364c9c0d71bfa6a9a6143d1ada5bd2a3d4dae391c90e537d1f,752,897,0,unknown,3034.1,805.0,125,0.8389261744966443,0.7911392405063291,158,7,16,ok,24,autocontrast,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.5833333333333334,0.5833333333333334,"Prof. SANDRO CURIÓ
+ANÁLISE COMBINATÓRIA
+→PRINCIPIO MULTIPLICATIVO
+Ex1: 5 CAMISAS, 3 CALÇAS E 2 PARES
+DE SAPATOS.
+DE QUANTAS FORMAS DISTINTAS 
+POSSO ME VESTIR?","PRof. SANDRO CURIO
+ANALISE COMBINATORIA
+PRINCIPio MUnTipLicAtIvO
+X: SCAMiSAS, 3 CALCAS E 2 PARES
+Dpt os.
+DE AUANTAS FORMAS DISTiNTAS
+POSSO ME VESTIR?"
+0.5357142857142857,0.5233644859813084,0.8099,47,ppocr-current,6,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.595505617977528,66,IMG_017.JPG.JPG,571d2c8fc1b53dfeb975af658123e0028a7a0f9f009de3a78fdc4f2578555990,734,736,1,es,2163.4,805.0,53,0.803030303030303,0.4732142857142857,112,6,17,ok,12,autocontrast,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.8947368421052632,0.8947368421052632,"""La risa no tiene tiempo, 
+-luisman
+la imaginación 
+no tiene edad 
+y los sueños son para siempre"".
+		Walt Disney","—luisman
+la imaginavión
+M w 
+ws onms sy h
+para siempre""
+WaliDisney"
+0.7534246575342466,0.7482517482517482,0.8768,25,ppocr-current,7,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.2952029520295203,125,IMG_018.JPG.jpg,cd41400e787fc5f3587079bf1eb9ac5a38836bd34ca6cafb04ca34da98847888,533,695,4,pt,3131.9,805.0,40,0.32,0.273972602739726,146,6,18,ok,81,autocontrast,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.9666666666666667,0.9666666666666667,"Entre ter e ser, 
+prefiro ser. A essência 
+tem valor, as coisas
+tem preço. Todo mundo pode ter
+o que você tem, mas ninguém 
+pode ser o que você é.","pode ser o que vocé e. tem, mas ninguém pooé ter o que você Entre ter e ser,    r prefiro ser. Aesséncia tem valor, ás coisas"
+1.0,1.0,,23,ppocr-current,0,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,,0,IMG_019.PNG,3967648d953b0ab2c587585a497f7056850430188ca6dafa5a7c8336f52e4094,2833,2000,0,unknown,8047.9,805.0,0,,0.0,23,1,19,ok,0,autocontrast,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",1.0,1.0, Vivere Senza Rimpianti,
+0.29743589743589743,0.29743589743589743,0.7864,22,ppocr-current,14,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.7745358090185676,182,IMG_020.JPG,e56c1a25697008d283ebb1bc12d51857a45abd82ade5f374b56f6b70d63c76a2,1410,924,9,pt,3492.1,805.0,146,0.8021978021978022,0.7487179487179487,195,7,20,ok,27,autocontrast,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.5675675675675675,0.5675675675675675,""" A regra é clara:
+— Pessoas curadas curam;
+— Pessoas bonitas elogiam;
+— Atletas incentivam;
+— Ricos apoiam;
+— Felizes inspiram.
+E quem não tem nada de bom para oferecer: julga e enche o saco. ""
+","A regpav e clavva:
+wmm w
+wmm
+一- Pessoas bonitas
+llociam;
+— Atletors inantivarm;
+Ricos aporomm;
+- Felizes inspiromm.
+& quem não tem
+rada de bom para
+oferecer: jiuloa e U
+enche o saco."
+0.2138364779874214,0.1987179487179487,0.8516,32,ppocr-current,19,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.8450244698205547,295,IMG_021.JPG,136de974c621665b61b8d91e1f6ad3bbc05d01cfb5b5473c2233bdc2f5cd8a7e,1103,736,9,pt,3870.9,805.0,259,0.8779661016949153,0.8144654088050315,318,15,21,ok,27,autocontrast,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.5740740740740741,0.5740740740740741,"""TEM GENTE QUE FALA
+QUE NÃO GOSTA DE MIM.
+EU ENTENDO.
+DEVE SER ASTIGMATISMO.
+AQUELE PROBLEMA 
+COM BRILHO.
+PORQUE QUANDO O REFLEXO
+É FORTE DEMAIS, QUEM NÃO TEM FILTRO INTERNO
+SE INCOMODA MESMO.
+BRILHO NATURAL, 
+LUZ PRÓPRIA, 
+E MUITA ALEGRIA DE VIDA 
+DESEQUILIBRAM QUEM 
+FAZ O MAL, VIVE NA SOMBRA...
+AQUI É VIDA REAL.""	
+","11
+TEM GENTE QUE FALA
+QUE NAO GOSTA DE mIm
+UN ND
+DEVE SER ASTIGMATISMO
+AQVELE PROBLEMA
+Com BRiLHO.
+PORQUE UUANDO O REFUEXO
+E FORTE DEMMAIS, QUEM
+NAO TEM FiLTRO INTERNO
+SE INCOmMODA mEsmO.
+BRILHO NATURAL,
+WZ PRO PRIA,
+E MUITA PLE GRIA DEVIDA
+m nm
+FAZ O MAL, VINE NA
+SOMBRA...
+i
+ALQUI E VIDA REAL."
+0.17966101694915254,0.16838487972508592,0.8806,13,ppocr-current,11,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.8448275862068966,285,IMG_022.JPG,6bc1d1e83049759518dd3abad6b2eebf9900d47c8c9f538dd350eb0a8d234dac,837,720,3,pt,2849.6,805.0,245,0.8596491228070176,0.8305084745762712,295,10,22,ok,37,autocontrast,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.41818181818181815,0.41818181818181815,"""Quem não conhece sua história
+ vai falar mal do seu momento, e
+ quem fala mal do seu
+ momento não merece fazer parte
+ da sua história.
+
+Uma pessoa infeliz sente prazer
+em falar mal da vida do
+outro, por isso, continua no
+mesmo lugar. Quem é feliz
+VIVE! Quem é infeliz vive vendo o outro viver.""",""" Duem não conhece sua historia
+vai falar mal do seu momento, e
+m opr pou oop wmbr
+momento não merece fazer parte
+da sua historia.
+Uma pessa infiliz sente prazer
+op ma op goue vopof wr
+outro, por isso, contima no
+mesmo hugar. Luem i feliz
+VIVE! Duem é infeliz vive
+vendo o outro viver"""
+0.2303370786516854,0.21965317919075145,0.8337,38,ppocr-current,9,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.8616352201257862,140,IMG_023.JPG,a60601ac88052debe55eb34db66e12f5b19304d7451121c2df1ac62797b04afe,304,236,0,es,2602.9,805.0,137,0.9785714285714285,0.7696629213483146,178,9,23,ok,3,autocontrast,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.2647058823529412,0.2647058823529412,"""Solo hay dos maneras 
+de vivir tu vida. 
+Una de ellas es,
+Como si nada fuera 
+un milagro y la otra es 
+Como si todo fuera un Milagro""
+
+Albert Einstein 
+Físico alemán
+Jean Ladera","""Solo hay dos maneras
+de vivir tu vida.
+Una de ellas es,
+Como si nada fuera un
+m  h a
+Como si todo fuera un
+Albert Einstein
+Fisico alemán
+ar"
+0.9515789473684211,0.9510117145899893,0.8609,863,ppocr-current,5,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.08871745419479268,87,IMG_024.JPG,ad0e36af176e80586e2dd2b326d78db56d6d79baa012b6a399616f5c1b43f4d4,724,724,0,fr,1641.7,805.0,46,0.5287356321839081,0.04842105263157895,950,20,24,ok,41,autocontrast,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",1.0,1.0,"La natune est le cadeau le plus précieux de la 
+Tenne. Elle nous entoune de beauté, d'harmonie 
+et de vie. Des rayons donés du soleil matinal à la 
+douce leven angentée de la lune, chaque aspect 
+de la natune neflite l'émerveillement et la sénérité. 
+Les fonets vendoyantes, les niviènes qui coulent, les 
+montagnes majestueuses, les Fleurs colorées, les
+et le chant des oiseaux créent un monde à la
+Fois enchanteur et inspinant. La nature n'est 
+pas seulement belle, elle est aussi essentielle à 
+notre existence. Elle nous Fourmit l'ain frais
+que nous nespinons, l'eau. purme que nous burons
+le sol fentile qui produit notre nourniture et
+d'innombrables resounces qui soutiennet la vie.
+Les saisons appontant divensité et charme au 
+monde natural. Le printemps courne la fenne
+de fleurs et de nenouveau, l'été apponte chaleun et abondance, 
+l'automne colone les paysages 
+de feintes dorées, et l'hiver les necouvne d'um
+voile de calme et de beauté.","A'a Bb bc D d Ee FF
+Gg Hl h Jijj Kk Ll
+Mm NnOoPpQq Rr
+Ss TtU uNv Ww ib x
+Yy331234567890"
+0.9163636363636364,0.915129151291513,0.7896,198,ppocr-current,8,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.13068181818181818,77,IMG_025.PNG.png,b2992f43c46c7784d57f24260c4de4110496e1dddbda1cf91393e10464801540,627,605,0,en,2897.1,805.0,23,0.2987012987012987,0.08363636363636363,275,7,25,ok,54,autocontrast,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",1.0,1.0,"Ta secede from the Union and set up another
+government would cause war.
+If go to war with the United 
+States, you wice never you as she has the money conquer her, 
+and the men. 
+If she does not whip you by guns, powder, and steel, she wice starve 
+you to death. -Sam Houston.","Aquiline
+ABC& F
+GHJJL
+MNOPLRSJ
+u888xyz
+abcdofghisklm
+nofgrstuvuxyz
+123y56g8go"
+0.7828282828282829,0.6082949308755761,0.6751,266,ppocr-current,10,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.32699619771863114,130,IMG_026.JPG,3af239e5bb17a1902db2d992cff186bc130606907d11da2a1ced283a19606d18,764,563,0,unknown,3112.7,805.0,86,0.6615384615384615,0.21717171717171718,396,9,26,ok,44,autocontrast,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.9295774647887324,0.9295774647887324,"       A   A   A   B   B   c   C   d   D   e   E   f   F
+
+       g   G  h   H   i  I   k   K  l   L   m  M
+
+       m M  n N   O   O  p P   p  Q   q
+
+       r   R   s   S   t   T   t  V U V   V
+
+       X   X   X   Y   Y   Z   Z   &   &   &
+
+
+        ~: Ludouicus Vicentin. scribebat :~
+
+                + Rome anno domíní +
+
+                     • MDXXII •
+       	     Abcdefghijklmnopqrstuvwxyz.","AubacfoecTn GGHHRII
+NNOTPRe
+RRSSTTJVUV
+xyydad
+: Ludouicus Vicentin.foribebat:
++ Rome anno domíní 
+·MDXXII
+Aabdefngmnmnoprfumey.
+rf"
+0.3400286944045911,0.22241086587436332,0.9341,192,ppocr-current,16,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.7674418604651163,507,IMG_027.JPG,9ec0b50e5fd520f463c256864e87dcd323d87030e072cf8e179b37a446c03bd5,1568,1003,2,unknown,3955.5,805.0,462,0.9112426035502958,0.6628407460545194,697,16,27,ok,43,autocontrast,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.6953125,0.6953125,"                 LITTERA DABREVI
+
+
+     A a b c d e e f g g h i k l m n o p q r s s t u x y z
+             ~: Marcus Antonius Casanova :~
+
+	Pierij vates, laudem sí opera ista merentur,
+	Praxiteli nostro carmina pauca date.
+	Non placet hoc; nostri pietas laudanda Coryti est;
+	Qui dicat haec; nisí vos forsan utruqe monet;
+	Debetis saltem Dijs carmina, ni quoque, et istis
+	Illa datis, iam nos mollia saxa sumus.
+
+ 	Aa Bb C c d D Ee Ff  Gg Hh Ii
+        K Ll Mm Nn O Pp Qq R R S
+        S Tt U Vv X X Y Z & F & r & r
+
+
+       Ludovicus vicentinus scribebat Romae anno
+
+                    salutis MDXXIIII
+
+
+       Dilecto filio Ludovico de Henricis laico
+
+              Vicentino familiari nostro.","LITTERA DABREVI
+Aabcdeefgghiklmnopqrstuxyz
+~: MarcusAntonius asanova:~
+Pierij vates, laudem Si opera ifta merentur,
+Praxiteli noftro carmina pauca date.
+Non placet hoc; nostri pietas laudanda Coryt eft;
+Q ui dicat hæc; nifi vos forfan utruge monet ;
+Debetis Saltem Dijs carmina, ni quod3, et iftis
+Illa datis, iam nos mollia Saxa Sumus.
+AABBCCDDEEFFGGHHJ1
+KLLMMNNOPPO&RRS
+STTUVYXXYZ&E&
+Ludovicus Vvicentinus Scribebat Romae anno
+SI s sniS
+Dilecto filio Ludovico de Henricis laico
+Vicentino familiari nostro."
+0.0,0.0,0.9869,0,ppocr-current,4,rapidocr 3.10.0 · onnxruntime 1.31.1,,True,True,1.0,100,IMG_028.JPG,9959a661032274d1164d6d44df6d97bdd00add5576ddda06d18ac10188ba1e43,1104,736,0,en,1476.9,805.0,100,1.0,1.0,100,4,28,ok,0,autocontrast,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.0,0.0,"Ships dont sink because
+of the water around them,
+ships sink because of the
+water that gets in them.","Ships dont sink because
+of the water around them,
+ships sink because of the
+water that gets in them."
+0.0691358024691358,0.06218905472636816,0.9327,23,ppocr-current,14,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.9607097591888467,384,IMG_029.JPG,6b142ad8db36dc8b493f2ae3ae2921abe608731a063630889a086e32b2abebea,500,386,2,en,3093.1,805.0,379,0.9869791666666666,0.9358024691358025,405,14,29,ok,3,autocontrast,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.16417910447761194,0.16417910447761194,"Dear Mr. Fairbank:
+After the mastery of
+the letter forms, the running or cursive
+element in handwriting is the most
+important. It keeps the writing from
+becoming too self conscious and brings
+grace, style and personality.
+Let your hand run as fast as 
+you can while keeping your letters
+regular and consistunt
+Write, as the late Stanley Morison
+says he wrote, ""straight off:"" 
+Sincerely yours
+ James Hayes","n
+After the mastery of
+the letter forms, the running or cursive
+element imn handwriting is the most
+important. 1t keeps thé writing from
+becoming too self conscious and brings
+grace, style and personality.
+Let your hand run as fast as
+you can while keping your letters
+reqular and consistunt.
+Write, as the late Stanley Morison
+says he wrote, straight off:
+Sincerely yours
+James Hayes"
+0.06887052341597796,0.05063291139240506,0.9481,39,ppocr-current,19,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.9575671852899577,688,IMG_030.JPG,e44f177e6f8238342f889bac01a7b48bc329d093754bf828f908f5cf27b0aa6b,981,736,1,es,3136.3,805.0,677,0.9840116279069767,0.9325068870523416,726,18,30,ok,10,autocontrast,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.10606060606060606,0.10606060606060606,"Caligrafía & valores 3
+Hércules y el carretero – Fábula de Esopo
+Un carretero conducía su carro por un caminho
+lleno de barro. De pronto, las ruedas se hundieron
+de tal manera que ni i el el esfuerzo de los caballos conseguía desatascarlas.
+El hombre se quedó sin hacer nada, y de vez en cuando invocaba a 
+Hércules para que le ayudase.
+
+Al fin fue el mismísimo Dios quien se presentó 
+ante él y le dijo:
+-""Hombre, cuando arrimes la rueda y espolees a tus 
+caballos, entonces podrás llamar a Hércules para que te
+ayude. Si no eres capaz de mover un dedo para 
+ayudarte a ti mismo, no esperes que ni Hércules 
+ni nadie acuda a socorrerte.""
+sccorosit.
+
+Moraleja: El cielo ayuda a los que se ayudan a 
+sí mismos.
+				     -Esopo.","Caligrafia & valores 3
+Hércules y el carretero - Fábula de Esopo
+Un carretero conducía su carro por un camino
+lleno de barro. De pronto, las ruedas se hundieron
+de tal manera que ni el esfuerzo de los caballos
+conseguía desatascarlas. El hombre se quedó sin
+hacer nada, y de vez en cuando invocaba a
+Hércules para que le ayudase.
+Al fin fue el mismísimo Dios quien se presentó
+n  h e o:
+—""Hombre, cuando arrimes la rueda y espolees a tus
+caballos, entonces podrás llamar a Hércules para que te
+ayude. Si no eres capaz de mover un dedo para
+ayudarte a ti mismo, no esperes que ni Hércules
+ni nadie acuda a socorrerte'.""
+scororte.
+Moraleja: El cielo ayuda a los que se ayudan a
+sí mismos.
+-"
+0.30927835051546393,0.27956989247311825,0.87,22,ppocr-current,8,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.7790697674418604,75,IMG_0001.JPG.jpeg,34cd9832b4013738349c43b0a0b6de8fbfa45b726225173e73fa93a3e5bd296f,1200,1600,0,unknown,2926.0,805.0,67,0.8933333333333333,0.6907216494845361,97,7,1,ok,8,clahe,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.7142857142857143,0.7142857142857143,"ABCDEFGHIJ 
+KLMNOPQRSTUV 
+WXYZ 
+
+abcdefghij
+klmnopqrstuv
+wxyz 
+
+... * ,; : / , ~ + () ? - _ ! . =","ABCDEFGHIJ
+KLMNOPQRSTUV
+WXYZ
+abcdefghij
+Kimnopqrstuv
+wxyz
+* ,ji/,~+1)?--1e="
+0.5611111111111111,0.5536723163841808,0.8599,86,ppocr-current,7,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.5766423357664233,94,IMG_0002.JPG.jpeg,197b7dd1105106af4a65978967e95dd2e5a531772915a629535436bca8ffbb0b,886,1461,0,unknown,3650.3,805.0,79,0.8404255319148937,0.4388888888888889,180,7,2,ok,15,clahe,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.9885057471264368,0.9885057471264368,"a b c d e f g h i j k l m
+n o p q r s t u v w x y z 
+
+1 2 3 4 5 6 7 8 9
+
+A B C D E F G H I J K L M
+N O P Q R S T U V W X Y Z 
+
+a b C D E F G H I J K L M N 
+
+O P Q R S T U V W X Y Z","wy yry of opsyo
+nopqrsfxyg
+1234567890
+ABCDEFGHIJKLM
+NOPQRSTUVWXYZ
+a bCDEFGHiJKLMN
+OPQRSTUVWXYZ"
+0.512,0.512,0.896,57,ppocr-current,7,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.6321243523316062,68,IMG_0003.JPG.jpeg,77824c4c4ff0c8b4f617a70ed0b9e3d6bccf525a33a1cdf3a3365cdbfe92bdee,1600,1468,0,unknown,4053.7,805.0,61,0.8970588235294118,0.488,125,7,3,ok,7,clahe,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",1.0,1.0,"a b c d e f g h i
+j k l m n o p q r s
+t u v w x y z
+
+A B C D E F G H I
+J K L M N O P Q R S
+T U V W X Y Z
+
+1 2 3 4 5 6 7 8 9 0","abcdefghi
+Jklmnopgrs
+CUVWxyZ
+ABCDEFGHI
+JKLMNOPQRS
+TUVWXYZ
+1234567890"
+0.5083333333333333,0.49572649572649574,0.8843,43,ppocr-current,11,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.5989847715736041,77,IMG_0004.JPG.JPG,4d464d016ee7f8ea96d048be3e70813909a9034760d72496860b97de59071de8,924,736,0,unknown,2695.0,805.0,59,0.7662337662337663,0.49166666666666664,120,9,4,ok,18,clahe,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.9056603773584906,0.9056603773584906,"alfabeto
+
+a b c d e f g h i
+j k l m n o p
+q r s t u v w x 
+y z.
+
+A B C D E F G H 
+I J K L M N O P
+Q R S T U V W X 
+Y Z.
+","alfabeto
+ybtapoqo i jklmnop
+9 r S T U V W X
+Z
+A BCDEFGH
+1JKIMNOP
+QRSTUVWX
+YZ."
+0.5327102803738317,0.5238095238095238,0.9378,50,ppocr-current,6,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.6097560975609756,57,IMG_005.JPG.jpg,85007c097d070c5fd9fdb951aac6c40cb7e4773c8d107279a251c92d7b632362,736,736,0,unknown,1955.2,805.0,50,0.8771929824561403,0.4672897196261682,107,6,5,ok,7,clahe,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",1.0,1.0,"a b c d e f g h i j
+k l m n o p q r s t 
+u v w x y z
+
+A B C D E F G H I J
+K L M N O P Q R S T 
+U V W X Y Z
+","abcdefghij
+klmnoparst
+UVWXYZ
+ABCDEFGHIJ
+KLMNOPQRST
+UVWXYZ"
+0.3670886075949367,0.3670886075949367,0.8585,15,ppocr-current,6,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.7172413793103448,66,IMG_006.JPG.jpeg,3752b240beecc95f1c09ac705df201f14084410b379c6a77f0774d33fe55f56a,929,1382,2,unknown,3190.9,805.0,52,0.7878787878787878,0.6582278481012658,79,6,6,ok,12,clahe,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.8666666666666667,0.8666666666666667,"ABCDEFGHI
+JKLMNOPQR
+STUVWXYZ
+1 2 3 4 5 6 7 8 9 0
+
+abcdefghijklmn
+opqrstuvwxyz
+
+","ABCDEFGHI
+JKLMNOPQR
+S+ UVWX YZ
+1234567890
+a bcdefghijklmn Ehx^g2b0"
+0.5113636363636364,0.5113636363636364,0.8587,38,ppocr-current,3,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.6231884057971014,50,IMG_007.JPG.jpeg,0108ed56e71de1722e1f169e35a070477f16c13fd01ac15bf94c60a3d0196ff3,406,1599,0,unknown,3510.0,805.0,43,0.86,0.48863636363636365,88,4,7,ok,7,clahe,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.7857142857142857,0.7857142857142857,"a b c d e f g h i j k l m n
+o p r s t u v w x y z
+ABCDEFGHIJKLMNOPQRSTUV
+WXYZ 1234567890","abcdefghigklmm o p q r o t u v w xy
+WXYZ1234567890"
+0.12389380530973451,0.12389380530973451,0.9271,3,ppocr-current,4,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.8977777777777778,112,IMG_008.JPG.jpeg,89672e8ab6f8e64761e560380c0b1c3078ba453a2da28db7852d118950ff3767,504,1599,2,pt,3873.8,805.0,101,0.9017857142857143,0.8938053097345132,113,2,8,ok,9,clahe,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.5263157894736842,0.5263157894736842,"② Biblioteca de anúncios (pesquisar cria-tivos que já estão rodando à mais de 1 semana).
+③ Modelagem do criativo.","② Biblioteca de aniíncios pesquisar cria-
+Tivos que ga estas rodando à mais de1
+semana).
+③ modelagim do criativo"
+0.6742424242424242,0.6717557251908397,0.7443,71,ppocr-current,8,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.44559585492227977,61,IMG_009.JPG.jpeg,c3a5d6881b1b8410f3c0ab7e21bd92169cb81d5871e4d0f18ed75be093d64bdd,263,1600,0,pt,5466.9,805.0,43,0.7049180327868853,0.32575757575757575,132,1,9,ok,18,clahe,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.9444444444444444,0.9444444444444444," Você está no caminho certo! Explore mais seus conhecimentos prévios para articulá-los à sua argumentação, fortalecendo sua autoria.","Sou igm r Exple mais
+cuenuu Em mios arlicube-bs
+a lentalecend"
+0.028169014084507043,0.0,0.9972,2,ppocr-current,5,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,True,0.9857142857142858,69,IMG_010.JPG.jpeg,56548c2209808a90c79c75351e56a7e58559a04c72ffb4240e4ed1127ede516d,394,536,0,en,1448.1,805.0,69,1.0,0.971830985915493,71,5,10,ok,0,clahe,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.0,0.0,"If you could teach 
+every child one 
+value, what would
+it be?
+One word.","If you could teach
+every child one
+value, what would
+it be?
+One word."
+0.2744186046511628,0.2688679245283019,0.8371,10,ppocr-current,4,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.7945205479452054,223,IMG_011.JPG.jpeg,607a5ca6f633394dd5cfdf2502dd5ad2b109aa4bf11131ba0664829431ef7999,316,1599,18,pt,3935.4,805.0,174,0.7802690582959642,0.8093023255813954,215,4,11,ok,31,clahe,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.7419354838709677,0.7419354838709677,"David Harvey, em sua obra ""A condição pós-moderna"", 
+utiliza-se de um conceito específico para se referir ao aumento 
+da velocidade nas trocas comerciais e de informações em escala mundial: 
+compressão espaço-tempo.","Dovin Harrey,em sua caura ""a condizas ypes-mederna"",
+utilip-se de em conceito especipico para se reprir so aumoto
+da valádade mas trorss comercisis e de inpormogoés e de
+inprmagsts em escalo mundial: compressão espago-Impo."
+0.43373493975903615,0.43636363636363634,0.8576,55,ppocr-current,10,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.6787003610108303,111,IMG_012.JPG.jpeg,e005366a6b6140c3e3ca78536a00ac71a8c264550da2e125419500aa3ee04d65,352,1600,0,pt,4406.8,805.0,94,0.8468468468468469,0.5662650602409639,166,4,12,ok,17,clahe,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.9,0.9,"O gráfico 3. Pois a Amilase (enzimas) 
+a aparecer a partir da terceira semana e conti-
+nua a aumentar a sua concentração, demonstran-
+do o início do consumo da ração.","gralico ase (enzumas com
+aparucer aterceiraseme
+vvu umentar swnconcenracao demonstran
+nicio do consumo da ração"
+1.0,1.0,,17,ppocr-current,0,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,,0,IMG_013.JPG.jpeg,82112fbb5fff56e96a7edd975b3f66558501a3c65aea86d2d04646d2f43d1398,233,1600,0,unknown,5224.5,805.0,0,,0.0,17,1,13,ok,0,clahe,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",1.0,1.0,O Poder da Oração,
+0.9545454545454546,0.9545454545454546,0.4418,15,ppocr-current,1,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.06896551724137931,7,IMG_014.JPG.jpeg,ec675df92ad6fb2339e9bf65e5607ea5f8e438ff2ee1940032fdebc855c1ea76,197,1582,0,unknown,3069.7,805.0,1,0.14285714285714285,0.045454545454545456,22,1,14,ok,6,clahe,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",1.0,1.0,O LIVRO : Os Elementos,Sa 0000
+0.08092485549132948,0.06936416184971098,0.8868,4,ppocr-current,4,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.9329446064139942,170,IMG_015.JPG.png,91dc38320098c0c5cdeb1286cea018c27ca211e42bf8fedca7be4f91c6f224ac,348,1096,1,pt,3176.8,805.0,160,0.9411764705882353,0.9248554913294798,173,4,15,ok,9,clahe,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.25925925925925924,0.25925925925925924,"MÉDIA ARITMÉTICA
+para calcular a média aritmética simples de um conjunto
+de dados, deve-se adicionar todos os seus valores e dividir
+pela quantidade de dados desse conjunto.","MÉDIA ARITMÉTICA
+ para calular a média aritmética simples de um conjunto
+de dados, deve-se adicionar Tods os ses valores e dividir
+pela quondedode d dodes dese  conjunto."
+0.2848101265822785,0.2802547770700637,0.8518,16,ppocr-current,7,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.7533333333333333,142,IMG_016.PNG.png,35de67b2543cb3364c9c0d71bfa6a9a6143d1ada5bd2a3d4dae391c90e537d1f,752,897,0,unknown,1717.5,805.0,113,0.795774647887324,0.7151898734177216,158,7,16,ok,29,clahe,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.7916666666666666,0.7916666666666666,"Prof. SANDRO CURIÓ
+ANÁLISE COMBINATÓRIA
+→PRINCIPIO MULTIPLICATIVO
+Ex1: 5 CAMISAS, 3 CALÇAS E 2 PARES
+DE SAPATOS.
+DE QUANTAS FORMAS DISTINTAS 
+POSSO ME VESTIR?","PRof. SANDRO CURIO
+ANALISE COMBINATORIA
+PRincipio MunTipLicativO
+xSCAMiSAS, 3CALCAS E 2PARES
+t os.
+DE AUANTAS FORMAS DISTiNTAS
+POSSOME VESTIR?"
+0.4375,0.411214953271028,0.8767,36,ppocr-current,6,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.6702127659574468,76,IMG_017.JPG.JPG,571d2c8fc1b53dfeb975af658123e0028a7a0f9f009de3a78fdc4f2578555990,734,736,0,es,1494.8,805.0,63,0.8289473684210527,0.5625,112,6,17,ok,13,clahe,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.631578947368421,0.631578947368421,"""La risa no tiene tiempo, 
+-luisman
+la imaginación 
+no tiene edad 
+y los sueños son para siempre"".
+		Walt Disney","-luisman
+la imaginación
+no tiene edad
+urs onmo ey h
+para siempre"" WaliDisney"
+0.6986301369863014,0.7132867132867133,0.9592,22,ppocr-current,7,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.4305555555555555,142,IMG_018.JPG.jpg,cd41400e787fc5f3587079bf1eb9ac5a38836bd34ca6cafb04ca34da98847888,533,695,18,pt,1984.4,805.0,62,0.43661971830985913,0.4246575342465753,146,6,18,ok,62,clahe,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",1.0,1.0,"Entre ter e ser, 
+prefiro ser. A essência 
+tem valor, as coisas
+tem preço. Todo mundo pode ter
+o que você tem, mas ninguém 
+pode ser o que você é.","pode ser o que vocé e. pooe ter o que você tem, mas ninguém Entre ter e ser, tem preco. Todo mundo prefiro ser. Aesséncia tem valor, as coisas"
+0.7391304347826086,0.7272727272727273,0.6487,12,ppocr-current,2,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.3529411764705882,11,IMG_019.PNG,3967648d953b0ab2c587585a497f7056850430188ca6dafa5a7c8336f52e4094,2833,2000,0,unknown,5403.9,805.0,6,0.5454545454545454,0.2608695652173913,23,1,19,ok,5,clahe,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.6666666666666666,0.6666666666666666, Vivere Senza Rimpianti,trrss Senza
+0.3128205128205128,0.3076923076923077,0.8177,29,ppocr-current,15,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.7663043478260869,173,IMG_020.JPG,e56c1a25697008d283ebb1bc12d51857a45abd82ade5f374b56f6b70d63c76a2,1410,924,7,pt,2471361.3,805.0,141,0.815028901734104,0.7230769230769231,195,7,20,ok,25,clahe,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.6216216216216216,0.6216216216216216,""" A regra é clara:
+— Pessoas curadas curam;
+— Pessoas bonitas elogiam;
+— Atletas incentivam;
+— Ricos apoiam;
+— Felizes inspiram.
+E quem não tem nada de bom para oferecer: julga e enche o saco. ""
+","A regrav e clavva:
+wrm wo
+mmm
+Pessoas bonitas
+llociam;
+—Atletors inantivam;
+Ricos apoiomn;
+Felizes inspirom.
+umb  não tem
+rada de bom para
+oferecer: jiloya e N
+enche o saco."
+0.24528301886792453,0.23717948717948717,0.8791,50,ppocr-current,18,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.8251273344651953,271,IMG_021.JPG,136de974c621665b61b8d91e1f6ad3bbc05d01cfb5b5473c2233bdc2f5cd8a7e,1103,736,3,pt,3286.1,805.0,243,0.8966789667896679,0.7641509433962265,318,15,21,ok,25,clahe,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.5740740740740741,0.5740740740740741,"""TEM GENTE QUE FALA
+QUE NÃO GOSTA DE MIM.
+EU ENTENDO.
+DEVE SER ASTIGMATISMO.
+AQUELE PROBLEMA 
+COM BRILHO.
+PORQUE QUANDO O REFLEXO
+É FORTE DEMAIS, QUEM NÃO TEM FILTRO INTERNO
+SE INCOMODA MESMO.
+BRILHO NATURAL, 
+LUZ PRÓPRIA, 
+E MUITA ALEGRIA DE VIDA 
+DESEQUILIBRAM QUEM 
+FAZ O MAL, VIVE NA SOMBRA...
+AQUI É VIDA REAL.""	
+","TEM GENTE QUE FALA
+QUE NAO GOSTA DE mIm
+UNND
+DEVE SER ASTIGMATISMO
+AQVELE PROBBLEMA
+Com BRiLHO.
+PORQUE UUANDO O REFUEXO
+E FORTE DEMMAIS ouEm
+NAO TEM FiLTRO INTERNO
+  .
+BRILHO NATURAL,
+WZ PRO PRIA,
+E MUITA PLEGRIA DEVIDA
+e nm
+FAZ O MAL, VIVE NA
+SOMBRA...
+AQVI E VIDA REAL."
+0.25084745762711863,0.24054982817869416,0.8504,29,ppocr-current,11,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.7943262411347517,269,IMG_022.JPG,6bc1d1e83049759518dd3abad6b2eebf9900d47c8c9f538dd350eb0a8d234dac,837,720,3,pt,2358.2,805.0,224,0.8327137546468402,0.7593220338983051,295,10,22,ok,42,clahe,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.4909090909090909,0.4909090909090909,"""Quem não conhece sua história
+ vai falar mal do seu momento, e
+ quem fala mal do seu
+ momento não merece fazer parte
+ da sua história.
+
+Uma pessoa infeliz sente prazer
+em falar mal da vida do
+outro, por isso, continua no
+mesmo lugar. Quem é feliz
+VIVE! Quem é infeliz vive vendo o outro viver.""","""Duem não conhece sua historia
+nu m o yo ro on
+m opr gou oop wmtor
+momento não merece fazer parte
+da sua historia.
+Uma pessoa infeliz sente prazer
+op oa op goue vopof wr
+outro, por iso, contima no
+mesmo lugar. Duem i feliz
+VIVE! Duem é infeliz vive
+vendo o outro viver."
+0.16853932584269662,0.15606936416184972,0.901,18,ppocr-current,10,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.8757396449704142,160,IMG_023.JPG,a60601ac88052debe55eb34db66e12f5b19304d7451121c2df1ac62797b04afe,304,236,0,es,3102.4,805.0,148,0.925,0.8314606741573034,178,9,23,ok,12,clahe,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.29411764705882354,0.29411764705882354,"""Solo hay dos maneras 
+de vivir tu vida. 
+Una de ellas es,
+Como si nada fuera 
+un milagro y la otra es 
+Como si todo fuera un Milagro""
+
+Albert Einstein 
+Físico alemán
+Jean Ladera","vonu rop hy 
+de vivir tu vida
+Una de ellas es,
+Como si nada fuera un
+milagro y la otra es
+Como si todo fuera un
+Milagro""
+Alart Ginstein
+Fisico alemán
+JeanLadera"
+0.9642105263157895,0.9637912673056444,0.8506,884,ppocr-current,4,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.06692913385826772,66,IMG_024.JPG,ad0e36af176e80586e2dd2b326d78db56d6d79baa012b6a399616f5c1b43f4d4,724,724,0,fr,2320.7,805.0,34,0.5151515151515151,0.035789473684210524,950,20,24,ok,32,clahe,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",1.0,1.0,"La natune est le cadeau le plus précieux de la 
+Tenne. Elle nous entoune de beauté, d'harmonie 
+et de vie. Des rayons donés du soleil matinal à la 
+douce leven angentée de la lune, chaque aspect 
+de la natune neflite l'émerveillement et la sénérité. 
+Les fonets vendoyantes, les niviènes qui coulent, les 
+montagnes majestueuses, les Fleurs colorées, les
+et le chant des oiseaux créent un monde à la
+Fois enchanteur et inspinant. La nature n'est 
+pas seulement belle, elle est aussi essentielle à 
+notre existence. Elle nous Fourmit l'ain frais
+que nous nespinons, l'eau. purme que nous burons
+le sol fentile qui produit notre nourniture et
+d'innombrables resounces qui soutiennet la vie.
+Les saisons appontant divensité et charme au 
+monde natural. Le printemps courne la fenne
+de fleurs et de nenouveau, l'été apponte chaleun et abondance, 
+l'automne colone les paysages 
+de feintes dorées, et l'hiver les necouvne d'um
+voile de calme et de beauté.","A'a Bb bc D d Ee FF
+Gg Slh Jij KkLl
+Mm Nn OoPpQq Rr
+Yy3z1234567890"
+0.9163636363636364,0.915129151291513,0.8461,204,ppocr-current,8,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.1329479768786127,71,IMG_025.PNG.png,b2992f43c46c7784d57f24260c4de4110496e1dddbda1cf91393e10464801540,627,605,0,en,2429.3,805.0,23,0.323943661971831,0.08363636363636363,275,7,25,ok,48,clahe,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",1.0,1.0,"Ta secede from the Union and set up another
+government would cause war.
+If go to war with the United 
+States, you wice never you as she has the money conquer her, 
+and the men. 
+If she does not whip you by guns, powder, and steel, she wice starve 
+you to death. -Sam Houston.","Aquiline
+BC&F
+GHJJ
+MNOPLRSJ
+hx8&n
+abcdofgfisklm
+nofgrstuvmxy
+125y56g8go"
+0.8106060606060606,0.6589861751152074,0.7109,288,ppocr-current,8,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.300990099009901,109,IMG_026.JPG,3af239e5bb17a1902db2d992cff186bc130606907d11da2a1ced283a19606d18,764,563,1,unknown,2973.8,805.0,76,0.6972477064220184,0.1919191919191919,396,9,26,ok,32,clahe,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.9436619718309859,0.9436619718309859,"       A   A   A   B   B   c   C   d   D   e   E   f   F
+
+       g   G  h   H   i  I   k   K  l   L   m  M
+
+       m M  n N   O   O  p P   p  Q   q
+
+       r   R   s   S   t   T   t  V U V   V
+
+       X   X   X   Y   Y   Z   Z   &   &   &
+
+
+        ~: Ludouicus Vicentin. scribebat :~
+
+                + Rome anno domíní +
+
+                     • MDXXII •
+       	     Abcdefghijklmnopqrstuvwxyz.","NOTPR
+RRSSTTTVUV
+xxyyzdad
+: Ludonicus Vicentin.foribebat
++ Rome anno domíní 
+·MDXXII
+Abdenfrgmbormopyfumy.
+rf"
+0.3400286944045911,0.21901528013582344,0.9332,190,ppocr-current,16,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.7651452282157677,508,IMG_027.JPG,9ec0b50e5fd520f463c256864e87dcd323d87030e072cf8e179b37a446c03bd5,1568,1003,1,unknown,4662.9,805.0,461,0.90748031496063,0.6614060258249641,697,16,27,ok,46,clahe,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.703125,0.703125,"                 LITTERA DABREVI
+
+
+     A a b c d e e f g g h i k l m n o p q r s s t u x y z
+             ~: Marcus Antonius Casanova :~
+
+	Pierij vates, laudem sí opera ista merentur,
+	Praxiteli nostro carmina pauca date.
+	Non placet hoc; nostri pietas laudanda Coryti est;
+	Qui dicat haec; nisí vos forsan utruqe monet;
+	Debetis saltem Dijs carmina, ni quoque, et istis
+	Illa datis, iam nos mollia saxa sumus.
+
+ 	Aa Bb C c d D Ee Ff  Gg Hh Ii
+        K Ll Mm Nn O Pp Qq R R S
+        S Tt U Vv X X Y Z & F & r & r
+
+
+       Ludovicus vicentinus scribebat Romae anno
+
+                    salutis MDXXIIII
+
+
+       Dilecto filio Ludovico de Henricis laico
+
+              Vicentino familiari nostro.","LITTERA DABREVI
+Aabcdedfgghiklmnopqrsstuxyz
+~: Marcus Antonius (asanova:~
+Pierij vates, laudem Si opera ifta merentur,
+Praxiteli noftro carmina pauca date.
+Non placet hoc; noftri pietas laudanda Coryt eft;
+Q ui dicat hæc; nifi vos forfan utruge monet ;
+Debetis Saltem Dijs carmina, ni quod3, et iftis
+Illa datis,iam nos mollia Saxa Sumus.
+AABBCCDDEEF℉GGHHJ1
+KLLMMNNOPPORRS
+STTUVYXXYZ&E&
+Ludovicus Vicentinus Scribebat Romae anno
+SlI s sIiI
+Dilecto filio Ludovico de Henricis laico
+Vicentino familiari nostro."
+0.4,0.43,0.7774,36,ppocr-current,4,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.7317073170731707,64,IMG_028.JPG,9959a661032274d1164d6d44df6d97bdd00add5576ddda06d18ac10188ba1e43,1104,736,0,en,2270.6,805.0,60,0.9375,0.6,100,4,28,ok,4,clahe,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.5263157894736842,0.5263157894736842,"Ships dont sink because
+of the water around them,
+ships sink because of the
+water that gets in them.","Ships dont sink because
+   e o
+y o s  r
+water that gets in them."
+0.0962962962962963,0.08955223880597014,0.9051,31,ppocr-current,14,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.9410256410256411,375,IMG_029.JPG,6b142ad8db36dc8b493f2ae3ae2921abe608731a063630889a086e32b2abebea,500,386,1,en,3068.8,805.0,367,0.9786666666666667,0.9061728395061729,405,14,29,ok,7,clahe,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.208955223880597,0.208955223880597,"Dear Mr. Fairbank:
+After the mastery of
+the letter forms, the running or cursive
+element in handwriting is the most
+important. It keeps the writing from
+becoming too self conscious and brings
+grace, style and personality.
+Let your hand run as fast as 
+you can while keeping your letters
+regular and consistunt
+Write, as the late Stanley Morison
+says he wrote, ""straight off:"" 
+Sincerely yours
+ James Hayes","n
+After the mastery of
+the letter forms, the running or cursive
+element in handwriting is the most
+important. 1t keeps thé writing from
+becoming too self conscious and brings
+grace, style and personality.
+Let your hand run as fast as
+you can while keping your letters
+reqular and consistunt.
+Write,as the late Stanley Morison
+says he wrote, straight off:
+sino hns
+James Hayes"
+0.06336088154269973,0.04360056258790436,0.954,31,ppocr-current,19,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.9570724841660803,695,IMG_030.JPG,e44f177e6f8238342f889bac01a7b48bc329d093754bf828f908f5cf27b0aa6b,981,736,0,es,3805.2,805.0,680,0.9784172661870504,0.9366391184573003,726,18,30,ok,15,clahe,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.09848484848484848,0.09848484848484848,"Caligrafía & valores 3
+Hércules y el carretero – Fábula de Esopo
+Un carretero conducía su carro por un caminho
+lleno de barro. De pronto, las ruedas se hundieron
+de tal manera que ni i el el esfuerzo de los caballos conseguía desatascarlas.
+El hombre se quedó sin hacer nada, y de vez en cuando invocaba a 
+Hércules para que le ayudase.
+
+Al fin fue el mismísimo Dios quien se presentó 
+ante él y le dijo:
+-""Hombre, cuando arrimes la rueda y espolees a tus 
+caballos, entonces podrás llamar a Hércules para que te
+ayude. Si no eres capaz de mover un dedo para 
+ayudarte a ti mismo, no esperes que ni Hércules 
+ni nadie acuda a socorrerte.""
+sccorosit.
+
+Moraleja: El cielo ayuda a los que se ayudan a 
+sí mismos.
+				     -Esopo.","Caligrafía & valores 3
+Hércules y el carretero - Fabula de Esopo
+Un carretero conducía su carro por un camino
+lleno de barro. De pronto, las ruedas se hundieron
+de tal manera que ni el esfuerzo de los caballos
+conseguía desatascarlas. El hombre se quedó sin
+hacer nada, y de vez en cuando invocaba a
+Hércules para que le ayudase.
+Al fin fue el mismisimo Dios quien se presentó
+h d h e do
+—""Hombre, cuando arrimes la rueda y espolees a tus
+caballos, entonces podrás llamar a Hércules para que te
+ayude. Si no eres capaz de mover un dedo para
+ayudarte a ti mismo, no esperes que ni Hércules
+ni nadie acuda a socorrerte.""
+sceosonte.
+Moraleja: El cielo ayuda a los que se ayudan a
+sí mismos.
+-Esopo."
+0.35051546391752575,0.3225806451612903,0.8927,30,ppocr-current,8,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.7682926829268293,67,IMG_0001.JPG.jpeg,34cd9832b4013738349c43b0a0b6de8fbfa45b726225173e73fa93a3e5bd296f,1200,1600,0,unknown,3416.8,805.0,63,0.9402985074626866,0.6494845360824743,97,7,1,ok,4,sauvola,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.7142857142857143,0.7142857142857143,"ABCDEFGHIJ 
+KLMNOPQRSTUV 
+WXYZ 
+
+abcdefghij
+klmnopqrstuv
+wxyz 
+
+... * ,; : / , ~ + () ? - _ ! . =","ABCDEFGHIJ
+KLMNOPQRSTUV
+WXYZ
+abcdefghij
+Klmnopqrstuv
+wxyz
+0 ~ +11?-"
+0.5166666666666667,0.519774011299435,0.803,83,ppocr-current,8,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.6330935251798562,98,IMG_0002.JPG.jpeg,197b7dd1105106af4a65978967e95dd2e5a531772915a629535436bca8ffbb0b,886,1461,1,unknown,4789.0,805.0,88,0.8979591836734694,0.4888888888888889,180,7,2,ok,9,sauvola,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.7471264367816092,0.7471264367816092,"a b c d e f g h i j k l m
+n o p q r s t u v w x y z 
+
+1 2 3 4 5 6 7 8 9
+
+A B C D E F G H I J K L M
+N O P Q R S T U V W X Y Z 
+
+a b C D E F G H I J K L M N 
+
+O P Q R S T U V W X Y Z","a b c d e ) hiklm
+11162890
+GHIJKLI
+NOPQRSTUVWXY
+a b C D E FGH I J KLM N 1
+C P Q R S T U V XV X Y Z"
+0.48,0.48,0.8926,53,ppocr-current,7,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.6598984771573604,72,IMG_0003.JPG.jpeg,77824c4c4ff0c8b4f617a70ed0b9e3d6bccf525a33a1cdf3a3365cdbfe92bdee,1600,1468,0,unknown,6761.1,805.0,65,0.9027777777777778,0.52,125,7,3,ok,7,sauvola,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.9516129032258065,0.9516129032258065,"a b c d e f g h i
+j k l m n o p q r s
+t u v w x y z
+
+A B C D E F G H I
+J K L M N O P Q R S
+T U V W X Y Z
+
+1 2 3 4 5 6 7 8 9 0","a b cd cf gh i
+KImnopqrs
+tUVWxyZ
+ABCDEFGHI
+JKLMNOPQRS
+TUVWXYZ
+1234567890"
+0.3333333333333333,0.3162393162393162,0.849,26,ppocr-current,9,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.7476635514018691,94,IMG_0004.JPG.JPG,4d464d016ee7f8ea96d048be3e70813909a9034760d72496860b97de59071de8,924,736,0,unknown,4271.1,805.0,80,0.851063829787234,0.6666666666666666,120,9,4,ok,14,sauvola,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.660377358490566,0.660377358490566,"alfabeto
+
+a b c d e f g h i
+j k l m n o p
+q r s t u v w x 
+y z.
+
+A B C D E F G H 
+I J K L M N O P
+Q R S T U V W X 
+Y Z.
+","Olfabero
+a b c d e f q h
+i jk l m n o p
+9 r S T U V w'x
+y 2.
+A BCDEFGH
+1JKIMNOP
+QR STUVWX
+Y Z."
+0.48598130841121495,0.47619047619047616,0.922,50,ppocr-current,6,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.6707317073170732,57,IMG_005.JPG.jpg,85007c097d070c5fd9fdb951aac6c40cb7e4773c8d107279a251c92d7b632362,736,736,0,unknown,2804.3,805.0,55,0.9649122807017544,0.514018691588785,107,6,5,ok,2,sauvola,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",1.0,1.0,"a b c d e f g h i j
+k l m n o p q r s t 
+u v w x y z
+
+A B C D E F G H I J
+K L M N O P Q R S T 
+U V W X Y Z
+","abcdefghij
+klmnopQrst
+uvwXyz
+ABCDEFGHIJ
+KLMNOPQRST
+UVWXYZ"
+0.5443037974683544,0.5443037974683544,0.8291,11,ppocr-current,6,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.7314285714285714,96,IMG_006.JPG.jpeg,3752b240beecc95f1c09ac705df201f14084410b379c6a77f0774d33fe55f56a,929,1382,28,unknown,3707.9,805.0,64,0.6666666666666666,0.810126582278481,79,6,6,ok,4,sauvola,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",2.3333333333333335,2.3333333333333335,"ABCDEFGHI
+JKLMNOPQR
+STUVWXYZ
+1 2 3 4 5 6 7 8 9 0
+
+abcdefghijklmn
+opqrstuvwxyz
+
+","A B C D E F G H I
+J K L M NO PQ R
+S + U V W X Y Z
+1234567890
+u b c d e fg h ijklmn o pqrstuvwxyz"
+0.7727272727272727,0.7727272727272727,0.8347,20,ppocr-current,4,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.25641025641025644,68,IMG_007.JPG.jpeg,0108ed56e71de1722e1f169e35a070477f16c13fd01ac15bf94c60a3d0196ff3,406,1599,0,unknown,5244.5,805.0,20,0.29411764705882354,0.22727272727272727,88,4,7,ok,48,sauvola,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.9642857142857143,0.9642857142857143,"a b c d e f g h i j k l m n
+o p r s t u v w x y z
+ABCDEFGHIJKLMNOPQRSTUV
+WXYZ 1234567890","ABCDEFGHIJRLMNOPOASTUV abcdefghigklmm  p qr pt uvwxyz
+WXYZ1234567890"
+0.08849557522123894,0.08849557522123894,0.9356,2,ppocr-current,4,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.9244444444444444,112,IMG_008.JPG.jpeg,89672e8ab6f8e64761e560380c0b1c3078ba453a2da28db7852d118950ff3767,504,1599,1,pt,3987.3,805.0,104,0.9285714285714286,0.9203539823008849,113,2,8,ok,7,sauvola,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.47368421052631576,0.47368421052631576,"② Biblioteca de anúncios (pesquisar cria-tivos que já estão rodando à mais de 1 semana).
+③ Modelagem do criativo.","② Biblioteca de aninciss (pesquisar cria-
+tivos que ga estãs rodando à mais de1
+semana).
+③ modelagem do crativo."
+0.5075757575757576,0.5038167938931297,0.8097,52,ppocr-current,7,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.6132075471698113,80,IMG_009.JPG.jpeg,c3a5d6881b1b8410f3c0ab7e21bd92169cb81d5871e4d0f18ed75be093d64bdd,263,1600,0,pt,5738.2,805.0,65,0.8125,0.49242424242424243,132,1,9,ok,15,sauvola,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.8888888888888888,0.8888888888888888," Você está no caminho certo! Explore mais seus conhecimentos prévios para articulá-los à sua argumentação, fortalecendo sua autoria.","ou caminls cert! Explore mais
+sws Conhecimmntes alicub-b
+fentalecend sue auloria"
+0.11267605633802817,0.08695652173913043,0.9035,4,ppocr-current,5,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.9130434782608696,67,IMG_010.JPG.jpeg,56548c2209808a90c79c75351e56a7e58559a04c72ffb4240e4ed1127ede516d,394,536,0,en,2169.7,805.0,63,0.9402985074626866,0.8873239436619719,71,5,10,ok,4,sauvola,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.2857142857142857,0.2857142857142857,"If you could teach 
+every child one 
+value, what would
+it be?
+One word.","If you could teach
+every_child one
+value, what would
+it be?
+ore Wrd"
+0.4186046511627907,0.41509433962264153,0.6976,25,ppocr-current,4,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.6729857819905214,207,IMG_011.JPG.jpeg,607a5ca6f633394dd5cfdf2502dd5ad2b109aa4bf11131ba0664829431ef7999,316,1599,17,pt,6069.7,805.0,142,0.6859903381642513,0.6604651162790698,215,4,11,ok,48,sauvola,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",1.0,1.0,"David Harvey, em sua obra ""A condição pós-moderna"", 
+utiliza-se de um conceito específico para se referir ao aumento 
+da velocidade nas trocas comerciais e de informações em escala mundial: 
+compressão espaço-tempo.","Nuvsi! H ney, er sua uC cindigis y miderna
+utilp se isi im cnceito espscifis para se reprir sos sumoto
+wi valitstirde mas trras comerciais e de inpormogs e de.
+inprmags im escale muntal: umpressão espio Impo"
+0.3192771084337349,0.3151515151515151,0.9052,41,ppocr-current,3,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.7766323024054984,125,IMG_012.JPG.jpeg,e005366a6b6140c3e3ca78536a00ac71a8c264550da2e125419500aa3ee04d65,352,1600,0,pt,4771.3,805.0,113,0.904,0.6807228915662651,166,4,12,ok,12,sauvola,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.5333333333333333,0.5333333333333333,"O gráfico 3. Pois a Amilase (enzimas) 
+a aparecer a partir da terceira semana e conti-
+nua a aumentar a sua concentração, demonstran-
+do o início do consumo da ração.","a aparucer a partii a turceirg semana e conti-
+nua a aumentay d swn concentrasao. demonstran
+do o inicio do consumo da ração."
+0.6470588235294118,0.6470588235294118,0.8418,2,ppocr-current,5,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.37500000000000006,15,IMG_013.JPG.jpeg,82112fbb5fff56e96a7edd975b3f66558501a3c65aea86d2d04646d2f43d1398,233,1600,0,unknown,5175.2,805.0,6,0.4,0.35294117647058826,17,1,13,ok,9,sauvola,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",1.25,1.25,O Poder da Oração,0 Pooun dc od 1
+0.5,0.5,0.8092,4,ppocr-current,2,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.55,18,IMG_014.JPG.jpeg,ec675df92ad6fb2339e9bf65e5607ea5f8e438ff2ee1940032fdebc855c1ea76,197,1582,0,unknown,3771.5,805.0,11,0.6111111111111112,0.5,22,1,14,ok,7,sauvola,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",1.0,1.0,O LIVRO : Os Elementos,liuno Oo Elemensos
+0.10982658959537572,0.10982658959537572,0.904,8,ppocr-current,4,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.9176470588235294,167,IMG_015.JPG.png,91dc38320098c0c5cdeb1286cea018c27ca211e42bf8fedca7be4f91c6f224ac,348,1096,2,pt,3889.5,805.0,156,0.9341317365269461,0.9017341040462428,173,4,15,ok,9,sauvola,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.2962962962962963,0.2962962962962963,"MÉDIA ARITMÉTICA
+para calcular a média aritmética simples de um conjunto
+de dados, deve-se adicionar todos os seus valores e dividir
+pela quantidade de dados desse conjunto.","MÉDIA ARITMÉTICA
+• para calcular a média aritmética simples de um conjunto
+de dador, ere-se adicionan Todos os seus valores e dividir
+pela guondidaded de de  conjunto."
+0.1518987341772152,0.1464968152866242,0.9088,5,ppocr-current,7,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.8617363344051446,153,IMG_016.PNG.png,35de67b2543cb3364c9c0d71bfa6a9a6143d1ada5bd2a3d4dae391c90e537d1f,752,897,0,unknown,2028.0,805.0,134,0.8758169934640523,0.8481012658227848,158,7,16,ok,19,sauvola,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.5,0.5,"Prof. SANDRO CURIÓ
+ANÁLISE COMBINATÓRIA
+→PRINCIPIO MULTIPLICATIVO
+Ex1: 5 CAMISAS, 3 CALÇAS E 2 PARES
+DE SAPATOS.
+DE QUANTAS FORMAS DISTINTAS 
+POSSO ME VESTIR?","PRof. SANDRO CURIO
+ANALISE COMBINATORIA
+PRiNCipiO MULTipLicAtIUO
+x: SCAMISAS, 3 CALCAS E 2 PARES
+DE SAPATOS.
+DE AUANTAS FORMAS DIStiNTAS
+POSSO ME VESTIR?"
+0.29464285714285715,0.27102803738317754,0.7528,14,ppocr-current,8,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.7641509433962265,100,IMG_017.JPG.JPG,571d2c8fc1b53dfeb975af658123e0028a7a0f9f009de3a78fdc4f2578555990,734,736,2,es,2179.5,805.0,81,0.81,0.7232142857142857,112,6,17,ok,17,sauvola,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.7894736842105263,0.7894736842105263,"""La risa no tiene tiempo, 
+-luisman
+la imaginación 
+no tiene edad 
+y los sueños son para siempre"".
+		Walt Disney","g
+Larisa nr tiene timp -luisuan
+la imayinución
+mo tiene edad
+Urf snms sy h
+paru siempre""
+Halt Lisney"
+0.7671232876712328,0.7692307692307693,0.8654,21,ppocr-current,7,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.2637362637362637,127,IMG_018.JPG.jpg,cd41400e787fc5f3587079bf1eb9ac5a38836bd34ca6cafb04ca34da98847888,533,695,2,pt,2287.9,805.0,36,0.28346456692913385,0.2465753424657534,146,6,18,ok,89,sauvola,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.9666666666666667,0.9666666666666667,"Entre ter e ser, 
+prefiro ser. A essência 
+tem valor, as coisas
+tem preço. Todo mundo pode ter
+o que você tem, mas ninguém 
+pode ser o que você é.","pode ser i que vocé e. 'tem, mas ninguém podé ter o que vocé Entre ter e ser,   e r prefirv ser. Aesséncia tem valor, ás coisas"
+0.8695652173913043,0.8636363636363636,0.3735,6,ppocr-current,6,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.15,17,IMG_019.PNG,3967648d953b0ab2c587585a497f7056850430188ca6dafa5a7c8336f52e4094,2833,2000,0,unknown,11440.5,805.0,3,0.17647058823529413,0.13043478260869565,23,1,19,ok,14,sauvola,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",2.0,2.0, Vivere Senza Rimpianti,"の
+1 由加的的行
+zA
+1 ti"
+0.28717948717948716,0.28717948717948716,0.8495,20,ppocr-current,12,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.7647058823529411,179,IMG_020.JPG,e56c1a25697008d283ebb1bc12d51857a45abd82ade5f374b56f6b70d63c76a2,1410,924,4,pt,3549.2,805.0,143,0.7988826815642458,0.7333333333333333,195,7,20,ok,32,sauvola,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.5675675675675675,0.5675675675675675,""" A regra é clara:
+— Pessoas curadas curam;
+— Pessoas bonitas elogiam;
+— Atletas incentivam;
+— Ricos apoiam;
+— Felizes inspiram.
+E quem não tem nada de bom para oferecer: julga e enche o saco. ""
+","A reonev e clavva:
+— Pesvoas auradas
+wmm
+wemoy yeow
+llopiam
+— Atletors imnantivam;
+Ricos apoiomm;
+Felizes inspirom.
+& quem não tem
+rada de bom para
+oferecer: juloa e
+enche o saco."
+0.2169811320754717,0.20833333333333334,0.8571,37,ppocr-current,17,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.8352745424292845,283,IMG_021.JPG,136de974c621665b61b8d91e1f6ad3bbc05d01cfb5b5473c2233bdc2f5cd8a7e,1103,736,2,pt,4281.2,805.0,251,0.8869257950530035,0.789308176100629,318,15,21,ok,30,sauvola,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.5740740740740741,0.5740740740740741,"""TEM GENTE QUE FALA
+QUE NÃO GOSTA DE MIM.
+EU ENTENDO.
+DEVE SER ASTIGMATISMO.
+AQUELE PROBLEMA 
+COM BRILHO.
+PORQUE QUANDO O REFLEXO
+É FORTE DEMAIS, QUEM NÃO TEM FILTRO INTERNO
+SE INCOMODA MESMO.
+BRILHO NATURAL, 
+LUZ PRÓPRIA, 
+E MUITA ALEGRIA DE VIDA 
+DESEQUILIBRAM QUEM 
+FAZ O MAL, VIVE NA SOMBRA...
+AQUI É VIDA REAL.""	
+","TEM GENTE QUE FALA
+QUE NAO GOSTA DE mIM
+ D
+DEVE SER ASTIGMATISMO
+AQVELE PROBUEMA
+Com BRiLHO.
+POROUE OVANDO O REFUEXO
+E FORTE DERAIS, DUEM
+NAO TEM FiLTRO INTERNO
+SE INCOmODA mESrO.
+BRILHO NATURAL,
+WE PRO PRIA
+E MUITA DLE GRIA DE VIDA
+ an
+FAZ O MAL, VINE NA
+SOMBRA...
+AQVI E VIDA REAL."
+0.26101694915254237,0.25773195876288657,0.8366,48,ppocr-current,11,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.8044280442804428,247,IMG_022.JPG,6bc1d1e83049759518dd3abad6b2eebf9900d47c8c9f538dd350eb0a8d234dac,837,720,0,pt,3165.8,805.0,218,0.8825910931174089,0.7389830508474576,295,10,22,ok,29,sauvola,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.43636363636363634,0.43636363636363634,"""Quem não conhece sua história
+ vai falar mal do seu momento, e
+ quem fala mal do seu
+ momento não merece fazer parte
+ da sua história.
+
+Uma pessoa infeliz sente prazer
+em falar mal da vida do
+outro, por isso, continua no
+mesmo lugar. Quem é feliz
+VIVE! Quem é infeliz vive vendo o outro viver.""","""Duem não conhece sua historia
+vai falar mal do seu momento, e
+quem fala mal do seu
+m re me o u
+da sua historia.
+Uma pessoa infeliz sente prazer
+op  o ge vogo wr
+outro, por isso, contima no
+mesmo hugar. Duem i feliz
+W pn , wg 
+vendo o outro viver!"
+0.24719101123595505,0.23121387283236994,0.8298,26,ppocr-current,10,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.8192771084337349,154,IMG_023.JPG,a60601ac88052debe55eb34db66e12f5b19304d7451121c2df1ac62797b04afe,304,236,2,es,3733.3,805.0,136,0.8831168831168831,0.7640449438202247,178,9,23,ok,16,sauvola,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.5294117647058824,0.5294117647058824,"""Solo hay dos maneras 
+de vivir tu vida. 
+Una de ellas es,
+Como si nada fuera 
+un milagro y la otra es 
+Como si todo fuera un Milagro""
+
+Albert Einstein 
+Físico alemán
+Jean Ladera","""Solo hay dos maneras
+de vrvii tui vida
+Uia de ellas es,
+Como.se nada fuera un
+1h ob
+Como si todo frura un
+eMilagro""
+Auut Ginstein
+Fisico alemán
+JenLadera"
+0.9663157894736842,0.9659211927582535,0.635,889,ppocr-current,5,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.06330365974282888,61,IMG_024.JPG,ad0e36af176e80586e2dd2b326d78db56d6d79baa012b6a399616f5c1b43f4d4,724,724,0,fr,2004.3,805.0,32,0.5245901639344263,0.03368421052631579,950,20,24,ok,29,sauvola,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.9935064935064936,0.9935064935064936,"La natune est le cadeau le plus précieux de la 
+Tenne. Elle nous entoune de beauté, d'harmonie 
+et de vie. Des rayons donés du soleil matinal à la 
+douce leven angentée de la lune, chaque aspect 
+de la natune neflite l'émerveillement et la sénérité. 
+Les fonets vendoyantes, les niviènes qui coulent, les 
+montagnes majestueuses, les Fleurs colorées, les
+et le chant des oiseaux créent un monde à la
+Fois enchanteur et inspinant. La nature n'est 
+pas seulement belle, elle est aussi essentielle à 
+notre existence. Elle nous Fourmit l'ain frais
+que nous nespinons, l'eau. purme que nous burons
+le sol fentile qui produit notre nourniture et
+d'innombrables resounces qui soutiennet la vie.
+Les saisons appontant divensité et charme au 
+monde natural. Le printemps courne la fenne
+de fleurs et de nenouveau, l'été apponte chaleun et abondance, 
+l'automne colone les paysages 
+de feintes dorées, et l'hiver les necouvne d'um
+voile de calme et de beauté.","A'à Bsbbe Dd le FF
+oy
+M m Nn Oo Pp Q q Rr
+MN""N
+Yy331934567890"
+0.9054545454545454,0.9077490774907749,0.7589,201,ppocr-current,8,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.1489971346704871,74,IMG_025.PNG.png,b2992f43c46c7784d57f24260c4de4110496e1dddbda1cf91393e10464801540,627,605,0,en,3425.2,805.0,26,0.35135135135135137,0.09454545454545454,275,7,25,ok,48,sauvola,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",1.0,1.0,"Ta secede from the Union and set up another
+government would cause war.
+If go to war with the United 
+States, you wice never you as she has the money conquer her, 
+and the men. 
+If she does not whip you by guns, powder, and steel, she wice starve 
+you to death. -Sam Houston."," Aquiline
+ACGF
+GHJJL
+MNOPLRSJ
+axxy2
+abedofghisklm
+nofgrstuvmxyj
+i23ysbgogo"
+0.7904040404040404,0.6175115207373272,0.7058,275,ppocr-current,9,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.32755298651252407,123,IMG_026.JPG,3af239e5bb17a1902db2d992cff186bc130606907d11da2a1ced283a19606d18,764,563,2,unknown,3170.7,805.0,85,0.6910569105691057,0.21464646464646464,396,9,26,ok,36,sauvola,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.9154929577464789,0.9154929577464789,"       A   A   A   B   B   c   C   d   D   e   E   f   F
+
+       g   G  h   H   i  I   k   K  l   L   m  M
+
+       m M  n N   O   O  p P   p  Q   q
+
+       r   R   s   S   t   T   t  V U V   V
+
+       X   X   X   Y   Y   Z   Z   &   &   &
+
+
+        ~: Ludouicus Vicentin. scribebat :~
+
+                + Rome anno domíní +
+
+                     • MDXXII •
+       	     Abcdefghijklmnopqrstuvwxyz.","Alubocfoeg
+AMONNOOTTR
+RRSSTTJVUN
+xxyydady
+: Ludoaicus Vicentin fcribebat:
++ Rome anno domíní
+• MDXXII
+Abodenrgmbmofumeyz.
+f"
+0.3500717360114778,0.23429541595925296,0.9309,193,ppocr-current,16,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.7554076539101499,505,IMG_027.JPG,9ec0b50e5fd520f463c256864e87dcd323d87030e072cf8e179b37a446c03bd5,1568,1003,1,unknown,5229.4,805.0,454,0.899009900990099,0.6513629842180775,697,16,27,ok,50,sauvola,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.765625,0.765625,"                 LITTERA DABREVI
+
+
+     A a b c d e e f g g h i k l m n o p q r s s t u x y z
+             ~: Marcus Antonius Casanova :~
+
+	Pierij vates, laudem sí opera ista merentur,
+	Praxiteli nostro carmina pauca date.
+	Non placet hoc; nostri pietas laudanda Coryti est;
+	Qui dicat haec; nisí vos forsan utruqe monet;
+	Debetis saltem Dijs carmina, ni quoque, et istis
+	Illa datis, iam nos mollia saxa sumus.
+
+ 	Aa Bb C c d D Ee Ff  Gg Hh Ii
+        K Ll Mm Nn O Pp Qq R R S
+        S Tt U Vv X X Y Z & F & r & r
+
+
+       Ludovicus vicentinus scribebat Romae anno
+
+                    salutis MDXXIIII
+
+
+       Dilecto filio Ludovico de Henricis laico
+
+              Vicentino familiari nostro.","LITTERA DABREVI
+Aabcde'fgghiklmnopqrsstuxyz
+~: MarcusAntonius Casanova:~
+P ierij vates, laudem Si opera ifta merentur,
+Přaxiteli noftro carmina pauca date.
+Non placet hoc; noftri pietas laudanda Coryt eft;
+Q ui dicat hæc; nifi vos forfan utruge monet ;
+Debetis Saltem Dijs carmina,ni quodç, et iftis
+1lla datis,iam nos mollia Saxa fumus .
+AABBCCDD&EF℉GGHHJ1
+KLLMMNNOPPO&RRS
+STTUVYXXYZ&E&
+Ludovicus vicentinus fcribebat Romae anno
+I s siS
+Dilecto flio Ludovico de Henricis laico
+Vicentino familiari nośtro."
+0.0,0.0,0.9806,0,ppocr-current,4,rapidocr 3.10.0 · onnxruntime 1.31.1,,True,True,1.0,100,IMG_028.JPG,9959a661032274d1164d6d44df6d97bdd00add5576ddda06d18ac10188ba1e43,1104,736,0,en,1289.3,805.0,100,1.0,1.0,100,4,28,ok,0,sauvola,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.0,0.0,"Ships dont sink because
+of the water around them,
+ships sink because of the
+water that gets in them.","Ships dont sink because
+of the water around them,
+ships sink because of the
+water that gets in them."
+0.056790123456790124,0.04975124378109453,0.9157,16,ppocr-current,14,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.964824120603015,391,IMG_029.JPG,6b142ad8db36dc8b493f2ae3ae2921abe608731a063630889a086e32b2abebea,500,386,2,en,3271.6,805.0,384,0.9820971867007673,0.9481481481481482,405,14,29,ok,5,sauvola,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.14925373134328357,0.14925373134328357,"Dear Mr. Fairbank:
+After the mastery of
+the letter forms, the running or cursive
+element in handwriting is the most
+important. It keeps the writing from
+becoming too self conscious and brings
+grace, style and personality.
+Let your hand run as fast as 
+you can while keeping your letters
+regular and consistunt
+Write, as the late Stanley Morison
+says he wrote, ""straight off:"" 
+Sincerely yours
+ James Hayes","Dear M: Fairbank:
+After the mastery of
+the letter forms, the running or cursive
+element in handwriting is the most
+important. It keeps the writing from
+becoming too self conscious and brings
+grace, style and personality.
+Let ypour hand rum as fast as
+you can while kping your letters
+reqular and consistunt.
+Write, as the late Stanley Morison
+says he wrote, straight off:
+Sincerely yours
+hy "
+0.05371900826446281,0.035161744022503515,0.9664,24,ppocr-current,19,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.9629111266620015,703,IMG_030.JPG,e44f177e6f8238342f889bac01a7b48bc329d093754bf828f908f5cf27b0aa6b,981,736,1,es,3657.7,805.0,688,0.9786628733997155,0.9476584022038568,726,18,30,ok,14,sauvola,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.10606060606060606,0.10606060606060606,"Caligrafía & valores 3
+Hércules y el carretero – Fábula de Esopo
+Un carretero conducía su carro por un caminho
+lleno de barro. De pronto, las ruedas se hundieron
+de tal manera que ni i el el esfuerzo de los caballos conseguía desatascarlas.
+El hombre se quedó sin hacer nada, y de vez en cuando invocaba a 
+Hércules para que le ayudase.
+
+Al fin fue el mismísimo Dios quien se presentó 
+ante él y le dijo:
+-""Hombre, cuando arrimes la rueda y espolees a tus 
+caballos, entonces podrás llamar a Hércules para que te
+ayude. Si no eres capaz de mover un dedo para 
+ayudarte a ti mismo, no esperes que ni Hércules 
+ni nadie acuda a socorrerte.""
+sccorosit.
+
+Moraleja: El cielo ayuda a los que se ayudan a 
+sí mismos.
+				     -Esopo.","Caligrafia & valores 3
+Hércules y el carretero — Fabula de Esopo
+Un carretero conducía su carro por un camino
+lleno de barro. De pronto, las ruedas se hundieron
+de tal manera que' ni el esfuerzo de los caballos
+conseguía desatascarlas. El hombre se quedó sin
+hacer nada, y de vez en cuando invocaba a
+Hércules para que le ayudase.
+Al fin fue el mismisimo Dios quien se presentó
+ante él y le dijo:
+—""Hombre, cuando arrimes la rueda y espolees a tus
+caballos, entonces podrás llamar a Hércules para que te
+ayude. Si no eres capaz de mover un dedo para
+ayudarte a ti mismo, no esperes que ni Hércules
+.ni nadie acuda a socorrerte.""
+scososb
+Moraleja: Él cielo ayuda a los que se ayudan a
+sí mismos.
+- Esopo."
+0.7422680412371134,0.7311827956989247,0.947,72,ppocr-current,3,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.40983606557377045,25,IMG_0001.JPG.jpeg,34cd9832b4013738349c43b0a0b6de8fbfa45b726225173e73fa93a3e5bd296f,1200,1600,0,unknown,2216.7,805.0,25,1.0,0.25773195876288657,97,7,1,ok,0,otsu,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",1.0,1.0,"ABCDEFGHIJ 
+KLMNOPQRSTUV 
+WXYZ 
+
+abcdefghij
+klmnopqrstuv
+wxyz 
+
+... * ,; : / , ~ + () ? - _ ! . =","ORSTUV
+cdefghi
+mnopqrstuv"
+0.7888888888888889,0.7853107344632768,0.8778,139,ppocr-current,6,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.3438914027149321,41,IMG_0002.JPG.jpeg,197b7dd1105106af4a65978967e95dd2e5a531772915a629535436bca8ffbb0b,886,1461,0,unknown,3477.3,805.0,38,0.926829268292683,0.2111111111111111,180,7,2,ok,3,otsu,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.9885057471264368,0.9885057471264368,"a b c d e f g h i j k l m
+n o p q r s t u v w x y z 
+
+1 2 3 4 5 6 7 8 9
+
+A B C D E F G H I J K L M
+N O P Q R S T U V W X Y Z 
+
+a b C D E F G H I J K L M N 
+
+O P Q R S T U V W X Y Z","o higklm
+1234567890
+RSTUVWXYZ
+HIJKLMN
+XYZ"
+0.488,0.488,0.8939,54,ppocr-current,7,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.6530612244897959,71,IMG_0003.JPG.jpeg,77824c4c4ff0c8b4f617a70ed0b9e3d6bccf525a33a1cdf3a3365cdbfe92bdee,1600,1468,0,unknown,3806.0,805.0,64,0.9014084507042254,0.512,125,7,3,ok,7,otsu,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.967741935483871,0.967741935483871,"a b c d e f g h i
+j k l m n o p q r s
+t u v w x y z
+
+A B C D E F G H I
+J K L M N O P Q R S
+T U V W X Y Z
+
+1 2 3 4 5 6 7 8 9 0","a b cdef ghi
+JkImnopqrs
+tUVWXyZ
+ABCDEFGHI
+JKLMNOPQRS
+TUVWXYZ
+1234567890"
+0.2833333333333333,0.26495726495726496,0.8736,26,ppocr-current,9,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.8037383177570094,94,IMG_0004.JPG.JPG,4d464d016ee7f8ea96d048be3e70813909a9034760d72496860b97de59071de8,924,736,0,unknown,3425.1,805.0,86,0.9148936170212766,0.7166666666666667,120,9,4,ok,8,otsu,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.5471698113207547,0.5471698113207547,"alfabeto
+
+a b c d e f g h i
+j k l m n o p
+q r s t u v w x 
+y z.
+
+A B C D E F G H 
+I J K L M N O P
+Q R S T U V W X 
+Y Z.
+","alfabeto
+a b c d e f g h
+i jk l m n o p
+q r S T U V w x
+y z.
+A BCDEFGH
+1JKIMNOP
+QR STUVWX
+Y Z."
+0.5327102803738317,0.5238095238095238,0.9561,50,ppocr-current,6,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.6097560975609756,57,IMG_005.JPG.jpg,85007c097d070c5fd9fdb951aac6c40cb7e4773c8d107279a251c92d7b632362,736,736,0,unknown,1923.1,805.0,50,0.8771929824561403,0.4672897196261682,107,6,5,ok,7,otsu,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",1.0,1.0,"a b c d e f g h i j
+k l m n o p q r s t 
+u v w x y z
+
+A B C D E F G H I J
+K L M N O P Q R S T 
+U V W X Y Z
+","abcdefghij
+klmnopQrst
+UVWXYZ
+ABCDEFGHIJ
+KLMNOPQRST
+UVWXYZ"
+0.6835443037974683,0.6835443037974683,0.7523,18,ppocr-current,8,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.5714285714285715,82,IMG_006.JPG.jpeg,3752b240beecc95f1c09ac705df201f14084410b379c6a77f0774d33fe55f56a,929,1382,21,unknown,4876.4,805.0,46,0.5609756097560976,0.5822784810126582,79,6,6,ok,15,otsu,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",1.9333333333333333,1.9333333333333333,"ABCDEFGHI
+JKLMNOPQR
+STUVWXYZ
+1 2 3 4 5 6 7 8 9 0
+
+abcdefghijklmn
+opqrstuvwxyz
+
+","A B C DE F G H I
+J K L M NO P Q R
+S + U V W X Y Z
+akik
+34567890
+E fghisklmn
+chxMnt"
+0.5113636363636364,0.5113636363636364,0.7641,37,ppocr-current,4,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.6382978723404256,53,IMG_007.JPG.jpeg,0108ed56e71de1722e1f169e35a070477f16c13fd01ac15bf94c60a3d0196ff3,406,1599,2,unknown,6766.4,805.0,45,0.8490566037735849,0.5113636363636364,88,4,7,ok,6,otsu,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.7857142857142857,0.7857142857142857,"a b c d e f g h i j k l m n
+o p r s t u v w x y z
+ABCDEFGHIJKLMNOPQRSTUV
+WXYZ 1234567890","AG apcdefghigklmm o p qr ot u v w x yz
+WXYZ1234567890"
+0.4424778761061947,0.4424778761061947,0.9211,44,ppocr-current,3,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.6923076923076923,69,IMG_008.JPG.jpeg,89672e8ab6f8e64761e560380c0b1c3078ba453a2da28db7852d118950ff3767,504,1599,0,pt,4002.6,805.0,63,0.9130434782608695,0.5575221238938053,113,2,8,ok,6,otsu,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.6842105263157895,0.6842105263157895,"② Biblioteca de anúncios (pesquisar cria-tivos que já estão rodando à mais de 1 semana).
+③ Modelagem do criativo.","a de anuncios (pesquisar cua-
+ga estãs rodando à mais de1
+do criativo"
+0.5378787878787878,0.5343511450381679,0.7861,58,ppocr-current,7,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.5990338164251208,75,IMG_009.JPG.jpeg,c3a5d6881b1b8410f3c0ab7e21bd92169cb81d5871e4d0f18ed75be093d64bdd,263,1600,1,pt,6042.5,805.0,62,0.8266666666666667,0.4696969696969697,132,1,9,ok,12,otsu,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",1.0,1.0," Você está no caminho certo! Explore mais seus conhecimentos prévios para articulá-los à sua argumentação, fortalecendo sua autoria.","caminlo cert! Explv mairs
+ws Conhecimeanto pno Eg-gm
+fotalecend sue autonia"
+0.028169014084507043,0.0,0.9724,2,ppocr-current,5,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,True,0.9857142857142858,69,IMG_010.JPG.jpeg,56548c2209808a90c79c75351e56a7e58559a04c72ffb4240e4ed1127ede516d,394,536,0,en,2396.7,805.0,69,1.0,0.971830985915493,71,5,10,ok,0,otsu,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.0,0.0,"If you could teach 
+every child one 
+value, what would
+it be?
+One word.","If you could teach
+every child one
+value, what would
+it be?
+One word."
+0.586046511627907,0.5849056603773585,0.6553,85,ppocr-current,5,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.528735632183908,133,IMG_011.JPG.jpeg,607a5ca6f633394dd5cfdf2502dd5ad2b109aa4bf11131ba0664829431ef7999,316,1599,3,pt,3955.2,805.0,92,0.6917293233082706,0.42790697674418604,215,4,11,ok,38,otsu,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.967741935483871,0.967741935483871,"David Harvey, em sua obra ""A condição pós-moderna"", 
+utiliza-se de um conceito específico para se referir ao aumento 
+da velocidade nas trocas comerciais e de informações em escala mundial: 
+compressão espaço-tempo.","ovio Hr nrey, er sur curaa co
+ciliga se oe dis coniite spcipico pa
+degalotdade iers trs cimercisis ed
+inprragots im esce mental: comp"
+0.8493975903614458,0.8484848484848485,0.7572,137,ppocr-current,5,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.2564102564102564,29,IMG_012.JPG.jpeg,e005366a6b6140c3e3ca78536a00ac71a8c264550da2e125419500aa3ee04d65,352,1600,0,pt,3293.1,805.0,25,0.8620689655172413,0.15060240963855423,166,4,12,ok,4,otsu,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.9666666666666667,0.9666666666666667,"O gráfico 3. Pois a Amilase (enzimas) 
+a aparecer a partir da terceira semana e conti-
+nua a aumentar a sua concentração, demonstran-
+do o início do consumo da ração.","aparcer
+nua aumenay
+enicio YO"
+0.6470588235294118,0.6470588235294118,0.8852,2,ppocr-current,5,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.37500000000000006,15,IMG_013.JPG.jpeg,82112fbb5fff56e96a7edd975b3f66558501a3c65aea86d2d04646d2f43d1398,233,1600,0,unknown,6269.9,805.0,6,0.4,0.35294117647058826,17,1,13,ok,9,otsu,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",1.25,1.25,O Poder da Oração,0 Pooun dc od 1
+0.6363636363636364,0.6363636363636364,0.7969,10,ppocr-current,2,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.4705882352941177,12,IMG_014.JPG.jpeg,ec675df92ad6fb2339e9bf65e5607ea5f8e438ff2ee1940032fdebc855c1ea76,197,1582,0,unknown,7391.6,805.0,8,0.6666666666666666,0.36363636363636365,22,1,14,ok,4,otsu,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",1.0,1.0,O LIVRO : Os Elementos,om Elemonios
+0.10982658959537572,0.10404624277456648,0.9022,5,ppocr-current,4,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.9127906976744187,171,IMG_015.JPG.png,91dc38320098c0c5cdeb1286cea018c27ca211e42bf8fedca7be4f91c6f224ac,348,1096,3,pt,5102.2,805.0,157,0.9181286549707602,0.9075144508670521,173,4,15,ok,11,otsu,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.25925925925925924,0.25925925925925924,"MÉDIA ARITMÉTICA
+para calcular a média aritmética simples de um conjunto
+de dados, deve-se adicionar todos os seus valores e dividir
+pela quantidade de dados desse conjunto.","MÉDIA ARITMÉTICA
+• pana calcular a média aritmética simples de um conjunto
+de dador, deve-se adicionar Todes os seus valores e dividir
+pela quoaedededede de dee  conjunto."
+0.17721518987341772,0.17197452229299362,0.9107,7,ppocr-current,7,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.8414239482200648,151,IMG_016.PNG.png,35de67b2543cb3364c9c0d71bfa6a9a6143d1ada5bd2a3d4dae391c90e537d1f,752,897,0,unknown,3000.4,805.0,130,0.8609271523178808,0.8227848101265823,158,7,16,ok,21,otsu,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.5833333333333334,0.5833333333333334,"Prof. SANDRO CURIÓ
+ANÁLISE COMBINATÓRIA
+→PRINCIPIO MULTIPLICATIVO
+Ex1: 5 CAMISAS, 3 CALÇAS E 2 PARES
+DE SAPATOS.
+DE QUANTAS FORMAS DISTINTAS 
+POSSO ME VESTIR?","PRo. SANDRO CUaiO
+ANALISE COMBINATORIA
+PRiNcipiO MULTipLicAtIUO
+E: SCAMISAS, 3 CALCAS E 2 PARES
+DE SAPATOS.
+DE AUANTAS FORMAS DISTiNTAS
+POSSOME VESTIR?"
+0.3482142857142857,0.3364485981308411,0.718,20,ppocr-current,8,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.7403846153846154,96,IMG_017.JPG.JPG,571d2c8fc1b53dfeb975af658123e0028a7a0f9f009de3a78fdc4f2578555990,734,736,4,es,2507.9,805.0,77,0.8020833333333334,0.6875,112,6,17,ok,15,otsu,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.7894736842105263,0.7894736842105263,"""La risa no tiene tiempo, 
+-luisman
+la imaginación 
+no tiene edad 
+y los sueños son para siempre"".
+		Walt Disney","f
+La risa nr tiene tiemyar, -luisuan
+la imaginación
+M K 
+urs snmo on h
+paru siempre"".
+WakiLisney"
+0.7602739726027398,0.7622377622377622,0.8734,19,ppocr-current,7,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.26277372262773724,128,IMG_018.JPG.jpg,cd41400e787fc5f3587079bf1eb9ac5a38836bd34ca6cafb04ca34da98847888,533,695,1,pt,3125.1,805.0,36,0.28125,0.2465753424657534,146,6,18,ok,91,otsu,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.9666666666666667,0.9666666666666667,"Entre ter e ser, 
+prefiro ser. A essência 
+tem valor, as coisas
+tem preço. Todo mundo pode ter
+o que você tem, mas ninguém 
+pode ser o que você é.","pode ser o que vocé e. tem, mas ninguém pode ter o que vocé Entre ter e ser,   aae r prefiro ser. Aesséncia tem valor, ás coisas"
+1.0,1.0,0.5595,20,ppocr-current,2,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.0,3,IMG_019.PNG,3967648d953b0ab2c587585a497f7056850430188ca6dafa5a7c8336f52e4094,2833,2000,0,unknown,9261.7,805.0,0,0.0,0.0,23,1,19,ok,3,otsu,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",1.0,1.0, Vivere Senza Rimpianti,"X
+一"
+0.2205128205128205,0.22564102564102564,0.8434,9,ppocr-current,14,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.8165374677002583,192,IMG_020.JPG,e56c1a25697008d283ebb1bc12d51857a45abd82ade5f374b56f6b70d63c76a2,1410,924,6,pt,5644.0,805.0,158,0.8229166666666666,0.8102564102564103,195,7,20,ok,28,otsu,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.5405405405405406,0.5405405405405406,""" A regra é clara:
+— Pessoas curadas curam;
+— Pessoas bonitas elogiam;
+— Atletas incentivam;
+— Ricos apoiam;
+— Felizes inspiram.
+E quem não tem nada de bom para oferecer: julga e enche o saco. ""
+","A reopav e clava:
+— Peswoos auradans
+wmm
+— Pessoas bonitas
+llociamm!
+- Atletors imantivam;
+一 Ricos apoiomn;
+- Felizes inspirom.
+ quem não tem
+rada de bom para
+oferecer: juloa e M
+enche o saco."
+0.20754716981132076,0.19230769230769232,0.8538,25,ppocr-current,19,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.8363047001620746,299,IMG_021.JPG,136de974c621665b61b8d91e1f6ad3bbc05d01cfb5b5473c2233bdc2f5cd8a7e,1103,736,6,pt,4180.1,805.0,258,0.862876254180602,0.8113207547169812,318,15,21,ok,35,otsu,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.5925925925925926,0.5925925925925926,"""TEM GENTE QUE FALA
+QUE NÃO GOSTA DE MIM.
+EU ENTENDO.
+DEVE SER ASTIGMATISMO.
+AQUELE PROBLEMA 
+COM BRILHO.
+PORQUE QUANDO O REFLEXO
+É FORTE DEMAIS, QUEM NÃO TEM FILTRO INTERNO
+SE INCOMODA MESMO.
+BRILHO NATURAL, 
+LUZ PRÓPRIA, 
+E MUITA ALEGRIA DE VIDA 
+DESEQUILIBRAM QUEM 
+FAZ O MAL, VIVE NA SOMBRA...
+AQUI É VIDA REAL.""	
+","11
+TEM GENTE QUE FALA
+QUE NAO GOSTA DE mIm
+au Da
+DEVE SER ASTIGMATISMO
+AOVELE PROBLEMA
+Com BRiLHO.
+PORQUE UUANDO O REFUEXO
+E FORTE DEMAIS, QUEM
+NAO TEM FiLTRO INTERNO
+aT MAOONI 3S
+BRILLO NATURAL,
+WZ PRO PRIA,
+E MUITA DLE GRIA DEVIDA
+DESEQUIUBRAM QVEM
+FAZ O MAL, VINE NA
+SOMBRA... W
+AQVI E VIDA REAL."
+0.26101694915254237,0.2508591065292096,0.8443,42,ppocr-current,11,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.7956204379562044,253,IMG_022.JPG,6bc1d1e83049759518dd3abad6b2eebf9900d47c8c9f538dd350eb0a8d234dac,837,720,0,pt,5484.3,805.0,218,0.8616600790513834,0.7389830508474576,295,10,22,ok,35,otsu,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.4909090909090909,0.4909090909090909,"""Quem não conhece sua história
+ vai falar mal do seu momento, e
+ quem fala mal do seu
+ momento não merece fazer parte
+ da sua história.
+
+Uma pessoa infeliz sente prazer
+em falar mal da vida do
+outro, por isso, continua no
+mesmo lugar. Quem é feliz
+VIVE! Quem é infeliz vive vendo o outro viver.""","""Dum não conhece sua historia
+r 'on m  o vo ron
+quem fala mal do seu
+momento não merece fager parte
+da sua história.
+Uma pessoa infeliz sente prazer
+op m o ge vopo wr
+outro, por iso, contima no
+mesmo hugar. Duem i feliz
+W Vpfun wmg 
+vendo o outro viver"""
+0.16853932584269662,0.15028901734104047,0.8299,14,ppocr-current,10,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.8720930232558138,166,IMG_023.JPG,a60601ac88052debe55eb34db66e12f5b19304d7451121c2df1ac62797b04afe,304,236,2,es,5575.2,805.0,150,0.9036144578313253,0.8426966292134831,178,9,23,ok,14,otsu,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.6176470588235294,0.6176470588235294,"""Solo hay dos maneras 
+de vivir tu vida. 
+Una de ellas es,
+Como si nada fuera 
+un milagro y la otra es 
+Como si todo fuera un Milagro""
+
+Albert Einstein 
+Físico alemán
+Jean Ladera","""S.olo hay dos maneras
+de vivir tu sidg
+Una de ellases,
+Como.sinada fnera un
+milagre yla otra es
+Como.sitodo puera un
+(ilagro""
+Ateat. Cinstin
+Fisico alemán
+JeanLadera"
+0.9652631578947368,0.9648562300319489,0.6855,886,ppocr-current,5,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.0650887573964497,64,IMG_024.JPG,ad0e36af176e80586e2dd2b326d78db56d6d79baa012b6a399616f5c1b43f4d4,724,724,0,fr,3158.6,805.0,33,0.515625,0.034736842105263156,950,20,24,ok,31,otsu,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",1.0,1.0,"La natune est le cadeau le plus précieux de la 
+Tenne. Elle nous entoune de beauté, d'harmonie 
+et de vie. Des rayons donés du soleil matinal à la 
+douce leven angentée de la lune, chaque aspect 
+de la natune neflite l'émerveillement et la sénérité. 
+Les fonets vendoyantes, les niviènes qui coulent, les 
+montagnes majestueuses, les Fleurs colorées, les
+et le chant des oiseaux créent un monde à la
+Fois enchanteur et inspinant. La nature n'est 
+pas seulement belle, elle est aussi essentielle à 
+notre existence. Elle nous Fourmit l'ain frais
+que nous nespinons, l'eau. purme que nous burons
+le sol fentile qui produit notre nourniture et
+d'innombrables resounces qui soutiennet la vie.
+Les saisons appontant divensité et charme au 
+monde natural. Le printemps courne la fenne
+de fleurs et de nenouveau, l'été apponte chaleun et abondance, 
+l'automne colone les paysages 
+de feintes dorées, et l'hiver les necouvne d'um
+voile de calme et de beauté.","Aa Bb bi Ddle FF
+!h:yb
+M m Nn Oo Pp Q q Rr
+MN.""N6
+Yy331934567890"
+0.9127272727272727,0.915129151291513,0.7923,198,ppocr-current,8,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.13636363636363638,77,IMG_025.PNG.png,b2992f43c46c7784d57f24260c4de4110496e1dddbda1cf91393e10464801540,627,605,0,en,3179.1,805.0,24,0.3116883116883117,0.08727272727272728,275,7,25,ok,53,otsu,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",1.0,1.0,"Ta secede from the Union and set up another
+government would cause war.
+If go to war with the United 
+States, you wice never you as she has the money conquer her, 
+and the men. 
+If she does not whip you by guns, powder, and steel, she wice starve 
+you to death. -Sam Houston."," Aquiline
+ABCGF
+GHJJL
+MNOPLRSJ
+a8$8xyz
+abcdofghis&lm
+nofgrstuvuxyj
+125y56g8go"
+0.7752525252525253,0.5898617511520737,0.6638,262,ppocr-current,11,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.3358490566037736,134,IMG_026.JPG,3af239e5bb17a1902db2d992cff186bc130606907d11da2a1ced283a19606d18,764,563,0,unknown,4000.5,805.0,89,0.664179104477612,0.22474747474747475,396,9,26,ok,45,otsu,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.9014084507042254,0.9014084507042254,"       A   A   A   B   B   c   C   d   D   e   E   f   F
+
+       g   G  h   H   i  I   k   K  l   L   m  M
+
+       m M  n N   O   O  p P   p  Q   q
+
+       r   R   s   S   t   T   t  V U V   V
+
+       X   X   X   Y   Y   Z   Z   &   &   &
+
+
+        ~: Ludouicus Vicentin. scribebat :~
+
+                + Rome anno domíní +
+
+                     • MDXXII •
+       	     Abcdefghijklmnopqrstuvwxyz.","Afubocfovg GGHHIRRLIM
+AMNNOOTPR
+RRSSTTJVUN
+xxyydad
+: Ludouicus Vicentix.fcribebat:
++ Rome anno domíní +
+MDXXII
+Aabdenfnmrnimoprmemy.
+r"
+0.34576757532281205,0.22920203735144312,0.9339,192,ppocr-current,16,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.7597672485453034,506,IMG_027.JPG,9ec0b50e5fd520f463c256864e87dcd323d87030e072cf8e179b37a446c03bd5,1568,1003,1,unknown,7349.4,805.0,457,0.9031620553359684,0.6556671449067432,697,16,27,ok,48,otsu,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.7265625,0.7265625,"                 LITTERA DABREVI
+
+
+     A a b c d e e f g g h i k l m n o p q r s s t u x y z
+             ~: Marcus Antonius Casanova :~
+
+	Pierij vates, laudem sí opera ista merentur,
+	Praxiteli nostro carmina pauca date.
+	Non placet hoc; nostri pietas laudanda Coryti est;
+	Qui dicat haec; nisí vos forsan utruqe monet;
+	Debetis saltem Dijs carmina, ni quoque, et istis
+	Illa datis, iam nos mollia saxa sumus.
+
+ 	Aa Bb C c d D Ee Ff  Gg Hh Ii
+        K Ll Mm Nn O Pp Qq R R S
+        S Tt U Vv X X Y Z & F & r & r
+
+
+       Ludovicus vicentinus scribebat Romae anno
+
+                    salutis MDXXIIII
+
+
+       Dilecto filio Ludovico de Henricis laico
+
+              Vicentino familiari nostro.","LITTERA DABREVI
+Aabcde'fgghiklmnopqrsstuxyz
+~: Marcus Antonius (asanova:~
+Pierij vates, laudem Siopera ifta merentur,
+Přaxiteli noftro carmina pauca date.
+Non placet hoc; noftri pietas laudanda Coryt eft;
+Q ui dicat hæc; nifi vos forfan utruge monet ;
+Debetis Saltem Dijs carmina, ni quod3, et iftis
+Illa datis,iam nos mollia Saxa fumus .
+AABBCCDDEEFFGGHHJ1
+KLLMMNNOPPO&RRS
+STTUVYXXYZ&E&
+Ludovicus Vicentinus Scribebat Romae anno
+I s siI
+Dilecto filio Ludovico de Henricis laico
+Vicentino familiari nośtro."
+0.0,0.0,0.9854,0,ppocr-current,4,rapidocr 3.10.0 · onnxruntime 1.31.1,,True,True,1.0,100,IMG_028.JPG,9959a661032274d1164d6d44df6d97bdd00add5576ddda06d18ac10188ba1e43,1104,736,0,en,3754.0,805.0,100,1.0,1.0,100,4,28,ok,0,otsu,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.0,0.0,"Ships dont sink because
+of the water around them,
+ships sink because of the
+water that gets in them.","Ships dont sink because
+of the water around them,
+ships sink because of the
+water that gets in them."
+0.05432098765432099,0.0472636815920398,0.9224,14,ppocr-current,14,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.9623115577889447,391,IMG_029.JPG,6b142ad8db36dc8b493f2ae3ae2921abe608731a063630889a086e32b2abebea,500,386,0,en,6070.7,805.0,383,0.979539641943734,0.945679012345679,405,14,29,ok,8,otsu,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.1791044776119403,0.1791044776119403,"Dear Mr. Fairbank:
+After the mastery of
+the letter forms, the running or cursive
+element in handwriting is the most
+important. It keeps the writing from
+becoming too self conscious and brings
+grace, style and personality.
+Let your hand run as fast as 
+you can while keeping your letters
+regular and consistunt
+Write, as the late Stanley Morison
+says he wrote, ""straight off:"" 
+Sincerely yours
+ James Hayes","Dear M. Fairbank:
+After the mastery of
+the letter forms, the running or cursive
+element in handwriting is the most
+important. It keeps the writing from
+becoming too silf conscious and brings
+grace, style and personality.
+Let your hand rum as fast as
+you can while keping your letters
+reqular and consistunt
+Write,as the late Stanley Morison
+says he wrote, straight off.
+Sincirely yours
+ahp p"
+0.05234159779614325,0.03375527426160337,0.977,25,ppocr-current,19,rapidocr 3.10.0 · onnxruntime 1.31.1,,False,False,0.9649859943977591,702,IMG_030.JPG,e44f177e6f8238342f889bac01a7b48bc329d093754bf828f908f5cf27b0aa6b,981,736,1,es,6470.4,805.0,689,0.9814814814814815,0.9490358126721763,726,18,30,ok,12,otsu,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.07575757575757576,0.07575757575757576,"Caligrafía & valores 3
+Hércules y el carretero – Fábula de Esopo
+Un carretero conducía su carro por un caminho
+lleno de barro. De pronto, las ruedas se hundieron
+de tal manera que ni i el el esfuerzo de los caballos conseguía desatascarlas.
+El hombre se quedó sin hacer nada, y de vez en cuando invocaba a 
+Hércules para que le ayudase.
+
+Al fin fue el mismísimo Dios quien se presentó 
+ante él y le dijo:
+-""Hombre, cuando arrimes la rueda y espolees a tus 
+caballos, entonces podrás llamar a Hércules para que te
+ayude. Si no eres capaz de mover un dedo para 
+ayudarte a ti mismo, no esperes que ni Hércules 
+ni nadie acuda a socorrerte.""
+sccorosit.
+
+Moraleja: El cielo ayuda a los que se ayudan a 
+sí mismos.
+				     -Esopo.","Caligrafía & valores 3
+Hércules y el carretero - Fábula de Esopo
+Un carretero conducía su carro por un camino
+lleno de barro. De pronto, las ruedas se hundieron
+de tal manera que' ni el esfuerzo de los caballos
+conseguía desatascarlas. El hombre se quedó sin
+hacer nada, y de vez en cuando invocaba a
+Hércules para que le ayudase.
+Al fin fue el mismisimo Dios quien se presentó
+ante él y le dijo:
+—""Hombre, cuando arrimes la rueda y espolees a tus
+caballos, entonces podrás llamar a Hércules para que te
+ayude. Si no eres capaz de mover un dedo para
+ayudarte a ti mismo, no esperes que ni Hércules
+ni nadie acuda a socorrerte.""
+suonrle
+Moraleja: El cielo ayuda a los que se ayudan a
+sí mismos.
+- Esopo."

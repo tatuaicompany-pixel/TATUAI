@@ -1,0 +1,10 @@
+# credentials and runtime files never versioned
+.env
+*.env
+!.env.example
+*.env.tmp
+__pycache__/
+*.py[cod]
+.pytest_cache/
+node_modules/
+*.log

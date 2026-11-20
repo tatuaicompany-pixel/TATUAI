@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>TATUAI OCR</title>
+<meta name="description" content="Extração de texto local com EasyOCR."/>
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml"/>
+<link rel="stylesheet" href="css/app.css"/>
+</head>
+<body>
+<a class="skip-link" href="#main">Pular para o conteúdo</a>
+
+<aside class="sidebar" id="sidebar">
+  <div class="brand">
+    <img src="assets/logo.svg" alt="Logotipo TATUAI OCR" width="44" height="44"/>
+    <div>
+      <div class="brand-title">TATUAI OCR</div>
+      <div class="brand-sub">Leitura local de documentos</div>
+    </div>
+  </div>
+
+  <nav class="nav" aria-label="Navegação principal">
+    <a class="nav-item" id="nav-nova" href="#nova" data-section="nova">Nova leitura</a>
+    <a class="nav-item" id="nav-historico" href="#historico" data-section="historico">Histórico</a>
+    <a class="nav-item" id="nav-configuracoes" href="#configuracoes" data-section="configuracoes">Configurações</a>
+  </nav>
+
+  <div class="sidebar-footer">
+    <div class="metric-card">
+      <div class="metric-label">Confiança da última leitura</div>
+      <div class="metric-value" id="sidebar-accuracy">--</div>
+      <div class="metric-caption" id="sidebar-accuracy-caption">Nenhuma leitura executada</div>
+    </div>
+    <div class="metric-card">
+      <div class="metric-label">Leituras recentes</div>
+      <ul class="recent-list" id="recent-list">
+        <li class="empty">Sem histórico</li>
+      </ul>
+    </div>
+  </div>
+</aside>
+
+<div class="app-shell">
+  <header class="topbar">
+    <button class="btn btn-sm" id="sidebar-toggle" aria-expanded="true" aria-controls="sidebar">Menu</button>
+    <div class="topbar-titles">
+      <h1>Extrair. Entender. Transformar.</h1>
+      <p>Processamento local: o arquivo vai apenas para o seu backend em <span class="mono-inline" id="api-base-label">…</span></p>
+    </div>
+    <div class="topbar-actions">
+      <span class="pill is-checking" id="backend-status" role="status">Verificando backend…</span>
+      <button class="btn btn-sm" id="health-refresh">Reverificar</button>
+      <button class="btn btn-sm" id="theme-toggle" aria-pressed="false">Tema escuro</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ NOVA LEITURA ============ -->
+    <section class="section" id="section-nova" data-section="nova" aria-labelledby="nova-title">
+      <div class="section-head">
+        <h2 id="nova-title">Nova leitura</h2>
+        <p>Envie uma imagem ou PDF (até 20 páginas). Nada é enviado para serviços externos.</p>
+      </div>
+
+      <div class="grid-two">
+        <div>
+          <div class="card">
+            <input class="sr-only" id="file-input" type="file" accept=".pdf,.tif,.tiff,.jpg,.jpeg,.png,.bmp,.webp,image/*" aria-label="Selecionar documento"/>
+            <input class="sr-only" id="camera-input" type="file" accept="image/*" capture="environment" aria-label="Capturar com a câmera"/>
+
+            <div class="dropzone" id="drop-zone" role="button" tabindex="0" aria-label="Selecionar ou arrastar documento">
+              <img src="assets/document.svg" alt=""/>
+              <h3>Envie ou capture um documento</h3>
+              <p class="hint">Arraste e solte aqui, cole com Ctrl+V ou use os botões abaixo.</p>
+              <div class="badges">
+                <span class="badge">PNG</span>
+                <span class="badge">JPG</span>
+                <span class="badge">BMP</span>
+                <span class="badge">TIFF</span>
+                <span class="badge">WEBP</span>
+                <span class="badge">PDF</span>
+              </div>
+            </div>
+
+            <div class="btn-row" style="margin-top:14px">
+              <button class="btn" id="upload-btn" type="button">Escolher arquivo</button>
+              <button class="btn" id="camera-btn" type="button">Câmera</button>
+              <button class="btn" id="paste-btn" type="button">Colar imagem</button>
+            </div>
+
+            <div class="preview" id="preview" hidden>
+              <img id="preview-image" alt="Pré-visualização do documento" src="assets/document.svg"/>
+              <div class="preview-meta">
+                <div class="preview-name" id="preview-name">—</div>
+                <div class="preview-info" id="preview-info">—</div>
+              </div>
+              <button class="btn btn-sm btn-danger" id="clear-file-btn" type="button">Remover</button>
+            </div>
+
+            <p class="hint" id="upload-hint" style="margin-top:12px">Nenhum arquivo selecionado.</p>
+          </div>
+
+          <div class="card">
+            <div class="card-head"><h3>Opções de leitura</h3></div>
+            <div class="field-grid">
+              <div class="field">
+                <label for="language-select">Idiomas do OCR</label>
+                <select id="language-select">
+                  <option value="pt,en" selected>Português + Inglês</option>
+                  <option value="pt">Português</option>
+                  <option value="en">Inglês</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="strategy-select">Estratégia</label>
+                <select id="strategy-select">
+                  <option value="fast">Rápida (1 variante)</option>
+                  <option value="balanced" selected>Balanceada</option>
+                  <option value="accuracy">Máxima precisão</option>
+                  <option value="full_analysis">Análise completa (lenta)</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="output-select">Exibição do resultado</label>
+                <select id="output-select">
+                  <option value="text" selected>Texto reconhecido</option>
+                  <option value="json">Diagnóstico JSON</option>
+                </select>
+              </div>
+            </div>
+            <button class="btn btn-primary btn-lg" id="extract-btn" type="button" disabled>
+              <span id="extract-label">Extrair texto</span>
+            </button>
+            <p class="hint" id="extract-help" style="margin-top:8px">Selecione um documento para habilitar a extração.</p>
+          </div>
+        </div>
+
+        <aside>
+          <div class="card">
+            <div class="card-head">
+              <h3>Resultado</h3>
+              <span class="badge" id="result-char-count">0 caracteres</span>
+            </div>
+            <div class="alert alert-error" id="result-alert" role="alert" hidden></div>
+            <div class="result-kicker" id="result-kicker">Aguardando</div>
+            <div class="result-title" id="result-title">Nenhuma leitura executada</div>
+            <div class="page-tabs" id="page-tabs" role="tablist" aria-label="Páginas do documento" hidden></div>
+            <pre class="result-text" id="result-text">Envie um documento e clique em “Extrair texto”.</pre>
+            <ul class="meta-list" id="result-meta">
+              <li><span>Status</span><span id="result-status">Aguardando documento</span></li>
+              <li><span>Idioma detectado</span><span id="result-language">—</span></li>
+              <li><span>Quality score</span><span id="result-quality">—</span></li>
+              <li><span>Confiança do motor</span><span id="result-confidence">—</span></li>
+              <li><span>Tipo de confiança</span><span id="result-confidence-type">—</span></li>
+              <li><span>Motor do texto exibido</span><span id="result-selected-motor">—</span></li>
+              <li><span>Motores executados</span><span id="result-motors">—</span></li>
+              <li><span>Matéria</span><span id="result-subject">—</span></li>
+              <li><span>Escrita (LENS NEXT)</span><span id="result-script">—</span></li>
+              <li><span>Preparo da página</span><span id="result-page-prep">—</span></li>
+              <li><span>Variantes</span><span id="result-variants">—</span></li>
+              <li><span>Páginas</span><span id="result-pages">—</span></li>
+              <li><span>Latência</span><span id="result-latency">—</span></li>
+              <li><span>Cache</span><span id="result-cache">—</span></li>
+            </ul>
+            <hr class="divider"/>
+            <div class="btn-row">
+              <button class="btn btn-sm" id="copy-btn" type="button" disabled>Copiar texto</button>
+              <button class="btn btn-sm" id="download-txt-btn" type="button" disabled>Baixar TXT</button>
+              <button class="btn btn-sm" id="speak-btn" type="button" disabled>Ler em voz alta</button>
+              <button class="btn btn-sm" id="export-docx-btn" type="button" disabled>Exportar DOCX</button>
+              <button class="btn btn-sm" id="export-json-btn" type="button" disabled>Exportar JSON</button>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============ HISTÓRICO ============ -->
+    <section class="section" id="section-historico" data-section="historico" aria-labelledby="hist-title" hidden>
+      <div class="section-head">
+        <h2 id="hist-title">Histórico</h2>
+        <p>Gravado em <span class="mono-inline">data/history.jsonl</span> pelo backend. Sobrevive ao reinício do servidor.</p>
+      </div>
+      <div class="grid-two">
+        <div class="card">
+          <div class="card-head">
+            <h3>Leituras salvas</h3>
+            <div class="btn-row">
+              <button class="btn btn-sm" id="history-refresh" type="button">Atualizar</button>
+              <button class="btn btn-sm btn-danger" id="history-clear" type="button">Apagar tudo</button>
+            </div>
+          </div>
+          <div class="alert alert-error" id="history-alert" role="alert" hidden></div>
+          <div class="subject-folders" id="history-folders" role="group" aria-label="Pastas por matéria"></div>
+          <ul class="history-list" id="history-list">
+            <li class="empty">Carregando…</li>
+          </ul>
+        </div>
+        <aside class="card">
+          <div class="card-head"><h3>Leitura selecionada</h3></div>
+          <div class="result-title" id="history-detail-title">Nenhum item aberto</div>
+          <pre class="result-text" id="history-detail-text">Clique em um item da lista para abrir o texto completo.</pre>
+          <ul class="meta-list" id="history-detail-meta"></ul>
+          <hr class="divider"/>
+          <div class="btn-row">
+            <button class="btn btn-sm" id="history-copy" type="button" disabled>Copiar texto</button>
+            <button class="btn btn-sm" id="history-docx" type="button" disabled>Exportar DOCX</button>
+            <button class="btn btn-sm" id="history-json" type="button" disabled>Exportar JSON</button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============ CONFIGURAÇÕES ============ -->
+    <section class="section" id="section-configuracoes" data-section="configuracoes" aria-labelledby="cfg-title" hidden>
+      <div class="section-head">
+        <h2 id="cfg-title">Configurações</h2>
+        <p>Endereço do backend, tema e diagnóstico dos motores instalados.</p>
+      </div>
+      <div class="grid-two">
+        <div class="card">
+          <div class="card-head"><h3>Backend</h3></div>
+          <div class="stack">
+            <div class="field">
+              <label for="api-base-input">URL da API FastAPI</label>
+              <input id="api-base-input" type="url" placeholder="http://127.0.0.1:8000"/>
+            </div>
+            <div class="btn-row">
+              <button class="btn btn-primary btn-sm" id="api-base-save" type="button">Salvar e testar</button>
+              <button class="btn btn-sm" id="api-base-reset" type="button">Restaurar padrão</button>
+            </div>
+            <div class="alert alert-info" id="api-base-alert" role="status" hidden></div>
+            <p class="hint">O frontend em <span class="mono-inline">:5500</span> conversa com o backend em <span class="mono-inline">:8000</span> por CORS. Se você mudar a porta do uvicorn, ajuste aqui.</p>
+          </div>
+          <hr class="divider"/>
+          <div class="card-head"><h3>Tema</h3></div>
+          <div class="field">
+            <label for="theme-select">Aparência</label>
+            <select id="theme-select">
+              <option value="light">Claro</option>
+              <option value="dark">Escuro</option>
+              <option value="system">Seguir o sistema</option>
+            </select>
+          </div>
+        </div>
+        <aside class="card">
+          <div class="card-head"><h3>Motores OCR</h3></div>
+          <ul class="meta-list" id="engines-list">
+            <li><span>Consultando…</span><span>—</span></li>
+          </ul>
+          <hr class="divider"/>
+          <div class="card-head"><h3>Detecção de idioma</h3></div>
+          <ul class="meta-list" id="language-info">
+            <li><span>Método</span><span id="language-method">—</span></li>
+            <li><span>Idiomas</span><span id="language-supported">—</span></li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="appfooter">
+    <span>Arquivos processados localmente pelo seu próprio backend.</span>
+    <span>TATUAI OCR <span id="app-version">—</span></span>
+  </footer>
+</div>
+
+<div class="toast-stack" id="toast-stack" aria-live="polite" aria-atomic="false"></div>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

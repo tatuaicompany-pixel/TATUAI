@@ -1,0 +1,65 @@
+{
+  "run_version": "htr-bench/1",
+  "generated_at": "2026-11-01T16:00:57.882873+00:00",
+  "corpus": {
+    "root": "/home/claude/htr_corpus_raw/HTR_CORPUS",
+    "pairs": 30,
+    "manifest_version": "htr-corpus/1"
+  },
+  "summaries": [
+    {
+      "run_version": "htr-bench/1",
+      "metric_version": "lnx-bench-1/metrics/1",
+      "engine": "null",
+      "engine_version": "htr-engines/1",
+      "variant": "original",
+      "samples": 30,
+      "load_ms": 0.0,
+      "cer_micro": 1.0,
+      "cer_macro": 1.0,
+      "wer_micro": 1.0,
+      "exact_match_rate": 0.0,
+      "ref_chars": 6679,
+      "ref_words": 1347,
+      "items_by_status": {
+        "ok": 30
+      },
+      "latency_ms_mean": 0.0,
+      "latency_ms_median": 0.0,
+      "latency_ms_p95": 0.0,
+      "peak_mem_mb_max": 0.0,
+      "errors": {
+        "substitutions": 0,
+        "deletions": 6679,
+        "insertions": 0,
+        "accent_lost": 0,
+        "accent_added": 0,
+        "case_errors": 0,
+        "punctuation_errors": 1689,
+        "digit_errors": 48,
+        "space_errors": 1721,
+        "top_confusions": [],
+        "top_lost": [
+          " :1479",
+          "e:497",
+          "a:381",
+          "o:309",
+          "s:298",
+          "n:278",
+          "i:246",
+          "r:235",
+          "t:231",
+          "\n:227",
+          "u:188",
+          "l:178"
+        ],
+        "top_invented": []
+      }
+    },
+    {
+      "engine": "ppocr-current",
+      "status": "indisponivel",
+      "detail": "Pacote rapidocr não instalado."
+    }
+  ]
+}

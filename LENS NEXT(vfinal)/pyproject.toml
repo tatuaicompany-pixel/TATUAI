@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lens-next"
+version = "0.1.0"
+description = "TATU'AI LENS NEXT — leitura local de documentos com orquestração automática de motores."
+requires-python = ">=3.12,<3.13"
+license = { text = "Proprietary" }
+authors = [{ name = "TATU'AI" }]
+# Versões fixadas e verificadas em Python 3.12 / Windows 11 (ver requirements.lock.txt e ADR-0001).
+dependencies = [
+  "fastapi==0.162.0",
+  "uvicorn==0.54.0",
+  "python-multipart==0.0.33",
+  "pillow==13.0.0",
+  "numpy==2.5.4",
+  "pypdfium2==5.14.0",
+  "rapidocr==3.10.0",
+  "onnxruntime==1.31.1",
+  # importadas diretamente pelo motor PP-OCRv5 (já fixadas no lock como dependências do rapidocr; versões inalteradas)
+  "opencv-python-headless==5.0.0.93",
+  "pyclipper==1.4.0",
+  "PyYAML==6.0.3",
+  "python-docx==1.2.0",
+  "psutil==7.2.2",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==9.2.0", "httpx==0.28.1"]
+# Só para compilar standalone/postprocessor (TATUAI_LENS_PostProcessor.exe); lock em standalone/postprocessor/requirements-build.txt.
+# A revisão por LLM (Groq) não adiciona dependência de execução: usa urllib/ssl/ctypes da biblioteca padrão + pydantic.
+build = ["pyinstaller==6.22.3"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-ra"
+markers = [
+  "engine: testes que executam o motor de OCR real (modelos instalados)",
+]

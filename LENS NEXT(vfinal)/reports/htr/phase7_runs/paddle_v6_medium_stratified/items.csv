@@ -1,0 +1,150 @@
+cer,cer_normalized,confidence,deletions,engine,engine_lines,engine_version,error,exact_match,exact_match_normalized,f1,hyp_chars,image,image_hash,image_height,image_width,insertions,language,latency_ms,load_ms,matches,precision,recall,ref_chars,ref_lines,sample_id,status,substitutions,variant,variant_geometry,wer,wer_normalized,reference,hypothesis
+0.20618556701030927,0.17204301075268819,0.945,9,ppocr-v6-medium,7,paddleocr 3.7.0 · paddlepaddle 3.3.1 · paddlex 3.7.2 · det=PP-OCRv6_medium_det · rec=PP-OCRv6_medium_rec · runtime paddlepaddle · device cpu,,False,False,0.8324324324324325,88,IMG_0001.JPG.jpeg,34cd9832b4013738349c43b0a0b6de8fbfa45b726225173e73fa93a3e5bd296f,1200,1600,0,unknown,32261.5,766.8,77,0.875,0.7938144329896907,97,7,1,ok,11,original,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.47619047619047616,0.47619047619047616,"ABCDEFGHIJ 
+KLMNOPQRSTUV 
+WXYZ 
+
+abcdefghij
+klmnopqrstuv
+wxyz 
+
+... * ,; : / , ~ + () ? - _ ! . =","ABCDEFGHIJ
+KLMNOPQRSTUV
+WXYZ
+abcdefghij
+Klmnopqrstuv
+wxyz
+000 *, j : / , ~ + 1) ?- - 10="
+0.09734513274336283,0.09734513274336283,0.9637,1,ppocr-v6-medium,4,paddleocr 3.7.0 · paddlepaddle 3.3.1 · paddlex 3.7.2 · det=PP-OCRv6_medium_det · rec=PP-OCRv6_medium_rec · runtime paddlepaddle · device cpu,,False,False,0.911504424778761,113,IMG_008.JPG.jpeg,89672e8ab6f8e64761e560380c0b1c3078ba453a2da28db7852d118950ff3767,504,1599,1,pt,18614.0,766.8,103,0.911504424778761,0.911504424778761,113,2,8,ok,9,original,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.3684210526315789,0.3684210526315789,"② Biblioteca de anúncios (pesquisar cria-tivos que já estão rodando à mais de 1 semana).
+③ Modelagem do criativo.","② Biblioteca de anúncios (pesquisar cria-
+Twos que goi estas rodando à mais de1
+semana).
+③ modelagem do criativo."
+0.028169014084507043,0.0,0.993,2,ppocr-v6-medium,5,paddleocr 3.7.0 · paddlepaddle 3.3.1 · paddlex 3.7.2 · det=PP-OCRv6_medium_det · rec=PP-OCRv6_medium_rec · runtime paddlepaddle · device cpu,,False,True,0.9857142857142858,69,IMG_010.JPG.jpeg,56548c2209808a90c79c75351e56a7e58559a04c72ffb4240e4ed1127ede516d,394,536,0,en,7449.9,766.8,69,1.0,0.971830985915493,71,5,10,ok,0,original,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.0,0.0,"If you could teach 
+every child one 
+value, what would
+it be?
+One word.","If you could teach
+every child one
+value, what would
+it be?
+One word."
+0.2186046511627907,0.21226415094339623,0.8966,4,ppocr-v6-medium,4,paddleocr 3.7.0 · paddlepaddle 3.3.1 · paddlex 3.7.2 · det=PP-OCRv6_medium_det · rec=PP-OCRv6_medium_rec · runtime paddlepaddle · device cpu,,False,False,0.8299319727891157,226,IMG_011.JPG.jpeg,607a5ca6f633394dd5cfdf2502dd5ad2b109aa4bf11131ba0664829431ef7999,316,1599,15,pt,16714.9,766.8,183,0.8097345132743363,0.8511627906976744,215,4,11,ok,28,original,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.6774193548387096,0.6774193548387096,"David Harvey, em sua obra ""A condição pós-moderna"", 
+utiliza-se de um conceito específico para se referir ao aumento 
+da velocidade nas trocas comerciais e de informações em escala mundial: 
+compressão espaço-tempo.","Hovid Harwey, em sua oura ""A condisao yos -moderna"",
+ulilija-se de em conceito especifico para se repirir so aumento
+da valitidade mas toros comerciais e de inpoimagé e de
+inprmagol em escale mundial: compressião espago-tempo."
+0.3125,0.2803738317757009,0.961,32,ppocr-v6-medium,6,paddleocr 3.7.0 · paddlepaddle 3.3.1 · paddlex 3.7.2 · det=PP-OCRv6_medium_det · rec=PP-OCRv6_medium_rec · runtime paddlepaddle · device cpu,,False,False,0.8020833333333334,80,IMG_017.JPG.JPG,571d2c8fc1b53dfeb975af658123e0028a7a0f9f009de3a78fdc4f2578555990,734,736,0,es,13484.8,766.8,77,0.9625,0.6875,112,6,17,ok,3,original,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.3684210526315789,0.3684210526315789,"""La risa no tiene tiempo, 
+-luisman
+la imaginación 
+no tiene edad 
+y los sueños son para siempre"".
+		Walt Disney","-luisman
+la imaginación
+no tiene edad
+y los suencs son
+para siempre""
+Walt Disney"
+0.726027397260274,0.7412587412587412,0.9685,21,ppocr-v6-medium,7,paddleocr 3.7.0 · paddlepaddle 3.3.1 · paddlex 3.7.2 · det=PP-OCRv6_medium_det · rec=PP-OCRv6_medium_rec · runtime paddlepaddle · device cpu,,False,False,0.3958333333333333,142,IMG_018.JPG.jpg,cd41400e787fc5f3587079bf1eb9ac5a38836bd34ca6cafb04ca34da98847888,533,695,17,pt,13339.1,766.8,57,0.4014084507042254,0.3904109589041096,146,6,18,ok,68,original,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",1.0,1.0,"Entre ter e ser, 
+prefiro ser. A essência 
+tem valor, as coisas
+tem preço. Todo mundo pode ter
+o que você tem, mas ninguém 
+pode ser o que você é.","pode ser o que vocé e. tem, mas ninguem podé ter v que vocé Entre ter e ser, tem preco. Todo mundo tem valor, as coisas prefiro ser. Aessência"
+0.06741573033707865,0.046242774566473986,0.9745,9,ppocr-v6-medium,10,paddleocr 3.7.0 · paddlepaddle 3.3.1 · paddlex 3.7.2 · det=PP-OCRv6_medium_det · rec=PP-OCRv6_medium_rec · runtime paddlepaddle · device cpu,,False,False,0.956772334293948,169,IMG_023.JPG,a60601ac88052debe55eb34db66e12f5b19304d7451121c2df1ac62797b04afe,304,236,0,es,9129.4,766.8,166,0.9822485207100592,0.9325842696629213,178,9,23,ok,3,original,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.14705882352941177,0.14705882352941177,"""Solo hay dos maneras 
+de vivir tu vida. 
+Una de ellas es,
+Como si nada fuera 
+un milagro y la otra es 
+Como si todo fuera un Milagro""
+
+Albert Einstein 
+Físico alemán
+Jean Ladera","""Solo hay dos maneras
+de vivir tu vida
+Una de ellas es,
+Como si nada fuera un
+milagro y la otra es
+Como si todo fuera un
+Milagro
+Albert Einstein
+Fisico alemán
+JeanLadera"
+0.9515789473684211,0.9510117145899893,0.8624,864,ppocr-v6-medium,5,paddleocr 3.7.0 · paddlepaddle 3.3.1 · paddlex 3.7.2 · det=PP-OCRv6_medium_det · rec=PP-OCRv6_medium_rec · runtime paddlepaddle · device cpu,,False,False,0.0888030888030888,86,IMG_024.JPG,ad0e36af176e80586e2dd2b326d78db56d6d79baa012b6a399616f5c1b43f4d4,724,724,0,fr,13724.7,766.8,46,0.5348837209302325,0.04842105263157895,950,20,24,ok,40,original,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",1.0,1.0,"La natune est le cadeau le plus précieux de la 
+Tenne. Elle nous entoune de beauté, d'harmonie 
+et de vie. Des rayons donés du soleil matinal à la 
+douce leven angentée de la lune, chaque aspect 
+de la natune neflite l'émerveillement et la sénérité. 
+Les fonets vendoyantes, les niviènes qui coulent, les 
+montagnes majestueuses, les Fleurs colorées, les
+et le chant des oiseaux créent un monde à la
+Fois enchanteur et inspinant. La nature n'est 
+pas seulement belle, elle est aussi essentielle à 
+notre existence. Elle nous Fourmit l'ain frais
+que nous nespinons, l'eau. purme que nous burons
+le sol fentile qui produit notre nourniture et
+d'innombrables resounces qui soutiennet la vie.
+Les saisons appontant divensité et charme au 
+monde natural. Le printemps courne la fenne
+de fleurs et de nenouveau, l'été apponte chaleun et abondance, 
+l'automne colone les paysages 
+de feintes dorées, et l'hiver les necouvne d'um
+voile de calme et de beauté.","A a Bb bc Dd Ee Ff
+GgHhIiJjKkLl
+Mm Nn Oo PpQ q Rr
+Ss T t U u Nv W w b x
+YyZz1234567890"
+0.9309090909090909,0.9298892988929889,0.8576,215,ppocr-v6-medium,6,paddleocr 3.7.0 · paddlepaddle 3.3.1 · paddlex 3.7.2 · det=PP-OCRv6_medium_det · rec=PP-OCRv6_medium_rec · runtime paddlepaddle · device cpu,,False,False,0.11343283582089553,60,IMG_025.PNG.png,b2992f43c46c7784d57f24260c4de4110496e1dddbda1cf91393e10464801540,627,605,0,en,11513.9,766.8,19,0.31666666666666665,0.06909090909090909,275,7,25,ok,41,original,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",1.0,1.0,"Ta secede from the Union and set up another
+government would cause war.
+If go to war with the United 
+States, you wice never you as she has the money conquer her, 
+and the men. 
+If she does not whip you by guns, powder, and steel, she wice starve 
+you to death. -Sam Houston.","GHJIXL
+MNOPLRST
+4878XY2
+abcdefghisklm
+nopgrstuvxy
+123y56g8g0"
+0.3170731707317073,0.19185059422750425,0.9565,189,ppocr-v6-medium,16,paddleocr 3.7.0 · paddlepaddle 3.3.1 · paddlex 3.7.2 · det=PP-OCRv6_medium_det · rec=PP-OCRv6_medium_rec · runtime paddlepaddle · device cpu,,False,False,0.7900414937759337,508,IMG_027.JPG,9ec0b50e5fd520f463c256864e87dcd323d87030e072cf8e179b37a446c03bd5,1568,1003,0,unknown,40261.5,766.8,476,0.937007874015748,0.6829268292682927,697,16,27,ok,32,original,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.625,0.625,"                 LITTERA DABREVI
+
+
+     A a b c d e e f g g h i k l m n o p q r s s t u x y z
+             ~: Marcus Antonius Casanova :~
+
+	Pierij vates, laudem sí opera ista merentur,
+	Praxiteli nostro carmina pauca date.
+	Non placet hoc; nostri pietas laudanda Coryti est;
+	Qui dicat haec; nisí vos forsan utruqe monet;
+	Debetis saltem Dijs carmina, ni quoque, et istis
+	Illa datis, iam nos mollia saxa sumus.
+
+ 	Aa Bb C c d D Ee Ff  Gg Hh Ii
+        K Ll Mm Nn O Pp Qq R R S
+        S Tt U Vv X X Y Z & F & r & r
+
+
+       Ludovicus vicentinus scribebat Romae anno
+
+                    salutis MDXXIIII
+
+
+       Dilecto filio Ludovico de Henricis laico
+
+              Vicentino familiari nostro.","LITTERA DABREVI
+Aabcdeefgghiklmnopqrstuxyz
+~: MarcusAntonius (asanova:~
+Pierij vates, laudem fopera ista merentur,
+Praxiteli nostro carmina pauca date.
+Non placet hoc; nostri pietas laudanda Coryti est;
+ui dicat hæc; nisi vos forsan utruge monet;
+Debetis Saltem Dijs carmina,niquod,et istis
+Illa datis, iam nos mollia Saxa sumus.
+AABBCCDDEEJFGGHHJ1
+KLLMMNNOPPOPRRS
+STTUVYXXYZ&ERAR
+Ludovicus vicentinus Scribebat Romae anno
+falutis MDXXIIII
+Dilecto filio Ludovico de Henricis laico
+Vicentino familiari nostro."

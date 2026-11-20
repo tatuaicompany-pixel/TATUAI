@@ -1,0 +1,2148 @@
+sample_id,language,image,engine,runtime,strategy,ref_chars,hyp_chars,cer,wer,exact_match,precision,recall,f1,latency_ms,status,reference,hypothesis
+1,unknown,IMG_0001.JPG.jpeg,ppocr-current,onnxruntime,page,97,76,0.3196,0.7619,False,0.8684,0.6804,0.7630,5230.1,ok,"ABCDEFGHIJ 
+KLMNOPQRSTUV 
+WXYZ 
+
+abcdefghij
+klmnopqrstuv
+wxyz 
+
+... * ,; : / , ~ + () ? - _ ! . =","ABCDEFGHIJ
+KLMNOPQRSTUV
+WXYZ
+abcdefghij
+Kimnopqrstuv
+wXyz
+* *,ii/,~+1)?-—1e="
+2,unknown,IMG_0002.JPG.jpeg,ppocr-current,onnxruntime,page,180,80,0.6167,0.9885,False,0.8625,0.3833,0.5308,3886.8,ok,"a b c d e f g h i j k l m
+n o p q r s t u v w x y z 
+
+1 2 3 4 5 6 7 8 9
+
+A B C D E F G H I J K L M
+N O P Q R S T U V W X Y Z 
+
+a b C D E F G H I J K L M N 
+
+O P Q R S T U V W X Y Z","wy yrybpsqo
+1234567890
+ABCDEFGHIJKLM
+NOPQRSTUVWXYZ
+2bCDEFGHiJKLMN
+O PQRSTUVWX YZ"
+3,unknown,IMG_0003.JPG.jpeg,ppocr-current,onnxruntime,page,125,68,0.4880,1.0000,False,0.9412,0.5120,0.6632,5123.1,ok,"a b c d e f g h i
+j k l m n o p q r s
+t u v w x y z
+
+A B C D E F G H I
+J K L M N O P Q R S
+T U V W X Y Z
+
+1 2 3 4 5 6 7 8 9 0","abcdefghi
+Jk/mnopgrs
+tuvWxyz
+ABCDEFGHI
+JKLMNOPQRS
+TUVWXYZ
+1234567890"
+4,unknown,IMG_0004.JPG.JPG,ppocr-current,onnxruntime,page,120,75,0.5167,0.9245,False,0.7733,0.4833,0.5949,3625.6,ok,"alfabeto
+
+a b c d e f g h i
+j k l m n o p
+q r s t u v w x 
+y z.
+
+A B C D E F G H 
+I J K L M N O P
+Q R S T U V W X 
+Y Z.
+","alfabeto
+y6taoo
+i jklmnop
+9 r ST U V W X
+y Z
+ABCDEFGH
+1JKLMNOP
+QRSTUVWX
+YZ."
+5,unknown,IMG_005.JPG.jpg,ppocr-current,onnxruntime,page,107,57,0.5327,1.0000,False,0.8772,0.4673,0.6098,2986.4,ok,"a b c d e f g h i j
+k l m n o p q r s t 
+u v w x y z
+
+A B C D E F G H I J
+K L M N O P Q R S T 
+U V W X Y Z
+","abcdefghij
+klmnopQrst
+UVWXYZ
+ABCDEFGHIJ
+KLMNOPQRST
+UVWXYZ"
+6,unknown,IMG_006.JPG.jpeg,ppocr-current,onnxruntime,page,79,71,0.2405,0.8667,False,0.8873,0.7975,0.8400,4659.1,ok,"ABCDEFGHI
+JKLMNOPQR
+STUVWXYZ
+1 2 3 4 5 6 7 8 9 0
+
+abcdefghijklmn
+opqrstuvwxyz
+
+","ABCDEFGHI
+JKLMNOPQR
+S+ UVWX Y Z
+1234567890
+a bcdefghijklmn opqrs+uvwxyz"
+7,unknown,IMG_007.JPG.jpeg,ppocr-current,onnxruntime,page,88,43,0.5455,1.0000,False,0.9302,0.4545,0.6107,5333.6,ok,"a b c d e f g h i j k l m n
+o p r s t u v w x y z
+ABCDEFGHIJKLMNOPQRSTUV
+WXYZ 1234567890","abcdefghigklmn
+opqrot uv wxy
+WXYZ1234567890"
+8,pt,IMG_008.JPG.jpeg,ppocr-current,onnxruntime,page,113,114,0.1062,0.4211,False,0.9035,0.9115,0.9075,4643.3,ok,"② Biblioteca de anúncios (pesquisar cria-tivos que já estão rodando à mais de 1 semana).
+③ Modelagem do criativo.","② Biblioteca de anuincios (pesquisar cria-
+Tivos que ga estas rodando à mais de1
+semana).
+③ modelagim do criativo."
+9,pt,IMG_009.JPG.jpeg,ppocr-current,onnxruntime,page,132,56,0.6970,1.0000,False,0.7143,0.3030,0.4255,6295.3,ok," Você está no caminho certo! Explore mais seus conhecimentos prévios para articulá-los à sua argumentação, fortalecendo sua autoria.","Sou 又 inl cunt! Explrve 
+ c unios aticube-bs
+lortalecend"
+10,en,IMG_010.JPG.jpeg,ppocr-current,onnxruntime,page,71,69,0.0282,0.0000,False,1.0000,0.9718,0.9857,2737.5,ok,"If you could teach 
+every child one 
+value, what would
+it be?
+One word.","If you could teach
+every child one
+value, what would
+it be?
+One word."
+11,pt,IMG_011.JPG.jpeg,ppocr-current,onnxruntime,page,215,222,0.2744,0.8065,False,0.7748,0.8000,0.7872,5804.2,ok,"David Harvey, em sua obra ""A condição pós-moderna"", 
+utiliza-se de um conceito específico para se referir ao aumento 
+da velocidade nas trocas comerciais e de informações em escala mundial: 
+compressão espaço-tempo.","Dovis Harnrey,em sua aura ""C condizã ypos -moderna"",
+utilip-se de em cnceito especipico para se repirir so aumoto
+do valiudade mas trrss comerciais e de inpormogés e de
+inprmayts em escala mundial: compressão espago -Impe."
+12,pt,IMG_012.JPG.jpeg,ppocr-current,onnxruntime,page,166,126,0.3012,0.5333,False,0.9286,0.7048,0.8014,5031.6,ok,"O gráfico 3. Pois a Amilase (enzimas) 
+a aparecer a partir da terceira semana e conti-
+nua a aumentar a sua concentração, demonstran-
+do o início do consumo da ração.","a aparucer g partior a terceira semana e conti-
+nua a aumentar d sua concentrasão. demonstran
+do o inicio do corsumo da raçãos"
+13,unknown,IMG_013.JPG.jpeg,ppocr-current,onnxruntime,page,17,0,1.0000,1.0000,False,N/A,0.0000,N/A,5451.8,ok,O Poder da Oração,
+14,unknown,IMG_014.JPG.jpeg,ppocr-current,onnxruntime,page,22,19,0.5455,1.0000,False,0.5263,0.4545,0.4878,3382.1,ok,O LIVRO : Os Elementos,0 luvo. O5 Elemanis
+15,pt,IMG_015.JPG.png,ppocr-current,onnxruntime,page,173,163,0.1098,0.2222,False,0.9571,0.9017,0.9286,4665.6,ok,"MÉDIA ARITMÉTICA
+para calcular a média aritmética simples de um conjunto
+de dados, deve-se adicionar todos os seus valores e dividir
+pela quantidade de dados desse conjunto.","MÉDIA ARITMÉTICA
+• para calcular a média aritmética simples de um conjunto
+de dados, de-se adicionar Todos os seus valores e dividir
+pela guoed de ds de  conjunto."
+16,unknown,IMG_016.PNG.png,ppocr-current,onnxruntime,page,158,147,0.1646,0.5833,False,0.8980,0.8354,0.8656,3284.5,ok,"Prof. SANDRO CURIÓ
+ANÁLISE COMBINATÓRIA
+→PRINCIPIO MULTIPLICATIVO
+Ex1: 5 CAMISAS, 3 CALÇAS E 2 PARES
+DE SAPATOS.
+DE QUANTAS FORMAS DISTINTAS 
+POSSO ME VESTIR?","PRof. SANDRO CURIO
+ANALISE COMBINATORIA
+PRINCIPiO MULTipLIcATIUO
+Ex: SCAMISAS, 3 CALCAS E 2 PARES
+Dt o
+DE AUANTAS FORMAS DISTiNTAS
+POSSO ME VESTIR?"
+17,es,IMG_017.JPG.JPG,ppocr-current,onnxruntime,page,112,80,0.3214,0.4737,False,0.9500,0.6786,0.7917,2737.1,ok,"""La risa no tiene tiempo, 
+-luisman
+la imaginación 
+no tiene edad 
+y los sueños son para siempre"".
+		Walt Disney","-luismun
+la imaginación
+no tiene edad
+y los suenos son
+para siempre""
+Wali Disney"
+18,pt,IMG_018.JPG.jpg,ppocr-current,onnxruntime,page,146,126,0.7329,0.9667,False,0.3492,0.3014,0.3235,3189.9,ok,"Entre ter e ser, 
+prefiro ser. A essência 
+tem valor, as coisas
+tem preço. Todo mundo pode ter
+o que você tem, mas ninguém 
+pode ser o que você é.","pode ser o que vocé e. podé ter o que você tem, mas ninguém Entre ter e ser,    w prefiro ser. A essência tem valor, ás coisas"
+19,unknown,IMG_019.PNG,ppocr-current,onnxruntime,page,23,8,0.6957,1.0000,False,0.8750,0.3043,0.4516,8403.7,ok, Vivere Senza Rimpianti,rimpinte
+20,pt,IMG_020.JPG,ppocr-current,onnxruntime,page,195,182,0.2564,0.6486,False,0.8132,0.7590,0.7851,4632.7,ok,""" A regra é clara:
+— Pessoas curadas curam;
+— Pessoas bonitas elogiam;
+— Atletas incentivam;
+— Ricos apoiam;
+— Felizes inspiram.
+E quem não tem nada de bom para oferecer: julga e enche o saco. ""
+","A leora e clava:
+Pessoas auradas
+wmm
+Pessoas bonitas
+llociam;
+— Atletos inantivam;
+Ricos apoiom;
+一 Felizes inspirom.
+wn onou w mb S
+rada de bom para
+oferecer: juloa e n
+enche o saco."
+21,pt,IMG_021.JPG,ppocr-current,onnxruntime,page,318,292,0.2044,0.5370,False,0.8904,0.8176,0.8525,3845.5,ok,"""TEM GENTE QUE FALA
+QUE NÃO GOSTA DE MIM.
+EU ENTENDO.
+DEVE SER ASTIGMATISMO.
+AQUELE PROBLEMA 
+COM BRILHO.
+PORQUE QUANDO O REFLEXO
+É FORTE DEMAIS, QUEM NÃO TEM FILTRO INTERNO
+SE INCOMODA MESMO.
+BRILHO NATURAL, 
+LUZ PRÓPRIA, 
+E MUITA ALEGRIA DE VIDA 
+DESEQUILIBRAM QUEM 
+FAZ O MAL, VIVE NA SOMBRA...
+AQUI É VIDA REAL.""	
+","11
+TEM GENTE QUE FALA
+QUE NAO GOSTA DE mIM
+UN D
+DEVE SER ASTIGMATISMO
+AQVELE PROBLEMA
+Com BRiLHO.
+PORQUE UUANDO O REFUEXO
+E FORTE DEMIAIS, QUEM
+NAO TEM FiLTRO INTERNO
+SE INCOmODA mESmO.
+BRILHO NATURAL,
+WZ PRO PRIA,
+E MUITA PLE GRIA DEVIDA
+ anm
+FAZ O MAL, VIVE NA
+SOMBRA...
+i
+AQUI E VIDA REAL."
+22,pt,IMG_022.JPG,ppocr-current,onnxruntime,page,295,292,0.1898,0.4000,False,0.8425,0.8339,0.8382,3287.1,ok,"""Quem não conhece sua história
+ vai falar mal do seu momento, e
+ quem fala mal do seu
+ momento não merece fazer parte
+ da sua história.
+
+Uma pessoa infeliz sente prazer
+em falar mal da vida do
+outro, por isso, continua no
+mesmo lugar. Quem é feliz
+VIVE! Quem é infeliz vive vendo o outro viver.""",""""" Duem não conhece sua historia
+vai falar mal do seu momento, e
+m opr pou roop wmtor
+momento não merece fazer parte
+da sua historia.
+Uma pessoa infeliz sente prazer
+op opa op goun ropof wr
+outro, por isso, contimua no
+mesmo hugar. huem i feliz
+VIVE! Duem é infeliz. vive
+vendo o outro viver"""
+23,es,IMG_023.JPG,ppocr-current,onnxruntime,page,178,134,0.2809,0.2941,False,0.9552,0.7191,0.8205,2978.1,ok,"""Solo hay dos maneras 
+de vivir tu vida. 
+Una de ellas es,
+Como si nada fuera 
+un milagro y la otra es 
+Como si todo fuera un Milagro""
+
+Albert Einstein 
+Físico alemán
+Jean Ladera","""Solo hay dos maneras
+de vivir tu vida.
+Una de ellas es,
+Como si nada fuera un
+m  h m
+Como si todo fuera un
+Milagro""
+Fisico alemán
+arn"
+24,fr,IMG_024.JPG,ppocr-current,onnxruntime,page,950,89,0.9484,1.0000,False,0.5506,0.0516,0.0943,2459.9,ok,"La natune est le cadeau le plus précieux de la 
+Tenne. Elle nous entoune de beauté, d'harmonie 
+et de vie. Des rayons donés du soleil matinal à la 
+douce leven angentée de la lune, chaque aspect 
+de la natune neflite l'émerveillement et la sénérité. 
+Les fonets vendoyantes, les niviènes qui coulent, les 
+montagnes majestueuses, les Fleurs colorées, les
+et le chant des oiseaux créent un monde à la
+Fois enchanteur et inspinant. La nature n'est 
+pas seulement belle, elle est aussi essentielle à 
+notre existence. Elle nous Fourmit l'ain frais
+que nous nespinons, l'eau. purme que nous burons
+le sol fentile qui produit notre nourniture et
+d'innombrables resounces qui soutiennet la vie.
+Les saisons appontant divensité et charme au 
+monde natural. Le printemps courne la fenne
+de fleurs et de nenouveau, l'été apponte chaleun et abondance, 
+l'automne colone les paysages 
+de feintes dorées, et l'hiver les necouvne d'um
+voile de calme et de beauté.","A a B b b c D d Ee FF
+Gg Sl h Jijj K k L l
+MmNnOoPpQq Rr
+Ss TtU uNv Ww T x
+YyZz1234567890"
+25,en,IMG_025.PNG.png,ppocr-current,onnxruntime,page,275,76,0.9164,1.0000,False,0.3026,0.0836,0.1311,2829.8,ok,"Ta secede from the Union and set up another
+government would cause war.
+If go to war with the United 
+States, you wice never you as she has the money conquer her, 
+and the men. 
+If she does not whip you by guns, powder, and steel, she wice starve 
+you to death. -Sam Houston.","Aquiline
+ABC& F
+GHJJL
+MNOPLRSJ
+u88xyz
+abcdofghisklm
+nofgrstuvuxyz
+123y56g8go"
+26,unknown,IMG_026.JPG,ppocr-current,onnxruntime,page,396,130,0.7828,0.9296,False,0.6615,0.2172,0.3270,3073.5,ok,"       A   A   A   B   B   c   C   d   D   e   E   f   F
+
+       g   G  h   H   i  I   k   K  l   L   m  M
+
+       m M  n N   O   O  p P   p  Q   q
+
+       r   R   s   S   t   T   t  V U V   V
+
+       X   X   X   Y   Y   Z   Z   &   &   &
+
+
+        ~: Ludouicus Vicentin. scribebat :~
+
+                + Rome anno domíní +
+
+                     • MDXXII •
+       	     Abcdefghijklmnopqrstuvwxyz.","AubacfoecTn GGHHRII
+NNOTPRe
+RRSSTTJVUV
+xyydad
+: Ludouicus Vicentin.foribebat:
++ Rome anno domíní 
+·MDXXII
+Aabdefngmnmnoprfumey.
+rf"
+27,unknown,IMG_027.JPG,ppocr-current,onnxruntime,page,697,505,0.3415,0.7109,False,0.9109,0.6600,0.7654,4810.5,ok,"                 LITTERA DABREVI
+
+
+     A a b c d e e f g g h i k l m n o p q r s s t u x y z
+             ~: Marcus Antonius Casanova :~
+
+	Pierij vates, laudem sí opera ista merentur,
+	Praxiteli nostro carmina pauca date.
+	Non placet hoc; nostri pietas laudanda Coryti est;
+	Qui dicat haec; nisí vos forsan utruqe monet;
+	Debetis saltem Dijs carmina, ni quoque, et istis
+	Illa datis, iam nos mollia saxa sumus.
+
+ 	Aa Bb C c d D Ee Ff  Gg Hh Ii
+        K Ll Mm Nn O Pp Qq R R S
+        S Tt U Vv X X Y Z & F & r & r
+
+
+       Ludovicus vicentinus scribebat Romae anno
+
+                    salutis MDXXIIII
+
+
+       Dilecto filio Ludovico de Henricis laico
+
+              Vicentino familiari nostro.","LITTERA DABREVI
+Aabcde'fgghiklmnopqrstuxyz
+~: MarcusAntonius asanova:~
+Pierij vates, laudem Siopera ifta merentur,
+Praxiteli noftro carmina pauca date.
+Non placet hoc; noftri pietas laudanda Coryt eft;
+Q ui dicat hæc; nifi vos forfan utruqe monet ;
+Debetis Saltem Dijs carmina,ni quodç,et iftis
+Illa datis, iam nos mollia Saxa Sumus.
+AABBCCDDEEF℉GGHHJ1
+KLLMMNNOPPQ&RRS
+STTUVYXXYZ&E&R
+Ludovicus vicentinus Scribebat Romae anno
+SII  sniIS
+Dilecto filio Ludovico de Henricis laico
+Vicentino familiari nostro."
+28,en,IMG_028.JPG,ppocr-current,onnxruntime,page,100,100,0.0000,0.0000,True,1.0000,1.0000,1.0000,1769.7,ok,"Ships dont sink because
+of the water around them,
+ships sink because of the
+water that gets in them.","Ships dont sink because
+of the water around them,
+ships sink because of the
+water that gets in them."
+29,en,IMG_029.JPG,ppocr-current,onnxruntime,page,405,384,0.0691,0.1642,False,0.9870,0.9358,0.9607,3951.1,ok,"Dear Mr. Fairbank:
+After the mastery of
+the letter forms, the running or cursive
+element in handwriting is the most
+important. It keeps the writing from
+becoming too self conscious and brings
+grace, style and personality.
+Let your hand run as fast as 
+you can while keeping your letters
+regular and consistunt
+Write, as the late Stanley Morison
+says he wrote, ""straight off:"" 
+Sincerely yours
+ James Hayes","n
+After the mastery of
+the letter forms, the running or cursive
+element imn handwriting is the most
+important. 1t keeps thé writing from
+becoming too self conscious and brings
+grace, style and personality.
+Let your hand run as fast as
+you can while keping your letters
+reqular and consistunt.
+Write, as the late Stanley Morison
+says he wrote, straight off:
+Sincerely yours
+James Hayes"
+30,es,IMG_030.JPG,ppocr-current,onnxruntime,page,726,666,0.1102,0.1818,False,0.9715,0.8912,0.9296,4362.2,ok,"Caligrafía & valores 3
+Hércules y el carretero – Fábula de Esopo
+Un carretero conducía su carro por un caminho
+lleno de barro. De pronto, las ruedas se hundieron
+de tal manera que ni i el el esfuerzo de los caballos conseguía desatascarlas.
+El hombre se quedó sin hacer nada, y de vez en cuando invocaba a 
+Hércules para que le ayudase.
+
+Al fin fue el mismísimo Dios quien se presentó 
+ante él y le dijo:
+-""Hombre, cuando arrimes la rueda y espolees a tus 
+caballos, entonces podrás llamar a Hércules para que te
+ayude. Si no eres capaz de mover un dedo para 
+ayudarte a ti mismo, no esperes que ni Hércules 
+ni nadie acuda a socorrerte.""
+sccorosit.
+
+Moraleja: El cielo ayuda a los que se ayudan a 
+sí mismos.
+				     -Esopo.","Caligrafia & valores 3
+Hércules y el carretero - Fabula de Esopo
+Un carretero conducía su carro por un camino
+lleno de barro. De pronto, las ruedas se hundieron
+de tal manera que ni el esfuerzo de los caballos
+conseguía desatascarlas. El hombre se quedó sin
+hacer nada, y de vez en cuando invocaba a
+Hércules para que le ayudase.
+Al fin fue el mismísimo Dios quien se presentó
+:  d h e do:
+—""Hombre, cuando arrimes la rueda y espolees a tus
+caballos, entonces podrás llamar a Hércules para que te
+d    s & ss   
+ayudarte a ti mismo, no esperes que ni Hércules
+ni nadie acuda a socorrerte'.""
+scororte.
+Moraleja: El cielo ayuda a los que se ayudan a
+sí mismos.
+-Esopo."
+1,unknown,IMG_0001.JPG.jpeg,ppocr-current+linecrops,onnxruntime,linecrops,97,68,0.3918,0.7619,False,0.8676,0.6082,0.7152,85386.9,ok,"ABCDEFGHIJ 
+KLMNOPQRSTUV 
+WXYZ 
+
+abcdefghij
+klmnopqrstuv
+wxyz 
+
+... * ,; : / , ~ + () ? - _ ! . =","ABCDEFGHIJ KLMNOPQRSTUV
+WXYZ
+abcdefghij
+K1 wxyz
+—
+..*,j:/,~+1)?-_1e="
+2,unknown,IMG_0002.JPG.jpeg,ppocr-current+linecrops,onnxruntime,linecrops,180,93,0.5000,0.6897,False,0.9677,0.5000,0.6593,48220.8,ok,"a b c d e f g h i j k l m
+n o p q r s t u v w x y z 
+
+1 2 3 4 5 6 7 8 9
+
+A B C D E F G H I J K L M
+N O P Q R S T U V W X Y Z 
+
+a b C D E F G H I J K L M N 
+
+O P Q R S T U V W X Y Z","r
+1234567890
+A B C D E F G H I J K L M
+N O P Q R S T U V W X Y Z
+2 bCDEFGHiJKLMN
+OPQRSTUVWXYZ"
+3,unknown,IMG_0003.JPG.jpeg,ppocr-current+linecrops,onnxruntime,linecrops,125,37,0.7360,0.9839,False,0.8919,0.2640,0.4074,48912.9,ok,"a b c d e f g h i
+j k l m n o p q r s
+t u v w x y z
+
+A B C D E F G H I
+J K L M N O P Q R S
+T U V W X Y Z
+
+1 2 3 4 5 6 7 8 9 0","abcdefghi
+A tuvWXyZ
+ABCDEFGHI
+TUVWXYZ"
+4,unknown,IMG_0004.JPG.JPG,ppocr-current+linecrops,onnxruntime,linecrops,120,57,0.5583,0.9811,False,0.9298,0.4417,0.5989,19772.8,ok,"alfabeto
+
+a b c d e f g h i
+j k l m n o p
+q r s t u v w x 
+y z.
+
+A B C D E F G H 
+I J K L M N O P
+Q R S T U V W X 
+Y Z.
+","abcdefgh i jklmnop qrsTuvwx yz.
+ABCDEFGH JKLMNOP QRSTUVWX"
+5,unknown,IMG_005.JPG.jpg,ppocr-current+linecrops,onnxruntime,linecrops,107,62,0.5327,0.9615,False,0.8065,0.4673,0.5917,42519.7,ok,"a b c d e f g h i j
+k l m n o p q r s t 
+u v w x y z
+
+A B C D E F G H I J
+K L M N O P Q R S T 
+U V W X Y Z
+","abcdef g hij
+K lmnoparst
+uv VWXYZ
+ABCDEFGHIJ
+KLMNOPQRST
+ZAXMAN"
+6,unknown,IMG_006.JPG.jpeg,ppocr-current+linecrops,onnxruntime,linecrops,79,67,0.6709,1.6000,False,0.6567,0.5570,0.6027,36762.1,ok,"ABCDEFGHI
+JKLMNOPQR
+STUVWXYZ
+1 2 3 4 5 6 7 8 9 0
+
+abcdefghijklmn
+opqrstuvwxyz
+
+","A B C D E F G H I
+J KLM NOP Q R
+S+ + UVWX Y Z
+234567890
+3 skl mn rs"
+7,unknown,IMG_007.JPG.jpeg,ppocr-current+linecrops,onnxruntime,linecrops,88,42,0.5682,1.0000,False,0.9048,0.4318,0.5846,7755.1,ok,"a b c d e f g h i j k l m n
+o p r s t u v w x y z
+ABCDEFGHIJKLMNOPQRSTUV
+WXYZ 1234567890",abcdefghig klmm opqrotuvwxy WXYZ1234567890
+8,pt,IMG_008.JPG.jpeg,ppocr-current+linecrops,onnxruntime,linecrops,113,79,0.4071,0.7895,False,0.8481,0.5929,0.6979,33833.0,ok,"② Biblioteca de anúncios (pesquisar cria-tivos que já estão rodando à mais de 1 semana).
+③ Modelagem do criativo.","bonarg de anincies pesquisar cria- Twos que de1
+semana).
+③ modelagim do cratvo."
+9,pt,IMG_009.JPG.jpeg,ppocr-current+linecrops,onnxruntime,linecrops,132,56,0.6818,1.0000,False,0.7500,0.3182,0.4468,10776.0,ok," Você está no caminho certo! Explore mais seus conhecimentos prévios para articulá-los à sua argumentação, fortalecendo sua autoria.",Sou 又 inl cunt! Explrve   c unios aticube-bs lortalecend
+10,en,IMG_010.JPG.jpeg,ppocr-current+linecrops,onnxruntime,linecrops,71,59,0.1831,0.1429,False,0.9831,0.8169,0.8923,14049.2,ok,"If you could teach 
+every child one 
+value, what would
+it be?
+One word.","If you could teach every child one value, what would it be?"
+11,pt,IMG_011.JPG.jpeg,ppocr-current+linecrops,onnxruntime,linecrops,215,223,0.2791,0.8065,False,0.7758,0.8047,0.7900,9951.9,ok,"David Harvey, em sua obra ""A condição pós-moderna"", 
+utiliza-se de um conceito específico para se referir ao aumento 
+da velocidade nas trocas comerciais e de informações em escala mundial: 
+compressão espaço-tempo.","Dovid Hararey,em sua ara ""C condizs ypes -maderna"", utilip-se de uem aneeito espcifico para se repirir so aumomto do valoudade mas trrss comerciais e de inpormogoés e de inprmagts em escale mundial: compressão espago-tompo."
+12,pt,IMG_012.JPG.jpeg,ppocr-current+linecrops,onnxruntime,linecrops,166,79,0.5783,0.8000,False,0.8861,0.4217,0.5714,7797.8,ok,"O gráfico 3. Pois a Amilase (enzimas) 
+a aparecer a partir da terceira semana e conti-
+nua a aumentar a sua concentração, demonstran-
+do o início do consumo da ração.",o nua a aumentan d suo concentrasão. demonstran do o inicio do corsumo da racão
+13,unknown,IMG_013.JPG.jpeg,ppocr-current+linecrops,onnxruntime,linecrops,17,0,1.0000,1.0000,False,N/A,0.0000,N/A,7015.5,ok,O Poder da Oração,
+14,unknown,IMG_014.JPG.jpeg,ppocr-current+linecrops,onnxruntime,linecrops,22,21,0.4545,1.0000,False,0.6190,0.5909,0.6047,5863.0,ok,O LIVRO : Os Elementos,0 lune . O Elemeonios
+15,pt,IMG_015.JPG.png,ppocr-current+linecrops,onnxruntime,linecrops,173,162,0.1965,0.5185,False,0.9012,0.8439,0.8716,33121.7,ok,"MÉDIA ARITMÉTICA
+para calcular a média aritmética simples de um conjunto
+de dados, deve-se adicionar todos os seus valores e dividir
+pela quantidade de dados desse conjunto.","ARITMÉTICA
+. para calula a mdia aittia imled de i conunto de dador,deve-se adicionar todos os seus valores e dividir
+pela g guontidode d  de dodes desse conjunto."
+16,unknown,IMG_016.PNG.png,ppocr-current+linecrops,onnxruntime,linecrops,158,84,0.5253,0.7500,False,0.8929,0.4747,0.6198,41285.2,ok,"Prof. SANDRO CURIÓ
+ANÁLISE COMBINATÓRIA
+→PRINCIPIO MULTIPLICATIVO
+Ex1: 5 CAMISAS, 3 CALÇAS E 2 PARES
+DE SAPATOS.
+DE QUANTAS FORMAS DISTINTAS 
+POSSO ME VESTIR?","rof ANRO URiO
+ANALISE n
+CAE PARES
+Et OS DE AUANTAS FORMAS DISTiNTAS POSSO ME VESTIR?"
+17,es,IMG_017.JPG.JPG,ppocr-current+linecrops,onnxruntime,linecrops,112,80,0.3393,0.4737,False,0.9250,0.6607,0.7708,11076.0,ok,"""La risa no tiene tiempo, 
+-luisman
+la imaginación 
+no tiene edad 
+y los sueños son para siempre"".
+		Walt Disney","-luismun la imaginación no tiene edad
+y los suenrs son para siempre"" Wali Disney"
+18,pt,IMG_018.JPG.jpg,ppocr-current+linecrops,onnxruntime,linecrops,146,143,0.7192,1.0000,False,0.4126,0.4041,0.4083,6251.7,ok,"Entre ter e ser, 
+prefiro ser. A essência 
+tem valor, as coisas
+tem preço. Todo mundo pode ter
+o que você tem, mas ninguém 
+pode ser o que você é.","pode ser o que vocé e. pode ter o que voce tem, mas ninguém Oontre ter e ser, tem precv. Todo munde prefirw ser. Aesséncia tem valor, as coisas"
+19,unknown,IMG_019.PNG,ppocr-current+linecrops,onnxruntime,linecrops,23,9,0.6087,1.0000,False,1.0000,0.3913,0.5625,10690.6,ok, Vivere Senza Rimpianti,rimpianti
+20,pt,IMG_020.JPG,ppocr-current+linecrops,onnxruntime,linecrops,195,174,0.3385,0.6486,False,0.7586,0.6769,0.7154,28406.2,ok,""" A regra é clara:
+— Pessoas curadas curam;
+— Pessoas bonitas elogiam;
+— Atletas incentivam;
+— Ricos apoiam;
+— Felizes inspiram.
+E quem não tem nada de bom para oferecer: julga e enche o saco. ""
+","A leoa e clava: 1 Pessoas auradas wmm — nowy vemoy llociam; — Atletors inantivamm; Ricos apoiomn; Felizes inspirom.  quem noo tem
+rada de bom para
+2to juloa n e enche 0 saco."
+21,pt,IMG_021.JPG,ppocr-current+linecrops,onnxruntime,linecrops,318,301,0.2170,0.5185,False,0.8472,0.8019,0.8239,47799.3,ok,"""TEM GENTE QUE FALA
+QUE NÃO GOSTA DE MIM.
+EU ENTENDO.
+DEVE SER ASTIGMATISMO.
+AQUELE PROBLEMA 
+COM BRILHO.
+PORQUE QUANDO O REFLEXO
+É FORTE DEMAIS, QUEM NÃO TEM FILTRO INTERNO
+SE INCOMODA MESMO.
+BRILHO NATURAL, 
+LUZ PRÓPRIA, 
+E MUITA ALEGRIA DE VIDA 
+DESEQUILIBRAM QUEM 
+FAZ O MAL, VIVE NA SOMBRA...
+AQUI É VIDA REAL.""	
+","TEM GENTE QUE FALA QUE NAO GOSTA DE rm CNELND DEVE SER ASTIGMATISMO AVELE PROBLEMA Com BRilHO. PORQUE UOUANDO O REFUEXO E FORTE DEMIAIS, OUEM NAO TEM FiLTRO INTERNO
+SE INCOMODA mesmo.
+BRILHO NATURAL, WZ PRO PRIA,
+tun  DLE GRIA DE VIDA
+DESEQUiLBRAM Quem
+FAZ E O MAL, VIVE NA SOMBRA... AQUI E VIDA REAL."
+22,pt,IMG_022.JPG,ppocr-current+linecrops,onnxruntime,linecrops,295,284,0.1390,0.3273,False,0.9014,0.8678,0.8843,27705.8,ok,"""Quem não conhece sua história
+ vai falar mal do seu momento, e
+ quem fala mal do seu
+ momento não merece fazer parte
+ da sua história.
+
+Uma pessoa infeliz sente prazer
+em falar mal da vida do
+outro, por isso, continua no
+mesmo lugar. Quem é feliz
+VIVE! Quem é infeliz vive vendo o outro viver.""","1Duem não conhece sua historia
+vai falar mal do seu momento,e quem fala mal do seu momento não merece fazer parte da sua historia.
+Uma pessa infeizg sente prazer em falar mal da rida do
+outro, por isso, contmua no mesmo lugar. huem i feliz VIVE! Duem i infeliz. vive ism orror o opuis"
+23,es,IMG_023.JPG,ppocr-current+linecrops,onnxruntime,linecrops,178,131,0.2978,0.3235,False,0.9542,0.7022,0.8091,4744.1,ok,"""Solo hay dos maneras 
+de vivir tu vida. 
+Una de ellas es,
+Como si nada fuera 
+un milagro y la otra es 
+Como si todo fuera un Milagro""
+
+Albert Einstein 
+Físico alemán
+Jean Ladera","""Solo hay dos maneras de vivir tu vida. Uya de ellas es, Como si nada fuera un n h n Como si todo fuera un Milagro"" Fisico alemán r"
+24,fr,IMG_024.JPG,ppocr-current+linecrops,onnxruntime,linecrops,950,47,0.9684,1.0000,False,0.6383,0.0316,0.0602,26836.0,ok,"La natune est le cadeau le plus précieux de la 
+Tenne. Elle nous entoune de beauté, d'harmonie 
+et de vie. Des rayons donés du soleil matinal à la 
+douce leven angentée de la lune, chaque aspect 
+de la natune neflite l'émerveillement et la sénérité. 
+Les fonets vendoyantes, les niviènes qui coulent, les 
+montagnes majestueuses, les Fleurs colorées, les
+et le chant des oiseaux créent un monde à la
+Fois enchanteur et inspinant. La nature n'est 
+pas seulement belle, elle est aussi essentielle à 
+notre existence. Elle nous Fourmit l'ain frais
+que nous nespinons, l'eau. purme que nous burons
+le sol fentile qui produit notre nourniture et
+d'innombrables resounces qui soutiennet la vie.
+Les saisons appontant divensité et charme au 
+monde natural. Le printemps courne la fenne
+de fleurs et de nenouveau, l'été apponte chaleun et abondance, 
+l'automne colone les paysages 
+de feintes dorées, et l'hiver les necouvne d'um
+voile de calme et de beauté.","A'a Bb bc D d Ee F 79!Ly. M m Nn Oo Pp Q q Rr
+x"
+25,en,IMG_025.PNG.png,ppocr-current+linecrops,onnxruntime,linecrops,275,72,0.9018,1.0000,False,0.3750,0.0982,0.1556,3387.7,ok,"Ta secede from the Union and set up another
+government would cause war.
+If go to war with the United 
+States, you wice never you as she has the money conquer her, 
+and the men. 
+If she does not whip you by guns, powder, and steel, she wice starve 
+you to death. -Sam Houston.",Aquiline BC&F GHJJ MNOPLRSJ hx8&n abedofghisklm nofgrstupuxyj 125y56g8go
+26,unknown,IMG_026.JPG,ppocr-current+linecrops,onnxruntime,linecrops,396,130,0.7828,0.9296,False,0.6615,0.2172,0.3270,5000.7,ok,"       A   A   A   B   B   c   C   d   D   e   E   f   F
+
+       g   G  h   H   i  I   k   K  l   L   m  M
+
+       m M  n N   O   O  p P   p  Q   q
+
+       r   R   s   S   t   T   t  V U V   V
+
+       X   X   X   Y   Y   Z   Z   &   &   &
+
+
+        ~: Ludouicus Vicentin. scribebat :~
+
+                + Rome anno domíní +
+
+                     • MDXXII •
+       	     Abcdefghijklmnopqrstuvwxyz.",AubacfoecTn GGHHRII NNOTPRe RRSSTTJVUV xyydad : Ludouicus Vicentin.foribebat: + Rome anno domíní  ·MDXXII Aabdefngmnmnoprfumey. rf
+27,unknown,IMG_027.JPG,ppocr-current+linecrops,onnxruntime,linecrops,697,509,0.3443,0.7344,False,0.8998,0.6571,0.7595,42380.8,ok,"                 LITTERA DABREVI
+
+
+     A a b c d e e f g g h i k l m n o p q r s s t u x y z
+             ~: Marcus Antonius Casanova :~
+
+	Pierij vates, laudem sí opera ista merentur,
+	Praxiteli nostro carmina pauca date.
+	Non placet hoc; nostri pietas laudanda Coryti est;
+	Qui dicat haec; nisí vos forsan utruqe monet;
+	Debetis saltem Dijs carmina, ni quoque, et istis
+	Illa datis, iam nos mollia saxa sumus.
+
+ 	Aa Bb C c d D Ee Ff  Gg Hh Ii
+        K Ll Mm Nn O Pp Qq R R S
+        S Tt U Vv X X Y Z & F & r & r
+
+
+       Ludovicus vicentinus scribebat Romae anno
+
+                    salutis MDXXIIII
+
+
+       Dilecto filio Ludovico de Henricis laico
+
+              Vicentino familiari nostro.","LITTERA DABREVI
+Aabcdefghiklmnopqrsftuxyz
+~: MarcusAntonius asanova:~ P ierij vates, laudem Si opera ifta merentur, Praxiteli noftro carmina pauca date. Non placet hoc; noftri pietas laudanda Coryt eft; Q ui dicat hæc; nifi vos forfan utruqe monet ; Debetis Saltem Dijs carmina,ni quod3, et iftis Illa datis, iam nos mollia Saxa Sumus .
+AABBCCDDEEFFGGHHI KLLMMNNOPPQRRS STTUVYXXYZ&F&R
+Ludovicus VicentinusSribebat Romae ano Salutis M DXXIII
+Dilecto filio Ludovico de Henricis laico Vicentino familiori nostro."
+28,en,IMG_028.JPG,ppocr-current+linecrops,onnxruntime,linecrops,100,99,0.0400,0.0526,False,0.9697,0.9600,0.9648,3400.5,ok,"Ships dont sink because
+of the water around them,
+ships sink because of the
+water that gets in them.",Ships dont sink because of the water around them ships sink because of the water that gets in them.
+29,en,IMG_029.JPG,ppocr-current+linecrops,onnxruntime,linecrops,405,391,0.1012,0.1791,False,0.9335,0.9012,0.9171,4410.4,ok,"Dear Mr. Fairbank:
+After the mastery of
+the letter forms, the running or cursive
+element in handwriting is the most
+important. It keeps the writing from
+becoming too self conscious and brings
+grace, style and personality.
+Let your hand run as fast as 
+you can while keeping your letters
+regular and consistunt
+Write, as the late Stanley Morison
+says he wrote, ""straight off:"" 
+Sincerely yours
+ James Hayes","Dear Mr: Fairbank: After the mastery of the letter forms, the running or cursive element in handwriting is the most important. 1t keeps thé writing from becoming too self conscious and brings grace, style and personality. Let your hand run as fast as you can while keping your letters reqular and consistunt. Write, as the late Stanley Morison says he wrote, straight off: smnoh hps rahgp se"
+30,es,IMG_030.JPG,ppocr-current+linecrops,onnxruntime,linecrops,726,655,0.1336,0.2121,False,0.9634,0.8691,0.9138,38792.7,ok,"Caligrafía & valores 3
+Hércules y el carretero – Fábula de Esopo
+Un carretero conducía su carro por un caminho
+lleno de barro. De pronto, las ruedas se hundieron
+de tal manera que ni i el el esfuerzo de los caballos conseguía desatascarlas.
+El hombre se quedó sin hacer nada, y de vez en cuando invocaba a 
+Hércules para que le ayudase.
+
+Al fin fue el mismísimo Dios quien se presentó 
+ante él y le dijo:
+-""Hombre, cuando arrimes la rueda y espolees a tus 
+caballos, entonces podrás llamar a Hércules para que te
+ayude. Si no eres capaz de mover un dedo para 
+ayudarte a ti mismo, no esperes que ni Hércules 
+ni nadie acuda a socorrerte.""
+sccorosit.
+
+Moraleja: El cielo ayuda a los que se ayudan a 
+sí mismos.
+				     -Esopo.","& valores 3
+Hércules sy el carretero — Fabula de Esopo
+Un carretero conducía su carro por un camino lleno de barro. De pronto, las ruedas se hundieron de tal manera que' ni el esfuerzo de los caballos conseguía desatascarlas. El hombre se quedó sin hacer nada, y de vez en cuando invocaba a Hércules para que le ayudase.
+Al fin fue el mismisimo Dios quien se presentó : h d h r do: —""Hombre, cuando arrimes la rueda y espolees a tus caballos, entonces podrás llamar a Hércules para que te s  e  s s ss   ayudarte a ti mismo, no esperes que ni Hércules ni nadie acuda a socorrerte.""
+scosont
+Moraleja: El cielo ayuda a los que se ayudan a si mismos. -Esopo."
+1,unknown,IMG_0001.JPG.jpeg,ppocr-v5-mobile,paddlepaddle,page,97,75,0.3196,0.8095,False,0.8800,0.6804,0.7674,3276.7,ok,"ABCDEFGHIJ 
+KLMNOPQRSTUV 
+WXYZ 
+
+abcdefghij
+klmnopqrstuv
+wxyz 
+
+... * ,; : / , ~ + () ? - _ ! . =","ABCDEFGHIJ
+KLMNOPQRSTUV
+WXYZ
+abcdefghij
+KImnopqrstuv
+Wxyz
+*，;:/ ~+( )?--1。="
+2,unknown,IMG_0002.JPG.jpeg,ppocr-v5-mobile,paddlepaddle,page,180,86,0.5722,0.9885,False,0.8953,0.4278,0.5789,3960.6,ok,"a b c d e f g h i j k l m
+n o p q r s t u v w x y z 
+
+1 2 3 4 5 6 7 8 9
+
+A B C D E F G H I J K L M
+N O P Q R S T U V W X Y Z 
+
+a b C D E F G H I J K L M N 
+
+O P Q R S T U V W X Y Z","alcde klm
+m 0 Pqπ 子
+1234567890
+ABCDEFGHIJKLM
+NOPQRSTUVWXYZ
+abCDCFGHiJKLMN
+OPQRSTUVWXYZ"
+3,unknown,IMG_0003.JPG.jpeg,ppocr-v5-mobile,paddlepaddle,page,125,73,0.5920,1.0000,False,0.7123,0.4160,0.5253,5476.6,ok,"a b c d e f g h i
+j k l m n o p q r s
+t u v w x y z
+
+A B C D E F G H I
+J K L M N O P Q R S
+T U V W X Y Z
+
+1 2 3 4 5 6 7 8 9 0","abcdcfghi
+ 
+tvνwxyz
+ABCDEFGHI
+JKLMNOPQI    RS -
+TUVWXYZ 
+1234567890      "
+4,unknown,IMG_0004.JPG.JPG,ppocr-v5-mobile,paddlepaddle,page,120,66,0.4917,0.8491,False,0.9242,0.5083,0.6559,2070.4,ok,"alfabeto
+
+a b c d e f g h i
+j k l m n o p
+q r s t u v w x 
+y z.
+
+A B C D E F G H 
+I J K L M N O P
+Q R S T U V W X 
+Y Z.
+","alfabeto
+ab c d e f g h
+i jκ lmn òp
+y2.
+ABCDEFGH
+IJKLMNOP
+QRSTUVWX"
+5,unknown,IMG_005.JPG.jpg,ppocr-v5-mobile,paddlepaddle,page,107,57,0.5140,1.0000,False,0.9123,0.4860,0.6341,1715.1,ok,"a b c d e f g h i j
+k l m n o p q r s t 
+u v w x y z
+
+A B C D E F G H I J
+K L M N O P Q R S T 
+U V W X Y Z
+","abcdefghij
+klmnoPαrst
+UVWxyz
+ABCDEFGHIJ
+KLMNOPQRST
+UVWXYZ"
+6,unknown,IMG_006.JPG.jpeg,ppocr-v5-mobile,paddlepaddle,page,79,55,0.4304,0.9333,False,0.8545,0.5949,0.7015,3179.4,ok,"ABCDEFGHI
+JKLMNOPQR
+STUVWXYZ
+1 2 3 4 5 6 7 8 9 0
+
+abcdefghijklmn
+opqrstuvwxyz
+
+","ABCDEFGH
+JKLMNOPQR
+S+UVWXYZ
+234567890
+u bcde y his klmn"
+7,unknown,IMG_007.JPG.jpeg,ppocr-v5-mobile,paddlepaddle,page,88,44,0.5682,1.0000,False,0.8636,0.4318,0.5758,2348.0,ok,"a b c d e f g h i j k l m n
+o p r s t u v w x y z
+ABCDEFGHIJKLMNOPQRSTUV
+WXYZ 1234567890","abcdefghifklmn
+opqgnotuvwxyz 
+WXYZ1234567890"
+8,pt,IMG_008.JPG.jpeg,ppocr-v5-mobile,paddlepaddle,page,113,109,0.1858,0.6316,False,0.8440,0.8142,0.8288,2776.8,ok,"② Biblioteca de anúncios (pesquisar cria-tivos que já estão rodando à mais de 1 semana).
+③ Modelagem do criativo.","② Biblioteca de anuncies (pesquisan cria
+Twos que fā etas nodande à mais de1
+Aemana).
+③ medelagem do criatino"
+9,pt,IMG_009.JPG.jpeg,ppocr-v5-mobile,paddlepaddle,page,132,101,0.4470,1.0000,False,0.7228,0.5530,0.6266,2469.8,ok," Você está no caminho certo! Explore mais seus conhecimentos prévios para articulá-los à sua argumentação, fortalecendo sua autoria.","Goúi eTá n camind cent! Exploe man
+Sus Conhecimno on pane dicls-b
+a ma ngumntag, lentalecend me annia"
+10,en,IMG_010.JPG.jpeg,ppocr-v5-mobile,paddlepaddle,page,71,69,0.0282,0.0000,False,1.0000,0.9718,0.9857,1345.0,ok,"If you could teach 
+every child one 
+value, what would
+it be?
+One word.","If you could teach
+every child one
+value, what would
+it be?
+One word."
+11,pt,IMG_011.JPG.jpeg,ppocr-v5-mobile,paddlepaddle,page,215,190,0.3674,0.8710,False,0.7632,0.6744,0.7160,3349.1,ok,"David Harvey, em sua obra ""A condição pós-moderna"", 
+utiliza-se de um conceito específico para se referir ao aumento 
+da velocidade nas trocas comerciais e de informações em escala mundial: 
+compressão espaço-tempo.","Donidl Harey,en pua ona""a condiao pos-mdenna
+ulili-se de n conceito especifio paa se gein oo aumno
+de vleidade mas tco comerciaise oe infmegoee ole
+inmagos  escala mundalcoponessao pago-opee"
+12,pt,IMG_012.JPG.jpeg,ppocr-v5-mobile,paddlepaddle,page,166,105,0.5241,0.9000,False,0.7524,0.4759,0.5830,2875.1,ok,"O gráfico 3. Pois a Amilase (enzimas) 
+a aparecer a partir da terceira semana e conti-
+nua a aumentar a sua concentração, demonstran-
+do o início do consumo da ração.","0aalico 3  Q 3 lane (enzimas) comeca
+ua a annenan d an concentnarao. deonsthan
+do  nicio de conmo d nacao"
+13,unknown,IMG_013.JPG.jpeg,ppocr-v5-mobile,paddlepaddle,page,17,7,0.7059,1.0000,False,0.7143,0.2941,0.4167,815.6,ok,O Poder da Oração,Open d 
+14,unknown,IMG_014.JPG.jpeg,ppocr-v5-mobile,paddlepaddle,page,22,9,0.8636,1.0000,False,0.3333,0.1364,0.1935,1086.7,ok,O LIVRO : Os Elementos,Luno 0 AO
+15,pt,IMG_015.JPG.png,ppocr-v5-mobile,paddlepaddle,page,173,147,0.2890,0.6296,False,0.8639,0.7341,0.7937,2030.7,ok,"MÉDIA ARITMÉTICA
+para calcular a média aritmética simples de um conjunto
+de dados, deve-se adicionar todos os seus valores e dividir
+pela quantidade de dados desse conjunto.","MÉDIA ARITMÉTICA
+• pana calalan a média aitmetion simples de um cenjunto
+de 'dades, dnve-se adicienan Todos os sews valeres e dividlin
+pela quonidd"
+16,unknown,IMG_016.PNG.png,ppocr-v5-mobile,paddlepaddle,page,158,148,0.3354,0.6250,False,0.7162,0.6709,0.6928,3120.3,ok,"Prof. SANDRO CURIÓ
+ANÁLISE COMBINATÓRIA
+→PRINCIPIO MULTIPLICATIVO
+Ex1: 5 CAMISAS, 3 CALÇAS E 2 PARES
+DE SAPATOS.
+DE QUANTAS FORMAS DISTINTAS 
+POSSO ME VESTIR?","rf SANDRO Cuaió
+ANALiSE COMBiNAtORIA
+— PaiNcipio MukTiplicativo
+: SCAMiSAS,3ALCAS E 2 PARES
+DE SApAtos.
+DE AUANTAS FORMAS DisTiNTAS
+POSSO ME VESTiR?"
+17,es,IMG_017.JPG.JPG,ppocr-v5-mobile,paddlepaddle,page,112,97,0.4018,0.8421,False,0.7526,0.6518,0.6986,2201.0,ok,"""La risa no tiene tiempo, 
+-luisman
+la imaginación 
+no tiene edad 
+y los sueños son para siempre"".
+		Walt Disney","Lu misa o tene tiemgly
+la imaginacin luismun
+Motiene eaat
+y ls sueios son
+pww siempape WaliDisney"
+18,pt,IMG_018.JPG.jpg,ppocr-v5-mobile,paddlepaddle,page,146,143,0.6575,1.0000,False,0.4406,0.4315,0.4360,2303.7,ok,"Entre ter e ser, 
+prefiro ser. A essência 
+tem valor, as coisas
+tem preço. Todo mundo pode ter
+o que você tem, mas ninguém 
+pode ser o que você é.","pode ser No gue voce e. tem, mas ninguem poolé ter v que voce tem preco. Codo mund Ontre ter e ser, tem valor, as coisas phefirw ser. Aessencia"
+19,unknown,IMG_019.PNG,ppocr-v5-mobile,paddlepaddle,page,23,22,0.6957,2.0000,False,0.3636,0.3478,0.3556,10320.6,ok, Vivere Senza Rimpianti,"vlre - 广
+enz   -
+Lan  "
+20,pt,IMG_020.JPG,ppocr-v5-mobile,paddlepaddle,page,195,183,0.3949,0.8378,False,0.7049,0.6615,0.6825,4831.8,ok,""" A regra é clara:
+— Pessoas curadas curam;
+— Pessoas bonitas elogiam;
+— Atletas incentivam;
+— Ricos apoiam;
+— Felizes inspiram.
+E quem não tem nada de bom para oferecer: julga e enche o saco. ""
+","A nopv a clnva:
+Peoan cwadon
+cwvam;
+—Peoas boniton
+leoiomm'
+—Atletos mcnti vomm',
+—Ricos oypoiomm;
+-teli mspirom.
+ que m nāo tem
+nada de bom paro
+Oferecer: sulopor e V
+enche 0 sovco. "
+21,pt,IMG_021.JPG,ppocr-v5-mobile,paddlepaddle,page,318,298,0.2264,0.7593,False,0.8389,0.7862,0.8117,6272.8,ok,"""TEM GENTE QUE FALA
+QUE NÃO GOSTA DE MIM.
+EU ENTENDO.
+DEVE SER ASTIGMATISMO.
+AQUELE PROBLEMA 
+COM BRILHO.
+PORQUE QUANDO O REFLEXO
+É FORTE DEMAIS, QUEM NÃO TEM FILTRO INTERNO
+SE INCOMODA MESMO.
+BRILHO NATURAL, 
+LUZ PRÓPRIA, 
+E MUITA ALEGRIA DE VIDA 
+DESEQUILIBRAM QUEM 
+FAZ O MAL, VIVE NA SOMBRA...
+AQUI É VIDA REAL.""	
+","11
+TEN GENTE QUE TAUA
+QUE NAO GOCTA DE 
+EU ENTENDO
+DEVE SER ASTIGMATISMO
+AOVEUE PROBUEMA
+Com BRiLHO.
+PORQUE UUANDO O RETUEXD
+EFORTE DEAIS BUEm
+NAO TEM FiLRO INTERNO
+SE INCOmODA MESO.
+BRILLO NATURAL,
+W PRD PRIA,
+E MNITA ME GRIA DEVIDA
+DESEQUIU BRAM QVEm
+FAt O MAL,VNE NA
+ComBRA..
+v
+AQUi E VIDA REAL."
+22,pt,IMG_022.JPG,ppocr-v5-mobile,paddlepaddle,page,295,284,0.1085,0.3273,False,0.9331,0.8983,0.9154,3499.2,ok,"""Quem não conhece sua história
+ vai falar mal do seu momento, e
+ quem fala mal do seu
+ momento não merece fazer parte
+ da sua história.
+
+Uma pessoa infeliz sente prazer
+em falar mal da vida do
+outro, por isso, continua no
+mesmo lugar. Quem é feliz
+VIVE! Quem é infeliz vive vendo o outro viver.""","""bum nao conhee sea histoia
+vai falar mal do seu momento, e
+quem fala mal do seu
+momento nao merece fazer parte
+da sua historia.
+Uma pessoa infeliz sente prazer
+em falar mal da vida do
+putho, por i,contiua no
+mesmo lugar. huem e feliz
+VivE! Duem e uinfeliz vive
+vendo o ouctro viuer?"""
+23,es,IMG_023.JPG,ppocr-v5-mobile,paddlepaddle,page,178,168,0.1067,0.3235,False,0.9464,0.8933,0.9191,2268.6,ok,"""Solo hay dos maneras 
+de vivir tu vida. 
+Una de ellas es,
+Como si nada fuera 
+un milagro y la otra es 
+Como si todo fuera un Milagro""
+
+Albert Einstein 
+Físico alemán
+Jean Ladera","""Solo hay dos manras
+de wivir tu vida.
+Una de ellases,
+Como si nada fuera un
+milagro y la otra es
+Como si todo fuera un
+Milagro3
+Albart Cinstein
+Fisice aleman
+JeanLader"
+24,fr,IMG_024.JPG,ppocr-v5-mobile,paddlepaddle,page,950,87,0.9474,1.0000,False,0.5747,0.0526,0.0964,1899.6,ok,"La natune est le cadeau le plus précieux de la 
+Tenne. Elle nous entoune de beauté, d'harmonie 
+et de vie. Des rayons donés du soleil matinal à la 
+douce leven angentée de la lune, chaque aspect 
+de la natune neflite l'émerveillement et la sénérité. 
+Les fonets vendoyantes, les niviènes qui coulent, les 
+montagnes majestueuses, les Fleurs colorées, les
+et le chant des oiseaux créent un monde à la
+Fois enchanteur et inspinant. La nature n'est 
+pas seulement belle, elle est aussi essentielle à 
+notre existence. Elle nous Fourmit l'ain frais
+que nous nespinons, l'eau. purme que nous burons
+le sol fentile qui produit notre nourniture et
+d'innombrables resounces qui soutiennet la vie.
+Les saisons appontant divensité et charme au 
+monde natural. Le printemps courne la fenne
+de fleurs et de nenouveau, l'été apponte chaleun et abondance, 
+l'automne colone les paysages 
+de feintes dorées, et l'hiver les necouvne d'um
+voile de calme et de beauté.","Aa Bb b c Dd Ee FP
+Gg Hh ii j kkdl
+Mm Nn Oo Pp G q Rr
+Ss Tt l uKv Ww I x
+YyZz1234567890"
+25,en,IMG_025.PNG.png,ppocr-v5-mobile,paddlepaddle,page,275,71,0.9127,1.0000,False,0.3380,0.0873,0.1387,2273.6,ok,"Ta secede from the Union and set up another
+government would cause war.
+If go to war with the United 
+States, you wice never you as she has the money conquer her, 
+and the men. 
+If she does not whip you by guns, powder, and steel, she wice starve 
+you to death. -Sam Houston.","Aquilinee
+
+GHJJKL
+MNOPLRSJ
+UTxYz
+abcdefghiyk[m
+nopgrstuvuxyi
+125y569890"
+26,unknown,IMG_026.JPG,ppocr-v5-mobile,paddlepaddle,page,396,103,0.8182,0.9718,False,0.6990,0.1818,0.2886,3052.6,ok,"       A   A   A   B   B   c   C   d   D   e   E   f   F
+
+       g   G  h   H   i  I   k   K  l   L   m  M
+
+       m M  n N   O   O  p P   p  Q   q
+
+       r   R   s   S   t   T   t  V U V   V
+
+       X   X   X   Y   Y   Z   Z   &   &   &
+
+
+        ~: Ludouicus Vicentin. scribebat :~
+
+                + Rome anno domíní +
+
+                     • MDXXII •
+       	     Abcdefghijklmnopqrstuvwxyz.","AAABCDDECF C
+GgHHkk
+AMNNOOPPe
+RRSSTTTVV
+xxxyd
+LudouicsVicenti.rilebat
+R.ome amo domini+
+MDXXII
+Adbdmbm
+"
+27,unknown,IMG_027.JPG,ppocr-v5-mobile,paddlepaddle,page,697,493,0.3515,0.7578,False,0.9189,0.6499,0.7613,7721.0,ok,"                 LITTERA DABREVI
+
+
+     A a b c d e e f g g h i k l m n o p q r s s t u x y z
+             ~: Marcus Antonius Casanova :~
+
+	Pierij vates, laudem sí opera ista merentur,
+	Praxiteli nostro carmina pauca date.
+	Non placet hoc; nostri pietas laudanda Coryti est;
+	Qui dicat haec; nisí vos forsan utruqe monet;
+	Debetis saltem Dijs carmina, ni quoque, et istis
+	Illa datis, iam nos mollia saxa sumus.
+
+ 	Aa Bb C c d D Ee Ff  Gg Hh Ii
+        K Ll Mm Nn O Pp Qq R R S
+        S Tt U Vv X X Y Z & F & r & r
+
+
+       Ludovicus vicentinus scribebat Romae anno
+
+                    salutis MDXXIIII
+
+
+       Dilecto filio Ludovico de Henricis laico
+
+              Vicentino familiari nostro.","LITTERA DABREVI
+Aabcdeefgghiklmnopqrstuxyz
+~: MarcusAntonius (asanova:~
+P ierijvates, laudem i opera ita merentur,
+Praxiteli noftro carmina pauca date.
+Non placet ocnoftripietas audandao
+Qui dicat acif s foranutrue mont;
+Debetis Saltem Dijs carmina,ni quod,et iftis
+Illa datis iam nos mollia faxa fumus .
+AAB B Cc D D ε EfF GG H H J1
+KLLMMNNOPPQ&RRS
+STTUVγXXYZEEB&B
+Ludovicus Vicentinus Scribebat Roma anno
+Jalutis M DXXIIII
+Dilecto filio Ludovico de Henricis laico
+Vicentino familiari nostro."
+28,en,IMG_028.JPG,ppocr-v5-mobile,paddlepaddle,page,100,100,0.0000,0.0000,True,1.0000,1.0000,1.0000,2093.1,ok,"Ships dont sink because
+of the water around them,
+ships sink because of the
+water that gets in them.","Ships dont sink because
+of the water around them,
+ships sink because of the
+water that gets in them."
+29,en,IMG_029.JPG,ppocr-v5-mobile,paddlepaddle,page,405,377,0.0938,0.4179,False,0.9788,0.9111,0.9437,4300.5,ok,"Dear Mr. Fairbank:
+After the mastery of
+the letter forms, the running or cursive
+element in handwriting is the most
+important. It keeps the writing from
+becoming too self conscious and brings
+grace, style and personality.
+Let your hand run as fast as 
+you can while keeping your letters
+regular and consistunt
+Write, as the late Stanley Morison
+says he wrote, ""straight off:"" 
+Sincerely yours
+ James Hayes","Dear M.Fairbank
+After the mastery of
+the letter forms, therunningor cursive
+element im handwriting is themost
+important. 1t keeps the writing from
+becoming too self comscious and brin
+grace, style and personality.
+Let iyour hand rwm as fast as
+you canwhile keing yo leers
+regular and consistunt.
+Write,asthelate Stanley Morison
+says hewrote,strighof
+Sinierely yours
+James Hayes"
+30,es,IMG_030.JPG,ppocr-v5-mobile,paddlepaddle,page,726,703,0.0661,0.1515,False,0.9687,0.9380,0.9531,9617.5,ok,"Caligrafía & valores 3
+Hércules y el carretero – Fábula de Esopo
+Un carretero conducía su carro por un caminho
+lleno de barro. De pronto, las ruedas se hundieron
+de tal manera que ni i el el esfuerzo de los caballos conseguía desatascarlas.
+El hombre se quedó sin hacer nada, y de vez en cuando invocaba a 
+Hércules para que le ayudase.
+
+Al fin fue el mismísimo Dios quien se presentó 
+ante él y le dijo:
+-""Hombre, cuando arrimes la rueda y espolees a tus 
+caballos, entonces podrás llamar a Hércules para que te
+ayude. Si no eres capaz de mover un dedo para 
+ayudarte a ti mismo, no esperes que ni Hércules 
+ni nadie acuda a socorrerte.""
+sccorosit.
+
+Moraleja: El cielo ayuda a los que se ayudan a 
+sí mismos.
+				     -Esopo.","Caligrafia & valores 3
+Hércules y el carretero- Fabula de Esopo
+Un carretero conducia su carro por wn camino
+lleno de barro. De pronto, las ruedas se hundieron
+de tal manera que ni el esfuerzo de los caballos
+conseguia desatascarlas. El' hombre se quedo sin
+hacer nada, y de vez en cuando invocaba a
+Hércules para que le ayudase.
+Al fin fue el mismisimo Dios quien se presento
+ante él y le dijo:
+—""Hombre, cuando arrimes la rueda y espolees a tus
+caballos, entonces podrás llamar a Hércules para que te
+ayude. Si no eres capaz de mover un 'dedo para
+ayudarte a ti mismo, 'no esperes que ni Hércules
+ni nadie acuda a socorrerte.
+suorwrts.
+Moraleja: El cielo ayuda a los que se ayudan a
+sí mismos.
+—Esopo."
+1,unknown,IMG_0001.JPG.jpeg,ppocr-v5-latin-mobile,paddlepaddle,page,97,75,0.2887,0.7619,False,0.9200,0.7113,0.8023,4410.2,ok,"ABCDEFGHIJ 
+KLMNOPQRSTUV 
+WXYZ 
+
+abcdefghij
+klmnopqrstuv
+wxyz 
+
+... * ,; : / , ~ + () ? - _ ! . =","ABCDEFGHIJ
+KLMNOPQRSTUV
+WXYZ
+abcdefghij
+Klmnopgrstuv
+wxyz
+*,;:/, ~+11?--1.="
+2,unknown,IMG_0002.JPG.jpeg,ppocr-v5-latin-mobile,paddlepaddle,page,180,96,0.5000,0.9425,False,0.9375,0.5000,0.6522,5496.8,ok,"a b c d e f g h i j k l m
+n o p q r s t u v w x y z 
+
+1 2 3 4 5 6 7 8 9
+
+A B C D E F G H I J K L M
+N O P Q R S T U V W X Y Z 
+
+a b C D E F G H I J K L M N 
+
+O P Q R S T U V W X Y Z","abc de klm
+m © pqs +
+123 4 5 6 7 890
+ARCDEFGHIJKLM
+NOPQRSTUVWXYZ
+2 bCDEFG HI JKL MN
+OPQRSTUVWXYZ"
+3,unknown,IMG_0003.JPG.jpeg,ppocr-v5-latin-mobile,paddlepaddle,page,125,79,0.6400,0.9839,False,0.5949,0.3760,0.4608,7421.4,ok,"a b c d e f g h i
+j k l m n o p q r s
+t u v w x y z
+
+A B C D E F G H I
+J K L M N O P Q R S
+T U V W X Y Z
+
+1 2 3 4 5 6 7 8 9 0","abcdcfghi
+- C
+tUVWXyZ
+ABCDEFGHI
+JKLMNOPQ .   RS e
+TUVWXYZ -
+1234567890 - - -   "
+4,unknown,IMG_0004.JPG.JPG,ppocr-v5-latin-mobile,paddlepaddle,page,120,63,0.4917,0.8679,False,0.9683,0.5083,0.6667,2911.2,ok,"alfabeto
+
+a b c d e f g h i
+j k l m n o p
+q r s t u v w x 
+y z.
+
+A B C D E F G H 
+I J K L M N O P
+Q R S T U V W X 
+Y Z.
+","alfabeto
+abcdefgh
+ij Kl m n o p
+y z.
+ABCDEFGH
+IJKLMNOP
+QRSTUVWX"
+5,unknown,IMG_005.JPG.jpg,ppocr-v5-latin-mobile,paddlepaddle,page,107,57,0.5140,1.0000,False,0.9123,0.4860,0.6341,2455.2,ok,"a b c d e f g h i j
+k l m n o p q r s t 
+u v w x y z
+
+A B C D E F G H I J
+K L M N O P Q R S T 
+U V W X Y Z
+","abcdefghij
+KlmnopQrst
+UVWxyz
+ABCDEFGHIJ
+KLMNOPQRST
+UVWXYZ"
+6,unknown,IMG_006.JPG.jpeg,ppocr-v5-latin-mobile,paddlepaddle,page,79,54,0.4177,0.8667,False,0.8704,0.5949,0.7068,4100.6,ok,"ABCDEFGHI
+JKLMNOPQR
+STUVWXYZ
+1 2 3 4 5 6 7 8 9 0
+
+abcdefghijklmn
+opqrstuvwxyz
+
+","ABCDEFGH
+JKLMNOPQR
+StUVWXYZ
+234567890
+a bcdc 8 hijklmn"
+7,unknown,IMG_007.JPG.jpeg,ppocr-v5-latin-mobile,paddlepaddle,page,88,42,0.5795,1.0000,False,0.8810,0.4205,0.5692,2077.7,ok,"a b c d e f g h i j k l m n
+o p r s t u v w x y z
+ABCDEFGHIJKLMNOPQRSTUV
+WXYZ 1234567890","abcdefghigklmm
+0pqrtuvwxy .
+WXYZ1234567890"
+8,pt,IMG_008.JPG.jpeg,ppocr-v5-latin-mobile,paddlepaddle,page,113,110,0.1062,0.4737,False,0.9182,0.8938,0.9058,2655.3,ok,"② Biblioteca de anúncios (pesquisar cria-tivos que já estão rodando à mais de 1 semana).
+③ Modelagem do criativo.","② Biblioteca de anúncios (pesquisar cria
+Tivos que fu estas rodando à mais de1
+semana).
+③modelagim do criativo"
+9,pt,IMG_009.JPG.jpeg,ppocr-v5-latin-mobile,paddlepaddle,page,132,126,0.2652,0.7778,False,0.7857,0.7500,0.7674,2622.3,ok," Você está no caminho certo! Explore mais seus conhecimentos prévios para articulá-los à sua argumentação, fortalecendo sua autoria.","Voce esta no commineo cents! Explore mairs
+sws conhecimentos pens pane alicule-ls
+a sua ongumentages, fontalecends sue auloria"
+10,en,IMG_010.JPG.jpeg,ppocr-v5-latin-mobile,paddlepaddle,page,71,69,0.0282,0.0000,False,1.0000,0.9718,0.9857,1226.7,ok,"If you could teach 
+every child one 
+value, what would
+it be?
+One word.","If you could teach
+every child one
+value, what would
+it be?
+One word."
+11,pt,IMG_011.JPG.jpeg,ppocr-v5-latin-mobile,paddlepaddle,page,215,223,0.2744,0.7419,False,0.7803,0.8093,0.7945,3282.3,ok,"David Harvey, em sua obra ""A condição pós-moderna"", 
+utiliza-se de um conceito específico para se referir ao aumento 
+da velocidade nas trocas comerciais e de informações em escala mundial: 
+compressão espaço-tempo.","Dovid Harvey, em sua arra ""A condicas yos -modorna""
+ulilipa-se de der conceito espcifico para se sefrir so aumeno
+de velotidade mas trcos comerciais e de inpoimogoes e de
+inprmacits em eseale mundial; compressad espago-tmpe"
+12,pt,IMG_012.JPG.jpeg,ppocr-v5-latin-mobile,paddlepaddle,page,166,114,0.4157,0.7333,False,0.8509,0.5843,0.6929,2891.1,ok,"O gráfico 3. Pois a Amilase (enzimas) 
+a aparecer a partir da terceira semana e conti-
+nua a aumentar a sua concentração, demonstran-
+do o início do consumo da ração.","O gralico 3  Q S lase (enzmas) comeca
+nua a aumentan o Aua concentmacão demenstrar
+do o inicio do consumo da racao"
+13,unknown,IMG_013.JPG.jpeg,ppocr-v5-latin-mobile,paddlepaddle,page,17,15,0.6471,0.7500,False,0.4000,0.3529,0.3750,774.5,ok,O Poder da Oração,O Peon de onocd
+14,unknown,IMG_014.JPG.jpeg,ppocr-v5-latin-mobile,paddlepaddle,page,22,7,0.9091,1.0000,False,0.2857,0.0909,0.1379,1056.6,ok,O LIVRO : Os Elementos,luno C 
+15,pt,IMG_015.JPG.png,ppocr-v5-latin-mobile,paddlepaddle,page,173,148,0.1734,0.3704,False,0.9662,0.8266,0.8910,2071.4,ok,"MÉDIA ARITMÉTICA
+para calcular a média aritmética simples de um conjunto
+de dados, deve-se adicionar todos os seus valores e dividir
+pela quantidade de dados desse conjunto.","MÉDIA ARITMÉTICA
+para calulan a média aritmética simples de um conjunto
+de dador, deve-se adicionar todes os seus valores e dividin
+pla quido e o e."
+16,unknown,IMG_016.PNG.png,ppocr-v5-latin-mobile,paddlepaddle,page,158,152,0.2025,0.4167,False,0.8289,0.7975,0.8129,3129.8,ok,"Prof. SANDRO CURIÓ
+ANÁLISE COMBINATÓRIA
+→PRINCIPIO MULTIPLICATIVO
+Ex1: 5 CAMISAS, 3 CALÇAS E 2 PARES
+DE SAPATOS.
+DE QUANTAS FORMAS DISTINTAS 
+POSSO ME VESTIR?","Ro SANDRO CuRio
+ANÁLISE COMBINATORIA
+ PRiNcipio MunTipLicativo
+Ex1: SCAMISAS,3 CALCAS E 2 PARES
+DE SAPATOS.
+DE AUANTAS FORMAS DISTINTAS
+POSSO ME VESTIR?"
+17,es,IMG_017.JPG.JPG,ppocr-v5-latin-mobile,paddlepaddle,page,112,106,0.2857,0.4211,False,0.8396,0.7946,0.8165,2219.1,ok,"""La risa no tiene tiempo, 
+-luisman
+la imaginación 
+no tiene edad 
+y los sueños son para siempre"".
+		Walt Disney","La risa no tene tiempry
+la imaginaacióon luismun
+no tiene edad
+y los suenrs son
+para siempre?? Walt Disney"
+18,pt,IMG_018.JPG.jpg,ppocr-v5-latin-mobile,paddlepaddle,page,146,142,0.6507,0.9333,False,0.4225,0.4110,0.4167,2301.1,ok,"Entre ter e ser, 
+prefiro ser. A essência 
+tem valor, as coisas
+tem preço. Todo mundo pode ter
+o que você tem, mas ninguém 
+pode ser o que você é.","pode ser o que vocé e. tem, mas ninquém podé ter v que vocé tem preço. Codo mundo Entre ter e ser, tem valor, as coisas prefiro ser. Aesséncia"
+19,unknown,IMG_019.PNG,ppocr-v5-latin-mobile,paddlepaddle,page,23,24,0.6957,3.0000,False,0.4583,0.4783,0.4681,10537.4,ok, Vivere Senza Rimpianti,"vere A S
+enz . . -
+an O "
+20,pt,IMG_020.JPG,ppocr-v5-latin-mobile,paddlepaddle,page,195,195,0.2410,0.6486,False,0.8103,0.8103,0.8103,4768.6,ok,""" A regra é clara:
+— Pessoas curadas curam;
+— Pessoas bonitas elogiam;
+— Atletas incentivam;
+— Ricos apoiam;
+— Felizes inspiram.
+E quem não tem nada de bom para oferecer: julga e enche o saco. ""
+","A rega e clovvov:
+-Pessoas curados
+curam;
+-Pessoos bonitors
+llociamm;
+— Atletons inantivormi
+-Ricos apoiom;
+-Felizes inspiomm.
+E quem não tem
+mada de bom parav
+oferecer: julopr e N
+enche o saco. "
+21,pt,IMG_021.JPG,ppocr-v5-latin-mobile,paddlepaddle,page,318,312,0.1447,0.5370,False,0.8974,0.8805,0.8889,5698.0,ok,"""TEM GENTE QUE FALA
+QUE NÃO GOSTA DE MIM.
+EU ENTENDO.
+DEVE SER ASTIGMATISMO.
+AQUELE PROBLEMA 
+COM BRILHO.
+PORQUE QUANDO O REFLEXO
+É FORTE DEMAIS, QUEM NÃO TEM FILTRO INTERNO
+SE INCOMODA MESMO.
+BRILHO NATURAL, 
+LUZ PRÓPRIA, 
+E MUITA ALEGRIA DE VIDA 
+DESEQUILIBRAM QUEM 
+FAZ O MAL, VIVE NA SOMBRA...
+AQUI É VIDA REAL.""	
+","11
+TEM GENTE QUE FALA
+LUE NAO GOSTA DE mM
+EU ENTENDO
+DEVE SER ASTIGMATISMO
+AUUELE PROBUEMA
+com BRILHO.
+PORIQUE CIVANDO O REFUEXO
+E FORTE DEMMAIS, OUEM
+NÃO TEM FILTRO INTERNO
+SE INCOMODA MESRO.
+BRILHO NATURAL,
+WZ PRO PRIA,
+E MNITA MLEGRIA DEVIDA
+DESEQUILIBRAM QUEM
+FAE O MAL, VIVE NA
+COMBRA...
+1
+AQUI E VIDA REAL."
+22,pt,IMG_022.JPG,ppocr-v5-latin-mobile,paddlepaddle,page,295,283,0.0678,0.2364,False,0.9717,0.9322,0.9516,3208.3,ok,"""Quem não conhece sua história
+ vai falar mal do seu momento, e
+ quem fala mal do seu
+ momento não merece fazer parte
+ da sua história.
+
+Uma pessoa infeliz sente prazer
+em falar mal da vida do
+outro, por isso, continua no
+mesmo lugar. Quem é feliz
+VIVE! Quem é infeliz vive vendo o outro viver.""","""Duem não conhece sea história
+vai falar mal do seu momento, e
+quem fala mal do su
+momento não merece fazer parte
+da sua historia.
+Uma pessa infeliz sente prazer
+em falar mal da vida do
+suto, por iso, contina no
+mesmo lugar. suem i fliz
+VIVE! Duem é infliz vive
+vendo o outro viver."""
+23,es,IMG_023.JPG,ppocr-v5-latin-mobile,paddlepaddle,page,178,170,0.0787,0.1471,False,0.9647,0.9213,0.9425,2123.4,ok,"""Solo hay dos maneras 
+de vivir tu vida. 
+Una de ellas es,
+Como si nada fuera 
+un milagro y la otra es 
+Como si todo fuera un Milagro""
+
+Albert Einstein 
+Físico alemán
+Jean Ladera","Solo hay dos maneras
+de vivir tw vida.
+Una de ellas es,
+Como si nada fuera un
+milagro y la otra es
+Como si todo fuera un
+Milagro
+Alhart Einstein
+Fisico alemán
+Jean Ladera"
+24,fr,IMG_024.JPG,ppocr-v5-latin-mobile,paddlepaddle,page,950,67,0.9705,1.0000,False,0.4179,0.0295,0.0551,1769.7,ok,"La natune est le cadeau le plus précieux de la 
+Tenne. Elle nous entoune de beauté, d'harmonie 
+et de vie. Des rayons donés du soleil matinal à la 
+douce leven angentée de la lune, chaque aspect 
+de la natune neflite l'émerveillement et la sénérité. 
+Les fonets vendoyantes, les niviènes qui coulent, les 
+montagnes majestueuses, les Fleurs colorées, les
+et le chant des oiseaux créent un monde à la
+Fois enchanteur et inspinant. La nature n'est 
+pas seulement belle, elle est aussi essentielle à 
+notre existence. Elle nous Fourmit l'ain frais
+que nous nespinons, l'eau. purme que nous burons
+le sol fentile qui produit notre nourniture et
+d'innombrables resounces qui soutiennet la vie.
+Les saisons appontant divensité et charme au 
+monde natural. Le printemps courne la fenne
+de fleurs et de nenouveau, l'été apponte chaleun et abondance, 
+l'automne colone les paysages 
+de feintes dorées, et l'hiver les necouvne d'um
+voile de calme et de beauté.","AaBbbcDdEeFP
+GgHh JijjKkLl
+MmNnOoPpG qRr
+SsTtUuNvNwX
+YyZz1234567890"
+25,en,IMG_025.PNG.png,ppocr-v5-latin-mobile,paddlepaddle,page,275,71,0.9200,1.0000,False,0.3099,0.0800,0.1272,2155.0,ok,"Ta secede from the Union and set up another
+government would cause war.
+If go to war with the United 
+States, you wice never you as she has the money conquer her, 
+and the men. 
+If she does not whip you by guns, powder, and steel, she wice starve 
+you to death. -Sam Houston.","Aquiline
+−
+GHJJFL
+MNOPLRSJ
+USHXYZ
+abcdofghijklm
+nopgrstuvuxy
+123y56g8g0"
+26,unknown,IMG_026.JPG,ppocr-v5-latin-mobile,paddlepaddle,page,396,102,0.8207,0.9155,False,0.6961,0.1793,0.2851,2810.5,ok,"       A   A   A   B   B   c   C   d   D   e   E   f   F
+
+       g   G  h   H   i  I   k   K  l   L   m  M
+
+       m M  n N   O   O  p P   p  Q   q
+
+       r   R   s   S   t   T   t  V U V   V
+
+       X   X   X   Y   Y   Z   Z   &   &   &
+
+
+        ~: Ludouicus Vicentin. scribebat :~
+
+                + Rome anno domíní +
+
+                     • MDXXII •
+       	     Abcdefghijklmnopqrstuvwxyz.","AABBCDDECFF c
+Gq+H|kK(μ
+AMNNOOPPRR
+RRSSIITVUVV
+Xxydoa
+Ludo Vic ſ
++ Rome anno domini +
+MDXXII
+Addenfrn
+"
+27,unknown,IMG_027.JPG,ppocr-v5-latin-mobile,paddlepaddle,page,697,485,0.3587,0.6953,False,0.9237,0.6428,0.7580,7413.0,ok,"                 LITTERA DABREVI
+
+
+     A a b c d e e f g g h i k l m n o p q r s s t u x y z
+             ~: Marcus Antonius Casanova :~
+
+	Pierij vates, laudem sí opera ista merentur,
+	Praxiteli nostro carmina pauca date.
+	Non placet hoc; nostri pietas laudanda Coryti est;
+	Qui dicat haec; nisí vos forsan utruqe monet;
+	Debetis saltem Dijs carmina, ni quoque, et istis
+	Illa datis, iam nos mollia saxa sumus.
+
+ 	Aa Bb C c d D Ee Ff  Gg Hh Ii
+        K Ll Mm Nn O Pp Qq R R S
+        S Tt U Vv X X Y Z & F & r & r
+
+
+       Ludovicus vicentinus scribebat Romae anno
+
+                    salutis MDXXIIII
+
+
+       Dilecto filio Ludovico de Henricis laico
+
+              Vicentino familiari nostro.","LITTERA DABREVI
+Aabcdeefgghiklmnopqrsſtuxyz
+~: Marcus Antonius (asanova :~
+Pierij vates, laudem ſi opera iſta merntr,
+Praxiteli noſtro carmina pauca date.
+Nn placet o noſi pi ldana o;
+Qui dicat hæc;niſi vo foſan urqe mon;
+Debetis ſaltm Dijs carmina, ni quoq, et iſtis
+Illa datis, iam nos mollia faxa ſumus.
+AABBCCDDEEFFGGHHJ
+KLLMMNNOPPQIRRS
+STTUVYXXYZ&EB&B
+Ludovicus vicentinus ſcribebat Romae anno
+falutis M DXXIIII
+Dilecto filio Ludovico de Henricis laico
+Vicentino familiari nostro."
+28,en,IMG_028.JPG,ppocr-v5-latin-mobile,paddlepaddle,page,100,100,0.0000,0.0000,True,1.0000,1.0000,1.0000,2089.8,ok,"Ships dont sink because
+of the water around them,
+ships sink because of the
+water that gets in them.","Ships dont sink because
+of the water around them,
+ships sink because of the
+water that gets in them."
+29,en,IMG_029.JPG,ppocr-v5-latin-mobile,paddlepaddle,page,405,398,0.0370,0.1642,False,0.9824,0.9654,0.9738,3652.7,ok,"Dear Mr. Fairbank:
+After the mastery of
+the letter forms, the running or cursive
+element in handwriting is the most
+important. It keeps the writing from
+becoming too self conscious and brings
+grace, style and personality.
+Let your hand run as fast as 
+you can while keeping your letters
+regular and consistunt
+Write, as the late Stanley Morison
+says he wrote, ""straight off:"" 
+Sincerely yours
+ James Hayes","Dear Mr. Fairbank:
+After the mastery of
+the letter forms, the running or cursive
+element in handwriting is the most
+important. It keeps the writing from
+becoming too self conscious and brings
+grace, style and personality.
+Let your hand rum as fast as
+you can while kieping your letters
+reqular and consistunt.
+Write,as the late Stanley Morison
+says he wrote,stright off.
+Sincirely yours
+Jamis Hayes"
+30,es,IMG_030.JPG,ppocr-v5-latin-mobile,paddlepaddle,page,726,706,0.0482,0.1061,False,0.9816,0.9545,0.9679,9199.3,ok,"Caligrafía & valores 3
+Hércules y el carretero – Fábula de Esopo
+Un carretero conducía su carro por un caminho
+lleno de barro. De pronto, las ruedas se hundieron
+de tal manera que ni i el el esfuerzo de los caballos conseguía desatascarlas.
+El hombre se quedó sin hacer nada, y de vez en cuando invocaba a 
+Hércules para que le ayudase.
+
+Al fin fue el mismísimo Dios quien se presentó 
+ante él y le dijo:
+-""Hombre, cuando arrimes la rueda y espolees a tus 
+caballos, entonces podrás llamar a Hércules para que te
+ayude. Si no eres capaz de mover un dedo para 
+ayudarte a ti mismo, no esperes que ni Hércules 
+ni nadie acuda a socorrerte.""
+sccorosit.
+
+Moraleja: El cielo ayuda a los que se ayudan a 
+sí mismos.
+				     -Esopo.","Caligrafía & valores 3
+Hércules y el carretero — Fábula de Esopo
+Un carretero conducía su carro por un camino
+lleno de barro. De pronto, las ruedas se hundieron
+de tal manera que ni el esfuerzo de los caballos
+conseguía desatascarlas. El' hombre se quedó sin
+hacer nada, y de vez en cuando invocaba a
+Hércules para que le ayudase.
+Al fin fue el mismisimo Dios quien se presento
+ante él y le dijo:
+— ""Hombre, cuando arrimes la rueda y espolees a tus
+caballos, entonces podrás llamar a Hércules para que te
+ayude. Si no eres capaz de mover un dedo para
+ayudarte a ti mismo, no esperes que ni Hércules
+ni nadie acuda a socorrerte.'
+sccorvsit.
+Moraleja: El cielo ayuda a los que se ayudan a
+si mismos.
+- Esopo."
+1,unknown,IMG_0001.JPG.jpeg,ppocr-v5-latin-mobile+linecrops,paddlepaddle,linecrops,97,69,0.3608,0.7619,False,0.8986,0.6392,0.7470,3366.4,ok,"ABCDEFGHIJ 
+KLMNOPQRSTUV 
+WXYZ 
+
+abcdefghij
+klmnopqrstuv
+wxyz 
+
+... * ,; : / , ~ + () ? - _ ! . =","ABCDEFGHIJ KLMNOPQRSTUV
+WXYZ
+abcdefghij
+Klmnopqrstuv wxyz
+1j ~+11?--!"
+2,unknown,IMG_0002.JPG.jpeg,ppocr-v5-latin-mobile+linecrops,paddlepaddle,linecrops,180,66,0.6444,0.9540,False,0.9697,0.3556,0.5203,3811.7,ok,"a b c d e f g h i j k l m
+n o p q r s t u v w x y z 
+
+1 2 3 4 5 6 7 8 9
+
+A B C D E F G H I J K L M
+N O P Q R S T U V W X Y Z 
+
+a b C D E F G H I J K L M N 
+
+O P Q R S T U V W X Y Z","a de i k lm M pqs
+34567890
+ABCDEFGHIJKLM
+NOPQRSTUVWXYZ
+PQRSTUVWXYZ"
+3,unknown,IMG_0003.JPG.jpeg,ppocr-v5-latin-mobile+linecrops,paddlepaddle,linecrops,125,68,0.6320,0.9839,False,0.6765,0.3680,0.4767,4584.3,ok,"a b c d e f g h i
+j k l m n o p q r s
+t u v w x y z
+
+A B C D E F G H I
+J K L M N O P Q R S
+T U V W X Y Z
+
+1 2 3 4 5 6 7 8 9 0","abcdcfghi
+- tUVWXyZ
+BCDEFGHI
+JKLMNOPQRS -
+TUVWXYZ
+1234567890   - . O"
+4,unknown,IMG_0004.JPG.JPG,ppocr-v5-latin-mobile+linecrops,paddlepaddle,linecrops,120,62,0.5083,0.9623,False,0.9516,0.4917,0.6484,2427.9,ok,"alfabeto
+
+a b c d e f g h i
+j k l m n o p
+q r s t u v w x 
+y z.
+
+A B C D E F G H 
+I J K L M N O P
+Q R S T U V W X 
+Y Z.
+","alfabeto
+abcdefgh ij klmn op × z.
+ABCDEFGH IJKLMNOP QRSTUVWX 7"
+5,unknown,IMG_005.JPG.jpg,ppocr-v5-latin-mobile+linecrops,paddlepaddle,linecrops,107,57,0.5047,1.0000,False,0.9298,0.4953,0.6463,2113.3,ok,"a b c d e f g h i j
+k l m n o p q r s t 
+u v w x y z
+
+A B C D E F G H I J
+K L M N O P Q R S T 
+U V W X Y Z
+","abcdefghij
+KlmnopQrst
+uVWxyz
+ABCDEFGHIJ
+KLMNOPQRST
+UVWXYZ"
+6,unknown,IMG_006.JPG.jpeg,ppocr-v5-latin-mobile+linecrops,paddlepaddle,linecrops,79,56,0.3797,0.8000,False,0.8929,0.6329,0.7407,4076.8,ok,"ABCDEFGHI
+JKLMNOPQR
+STUVWXYZ
+1 2 3 4 5 6 7 8 9 0
+
+abcdefghijklmn
+opqrstuvwxyz
+
+","ABCDEFGHI
+JKLMNOPQR
+STUVWXYZ
+2345 67890
+a b cdc ijklmn o"
+7,unknown,IMG_007.JPG.jpeg,ppocr-v5-latin-mobile+linecrops,paddlepaddle,linecrops,88,57,0.4886,1.0000,False,0.8596,0.5568,0.6759,2824.3,ok,"a b c d e f g h i j k l m n
+o p r s t u v w x y z
+ABCDEFGHIJKLMNOPQRSTUV
+WXYZ 1234567890","abcdefghifklmm  ABCDEFGHIJKLMWOPQRSTUV , . WXYZ1234567890"
+8,pt,IMG_008.JPG.jpeg,ppocr-v5-latin-mobile+linecrops,paddlepaddle,linecrops,113,110,0.1239,0.5789,False,0.9091,0.8850,0.8969,2829.6,ok,"② Biblioteca de anúncios (pesquisar cria-tivos que já estão rodando à mais de 1 semana).
+③ Modelagem do criativo.","② Biblioteca de anúncies (pesquisar cria- Tivos que fu estas rodando à mais de1
+semana)
+③modelagim do criativo"
+9,pt,IMG_009.JPG.jpeg,ppocr-v5-latin-mobile+linecrops,paddlepaddle,linecrops,132,126,0.2500,0.7778,False,0.8016,0.7652,0.7829,2655.4,ok," Você está no caminho certo! Explore mais seus conhecimentos prévios para articulá-los à sua argumentação, fortalecendo sua autoria.","Voce esta no commineo cents! Explore mairs sws conhecimentos pens pane alicule-ls a sua ongumentages, fontalecends sue auloria"
+10,en,IMG_010.JPG.jpeg,ppocr-v5-latin-mobile+linecrops,paddlepaddle,linecrops,71,69,0.0423,0.0000,False,0.9855,0.9577,0.9714,1328.5,ok,"If you could teach 
+every child one 
+value, what would
+it be?
+One word.","If you could teach every child one value, what would it be?
+One word."
+11,pt,IMG_011.JPG.jpeg,ppocr-v5-latin-mobile+linecrops,paddlepaddle,linecrops,215,221,0.2512,0.7097,False,0.8054,0.8279,0.8165,3276.2,ok,"David Harvey, em sua obra ""A condição pós-moderna"", 
+utiliza-se de um conceito específico para se referir ao aumento 
+da velocidade nas trocas comerciais e de informações em escala mundial: 
+compressão espaço-tempo.","Dovid Jarvey, em sua dra ""A condias yos -mdrna"", utiliza-se de der conceito espcipico para se refrir so aumento de velotidade mas truros comerciais e de inpormagoes e de inprmagis em escale mundial; compressa espago-tempe"
+12,pt,IMG_012.JPG.jpeg,ppocr-v5-latin-mobile+linecrops,paddlepaddle,linecrops,166,116,0.4277,0.7333,False,0.8276,0.5783,0.6809,2585.5,ok,"O gráfico 3. Pois a Amilase (enzimas) 
+a aparecer a partir da terceira semana e conti-
+nua a aumentar a sua concentração, demonstran-
+do o início do consumo da ração.",D grafico 3 S0 lase (enzimas) comeca nua a aumentan o sua concentoarao. demonstrar do o cnicio do consumo da racdo C
+13,unknown,IMG_013.JPG.jpeg,ppocr-v5-latin-mobile+linecrops,paddlepaddle,linecrops,17,15,0.5882,0.5000,False,0.4667,0.4118,0.4375,811.6,ok,O Poder da Oração,O Peon da onocd
+14,unknown,IMG_014.JPG.jpeg,ppocr-v5-latin-mobile+linecrops,paddlepaddle,linecrops,22,11,0.8182,1.0000,False,0.3636,0.1818,0.2424,1271.1,ok,O LIVRO : Os Elementos,luno lome V
+15,pt,IMG_015.JPG.png,ppocr-v5-latin-mobile+linecrops,paddlepaddle,linecrops,173,171,0.0809,0.4074,False,0.9357,0.9249,0.9302,2259.1,ok,"MÉDIA ARITMÉTICA
+para calcular a média aritmética simples de um conjunto
+de dados, deve-se adicionar todos os seus valores e dividir
+pela quantidade de dados desse conjunto.","MÉDIA ARITMÉ TICA
+para calaulan a média aritmética simples de u conjunto de dador, deve-se adicionar todes or seus valores e dividir
+pela quontidode de dodes dese conjunto"
+16,unknown,IMG_016.PNG.png,ppocr-v5-latin-mobile+linecrops,paddlepaddle,linecrops,158,144,0.2658,0.4167,False,0.8056,0.7342,0.7682,2916.6,ok,"Prof. SANDRO CURIÓ
+ANÁLISE COMBINATÓRIA
+→PRINCIPIO MULTIPLICATIVO
+Ex1: 5 CAMISAS, 3 CALÇAS E 2 PARES
+DE SAPATOS.
+DE QUANTAS FORMAS DISTINTAS 
+POSSO ME VESTIR?","SANDRO CuRió
+ANALISE COMBiNATóRIA
+PRincipio Muntiplicativo
+S CAMISAS,3 CALÇAS E 2 PARES
+DE SAPATOS. DE QUANTAS FORMAS DISTINTAS POSSO ME VESTIR?"
+17,es,IMG_017.JPG.JPG,ppocr-v5-latin-mobile+linecrops,paddlepaddle,linecrops,112,103,0.1518,0.3158,False,0.9223,0.8482,0.8837,2057.7,ok,"""La risa no tiene tiempo, 
+-luisman
+la imaginación 
+no tiene edad 
+y los sueños son para siempre"".
+		Walt Disney","La visa no tiene tiempy luismun la imaginación no tiene edad
+y los suenrs son para siempre? Walt Disney"
+18,pt,IMG_018.JPG.jpg,ppocr-v5-latin-mobile+linecrops,paddlepaddle,linecrops,146,142,0.6644,0.9667,False,0.4085,0.3973,0.4028,2435.9,ok,"Entre ter e ser, 
+prefiro ser. A essência 
+tem valor, as coisas
+tem preço. Todo mundo pode ter
+o que você tem, mas ninguém 
+pode ser o que você é.","pode ser v que vocé e. tem, mas ninquém pode ter o que vocé tem preco. Codv mundo Entre ter e ser, tem valor, as coisas prefiro ser. Aesséncia"
+19,unknown,IMG_019.PNG,ppocr-v5-latin-mobile+linecrops,paddlepaddle,linecrops,23,15,0.7391,2.0000,False,0.4000,0.2609,0.3158,5453.9,ok, Vivere Senza Rimpianti,"- iere 1  L
+Y O"
+20,pt,IMG_020.JPG,ppocr-v5-latin-mobile+linecrops,paddlepaddle,linecrops,195,195,0.3077,0.6757,False,0.7436,0.7436,0.7436,5307.2,ok,""" A regra é clara:
+— Pessoas curadas curam;
+— Pessoas bonitas elogiam;
+— Atletas incentivam;
+— Ricos apoiam;
+— Felizes inspiram.
+E quem não tem nada de bom para oferecer: julga e enche o saco. ""
+","A vegar e clavor: -Pessoans carradons curam; -Pessoars bonitons lleciomm:  Atletons inantivor: -Ricos apoiom; -Felizes inspiom. E quem roo tem
+nada de bom parav
+oferecer: julopr e W enche o saco."
+21,pt,IMG_021.JPG,ppocr-v5-latin-mobile+linecrops,paddlepaddle,linecrops,318,309,0.1855,0.5741,False,0.8641,0.8396,0.8517,6116.8,ok,"""TEM GENTE QUE FALA
+QUE NÃO GOSTA DE MIM.
+EU ENTENDO.
+DEVE SER ASTIGMATISMO.
+AQUELE PROBLEMA 
+COM BRILHO.
+PORQUE QUANDO O REFLEXO
+É FORTE DEMAIS, QUEM NÃO TEM FILTRO INTERNO
+SE INCOMODA MESMO.
+BRILHO NATURAL, 
+LUZ PRÓPRIA, 
+E MUITA ALEGRIA DE VIDA 
+DESEQUILIBRAM QUEM 
+FAZ O MAL, VIVE NA SOMBRA...
+AQUI É VIDA REAL.""	
+","11 TEM GENTE QUE FALA LUE NAO GOCTA DE MM EU ENTENDO DEVE SER ASTIGMATISMO AUVELE PROPBUEMA com BRILHO. PORQUE LIVANDO O REFUEXO E FORTE DERMAIS, QUEM NÃO TEM FILTRO INTERNO
+SE INCOMODA MEIro.
+BRILHO NATURAL, WZ PRO PRIA
+E MNITA PEGRIA DEVIDA
+DESEQUIUBRAM QVEM
+FAE O MAL, VIVE NA COMBRA... u AQVI E VIDA REAL."
+22,pt,IMG_022.JPG,ppocr-v5-latin-mobile+linecrops,paddlepaddle,linecrops,295,281,0.0814,0.2182,False,0.9644,0.9186,0.9410,3505.0,ok,"""Quem não conhece sua história
+ vai falar mal do seu momento, e
+ quem fala mal do seu
+ momento não merece fazer parte
+ da sua história.
+
+Uma pessoa infeliz sente prazer
+em falar mal da vida do
+outro, por isso, continua no
+mesmo lugar. Quem é feliz
+VIVE! Quem é infeliz vive vendo o outro viver.""","""Duem não conhece sea história
+vai falar mal do seu momento, e quem fala mal do su momento não merece fazer parte da sua história.
+Uma pissa infeliz sente prazer em falar mal da vida do
+outro, por isso, contina no mesmo lugar hum i fz ViVE! Duem é infeliz vive vendo o outro viver"""
+23,es,IMG_023.JPG,ppocr-v5-latin-mobile+linecrops,paddlepaddle,linecrops,178,171,0.0730,0.1176,False,0.9649,0.9270,0.9456,2063.4,ok,"""Solo hay dos maneras 
+de vivir tu vida. 
+Una de ellas es,
+Como si nada fuera 
+un milagro y la otra es 
+Como si todo fuera un Milagro""
+
+Albert Einstein 
+Físico alemán
+Jean Ladera","Solo hay dos maneras de vivir tu vida. Ufna de ellas es, Como si nada fuera un milagro y la otra es Como si todo fuera un Milagro Albert Einstein Fisico alemán Jean Ladera"
+24,fr,IMG_024.JPG,ppocr-v5-latin-mobile+linecrops,paddlepaddle,linecrops,950,66,0.9684,1.0000,False,0.4545,0.0316,0.0591,1973.6,ok,"La natune est le cadeau le plus précieux de la 
+Tenne. Elle nous entoune de beauté, d'harmonie 
+et de vie. Des rayons donés du soleil matinal à la 
+douce leven angentée de la lune, chaque aspect 
+de la natune neflite l'émerveillement et la sénérité. 
+Les fonets vendoyantes, les niviènes qui coulent, les 
+montagnes majestueuses, les Fleurs colorées, les
+et le chant des oiseaux créent un monde à la
+Fois enchanteur et inspinant. La nature n'est 
+pas seulement belle, elle est aussi essentielle à 
+notre existence. Elle nous Fourmit l'ain frais
+que nous nespinons, l'eau. purme que nous burons
+le sol fentile qui produit notre nourniture et
+d'innombrables resounces qui soutiennet la vie.
+Les saisons appontant divensité et charme au 
+monde natural. Le printemps courne la fenne
+de fleurs et de nenouveau, l'été apponte chaleun et abondance, 
+l'automne colone les paysages 
+de feintes dorées, et l'hiver les necouvne d'um
+voile de calme et de beauté.","AaBbbeDdEeFP GgHhdfjKkLl MmNnOoPpGq Rr
+SsTtUuKvMw X
+YyZz1234567890"
+25,en,IMG_025.PNG.png,ppocr-v5-latin-mobile+linecrops,paddlepaddle,linecrops,275,76,0.9055,1.0000,False,0.3421,0.0945,0.1481,2217.0,ok,"Ta secede from the Union and set up another
+government would cause war.
+If go to war with the United 
+States, you wice never you as she has the money conquer her, 
+and the men. 
+If she does not whip you by guns, powder, and steel, she wice starve 
+you to death. -Sam Houston.",Aquilline BCDEF GHJJFL MNOPLRS USFXYI abcdefghijklm nofgrstuvuxyj 223y56g8g0
+26,unknown,IMG_026.JPG,ppocr-v5-latin-mobile+linecrops,paddlepaddle,linecrops,396,101,0.8182,0.9155,False,0.7129,0.1818,0.2897,2915.3,ok,"       A   A   A   B   B   c   C   d   D   e   E   f   F
+
+       g   G  h   H   i  I   k   K  l   L   m  M
+
+       m M  n N   O   O  p P   p  Q   q
+
+       r   R   s   S   t   T   t  V U V   V
+
+       X   X   X   Y   Y   Z   Z   &   &   &
+
+
+        ~: Ludouicus Vicentin. scribebat :~
+
+                + Rome anno domíní +
+
+                     • MDXXII •
+       	     Abcdefghijklmnopqrstuvwxyz.",AABBCDDECFF c Gq+H|kK(μ AMNNOOPPRR RRSSIITVUVV Xxydoa Ludo Vic ſ + Rome anno domini + MDXXII Addenfrn
+27,unknown,IMG_027.JPG,ppocr-v5-latin-mobile+linecrops,paddlepaddle,linecrops,697,491,0.3601,0.6953,False,0.9104,0.6413,0.7525,7164.1,ok,"                 LITTERA DABREVI
+
+
+     A a b c d e e f g g h i k l m n o p q r s s t u x y z
+             ~: Marcus Antonius Casanova :~
+
+	Pierij vates, laudem sí opera ista merentur,
+	Praxiteli nostro carmina pauca date.
+	Non placet hoc; nostri pietas laudanda Coryti est;
+	Qui dicat haec; nisí vos forsan utruqe monet;
+	Debetis saltem Dijs carmina, ni quoque, et istis
+	Illa datis, iam nos mollia saxa sumus.
+
+ 	Aa Bb C c d D Ee Ff  Gg Hh Ii
+        K Ll Mm Nn O Pp Qq R R S
+        S Tt U Vv X X Y Z & F & r & r
+
+
+       Ludovicus vicentinus scribebat Romae anno
+
+                    salutis MDXXIIII
+
+
+       Dilecto filio Ludovico de Henricis laico
+
+              Vicentino familiari nostro.","LITTERA DABREVI
+Aabcdeefgghiklmnopqrsſtuxyz
+~: Marcus Antonius (asanova : ~ Pierij vates, laudem ſi opera iſta merentur, Praxiteli noſtro carmina pauca date. N plac honoti pa ana o Qui dicat hæc; niſi vos forſan utruqe monet; Debetis ſaltem Dijs carmina, ni quoq, et iſtis Illa datis, iam nos mollia ſaxa ſumus.
+AABBCCDDEEFFGGHHJI KLLMMNNOPPQIRRS STTUVVXXYZ&EB&R
+Judovicus vicentinus ſcribebat Romae anno ſalutis M DXXIIII
+Dilecto filio Ludovico de Henricis laico Vicentino familiari nostro."
+28,en,IMG_028.JPG,ppocr-v5-latin-mobile+linecrops,paddlepaddle,linecrops,100,99,0.0400,0.0526,False,0.9697,0.9600,0.9648,1470.9,ok,"Ships dont sink because
+of the water around them,
+ships sink because of the
+water that gets in them.",Ships dont sink because of the water around them ships sink because of the water that gets in them.
+29,en,IMG_029.JPG,ppocr-v5-latin-mobile+linecrops,paddlepaddle,linecrops,405,399,0.0593,0.1642,False,0.9599,0.9457,0.9527,4222.0,ok,"Dear Mr. Fairbank:
+After the mastery of
+the letter forms, the running or cursive
+element in handwriting is the most
+important. It keeps the writing from
+becoming too self conscious and brings
+grace, style and personality.
+Let your hand run as fast as 
+you can while keeping your letters
+regular and consistunt
+Write, as the late Stanley Morison
+says he wrote, ""straight off:"" 
+Sincerely yours
+ James Hayes","Dear Mr. Fairbank: Affter the mastery of the letter forms,the running or cursive element in handwriting is the most important. It keeps the writing from becoming too self conscious and brings grace, style and personality. Let your hand rum as fast as you can while keeping your letters reqular and consistunt. Write, as the late Stanley Morison says he wrote,""straightoff. Sincrely yours Jamis Hayes"
+30,es,IMG_030.JPG,ppocr-v5-latin-mobile+linecrops,paddlepaddle,linecrops,726,702,0.0551,0.0985,False,0.9786,0.9463,0.9622,8757.0,ok,"Caligrafía & valores 3
+Hércules y el carretero – Fábula de Esopo
+Un carretero conducía su carro por un caminho
+lleno de barro. De pronto, las ruedas se hundieron
+de tal manera que ni i el el esfuerzo de los caballos conseguía desatascarlas.
+El hombre se quedó sin hacer nada, y de vez en cuando invocaba a 
+Hércules para que le ayudase.
+
+Al fin fue el mismísimo Dios quien se presentó 
+ante él y le dijo:
+-""Hombre, cuando arrimes la rueda y espolees a tus 
+caballos, entonces podrás llamar a Hércules para que te
+ayude. Si no eres capaz de mover un dedo para 
+ayudarte a ti mismo, no esperes que ni Hércules 
+ni nadie acuda a socorrerte.""
+sccorosit.
+
+Moraleja: El cielo ayuda a los que se ayudan a 
+sí mismos.
+				     -Esopo.","Caligrafía & valores 3
+Hércules y el carretero — Fábula de Esopo
+Un carretero conducía su carro por un camino lleno de barro. De pronto, las ruedas se hundieron de tal manera que ni el esfuerzo de los caballos conseguía desatascarlas. El hombre se quedó sin hacer nada, y de vez en cuando invocaba a Hércules para que le ayudase.
+Al fin fue el mismisimo Dios quien se presento ante él y le dijo: — ""Hombre, cuando arrimes la rueda y espolees a tus caballos, entonces podrás llamar a Hércules para que te ayude. Si no eres capaz de mover un dedo para ayudarte a ti mismo, no esperes que ni Hércules ni nadie acuda a socorrerte.
+suconrt.
+Moraleja: El cielo ayuda a los que se ayudan a si mismos. - Esopo."
+1,unknown,IMG_0001.JPG.jpeg,ppocr-v6-medium,paddlepaddle,page,97,88,0.2062,0.4762,False,0.8750,0.7938,0.8324,32261.5,ok,"ABCDEFGHIJ 
+KLMNOPQRSTUV 
+WXYZ 
+
+abcdefghij
+klmnopqrstuv
+wxyz 
+
+... * ,; : / , ~ + () ? - _ ! . =","ABCDEFGHIJ
+KLMNOPQRSTUV
+WXYZ
+abcdefghij
+Klmnopqrstuv
+wxyz
+000 *, j : / , ~ + 1) ?- - 10="
+8,pt,IMG_008.JPG.jpeg,ppocr-v6-medium,paddlepaddle,page,113,113,0.0973,0.3684,False,0.9115,0.9115,0.9115,18614.0,ok,"② Biblioteca de anúncios (pesquisar cria-tivos que já estão rodando à mais de 1 semana).
+③ Modelagem do criativo.","② Biblioteca de anúncios (pesquisar cria-
+Twos que goi estas rodando à mais de1
+semana).
+③ modelagem do criativo."
+10,en,IMG_010.JPG.jpeg,ppocr-v6-medium,paddlepaddle,page,71,69,0.0282,0.0000,False,1.0000,0.9718,0.9857,7449.9,ok,"If you could teach 
+every child one 
+value, what would
+it be?
+One word.","If you could teach
+every child one
+value, what would
+it be?
+One word."
+11,pt,IMG_011.JPG.jpeg,ppocr-v6-medium,paddlepaddle,page,215,226,0.2186,0.6774,False,0.8097,0.8512,0.8299,16714.9,ok,"David Harvey, em sua obra ""A condição pós-moderna"", 
+utiliza-se de um conceito específico para se referir ao aumento 
+da velocidade nas trocas comerciais e de informações em escala mundial: 
+compressão espaço-tempo.","Hovid Harwey, em sua oura ""A condisao yos -moderna"",
+ulilija-se de em conceito especifico para se repirir so aumento
+da valitidade mas toros comerciais e de inpoimagé e de
+inprmagol em escale mundial: compressião espago-tempo."
+17,es,IMG_017.JPG.JPG,ppocr-v6-medium,paddlepaddle,page,112,80,0.3125,0.3684,False,0.9625,0.6875,0.8021,13484.8,ok,"""La risa no tiene tiempo, 
+-luisman
+la imaginación 
+no tiene edad 
+y los sueños son para siempre"".
+		Walt Disney","-luisman
+la imaginación
+no tiene edad
+y los suencs son
+para siempre""
+Walt Disney"
+18,pt,IMG_018.JPG.jpg,ppocr-v6-medium,paddlepaddle,page,146,142,0.7260,1.0000,False,0.4014,0.3904,0.3958,13339.1,ok,"Entre ter e ser, 
+prefiro ser. A essência 
+tem valor, as coisas
+tem preço. Todo mundo pode ter
+o que você tem, mas ninguém 
+pode ser o que você é.","pode ser o que vocé e. tem, mas ninguem podé ter v que vocé Entre ter e ser, tem preco. Todo mundo tem valor, as coisas prefiro ser. Aessência"
+23,es,IMG_023.JPG,ppocr-v6-medium,paddlepaddle,page,178,169,0.0674,0.1471,False,0.9822,0.9326,0.9568,9129.4,ok,"""Solo hay dos maneras 
+de vivir tu vida. 
+Una de ellas es,
+Como si nada fuera 
+un milagro y la otra es 
+Como si todo fuera un Milagro""
+
+Albert Einstein 
+Físico alemán
+Jean Ladera","""Solo hay dos maneras
+de vivir tu vida
+Una de ellas es,
+Como si nada fuera un
+milagro y la otra es
+Como si todo fuera un
+Milagro
+Albert Einstein
+Fisico alemán
+JeanLadera"
+24,fr,IMG_024.JPG,ppocr-v6-medium,paddlepaddle,page,950,86,0.9516,1.0000,False,0.5349,0.0484,0.0888,13724.7,ok,"La natune est le cadeau le plus précieux de la 
+Tenne. Elle nous entoune de beauté, d'harmonie 
+et de vie. Des rayons donés du soleil matinal à la 
+douce leven angentée de la lune, chaque aspect 
+de la natune neflite l'émerveillement et la sénérité. 
+Les fonets vendoyantes, les niviènes qui coulent, les 
+montagnes majestueuses, les Fleurs colorées, les
+et le chant des oiseaux créent un monde à la
+Fois enchanteur et inspinant. La nature n'est 
+pas seulement belle, elle est aussi essentielle à 
+notre existence. Elle nous Fourmit l'ain frais
+que nous nespinons, l'eau. purme que nous burons
+le sol fentile qui produit notre nourniture et
+d'innombrables resounces qui soutiennet la vie.
+Les saisons appontant divensité et charme au 
+monde natural. Le printemps courne la fenne
+de fleurs et de nenouveau, l'été apponte chaleun et abondance, 
+l'automne colone les paysages 
+de feintes dorées, et l'hiver les necouvne d'um
+voile de calme et de beauté.","A a Bb bc Dd Ee Ff
+GgHhIiJjKkLl
+Mm Nn Oo PpQ q Rr
+Ss T t U u Nv W w b x
+YyZz1234567890"
+25,en,IMG_025.PNG.png,ppocr-v6-medium,paddlepaddle,page,275,60,0.9309,1.0000,False,0.3167,0.0691,0.1134,11513.9,ok,"Ta secede from the Union and set up another
+government would cause war.
+If go to war with the United 
+States, you wice never you as she has the money conquer her, 
+and the men. 
+If she does not whip you by guns, powder, and steel, she wice starve 
+you to death. -Sam Houston.","GHJIXL
+MNOPLRST
+4878XY2
+abcdefghisklm
+nopgrstuvxy
+123y56g8g0"
+27,unknown,IMG_027.JPG,ppocr-v6-medium,paddlepaddle,page,697,508,0.3171,0.6250,False,0.9370,0.6829,0.7900,40261.5,ok,"                 LITTERA DABREVI
+
+
+     A a b c d e e f g g h i k l m n o p q r s s t u x y z
+             ~: Marcus Antonius Casanova :~
+
+	Pierij vates, laudem sí opera ista merentur,
+	Praxiteli nostro carmina pauca date.
+	Non placet hoc; nostri pietas laudanda Coryti est;
+	Qui dicat haec; nisí vos forsan utruqe monet;
+	Debetis saltem Dijs carmina, ni quoque, et istis
+	Illa datis, iam nos mollia saxa sumus.
+
+ 	Aa Bb C c d D Ee Ff  Gg Hh Ii
+        K Ll Mm Nn O Pp Qq R R S
+        S Tt U Vv X X Y Z & F & r & r
+
+
+       Ludovicus vicentinus scribebat Romae anno
+
+                    salutis MDXXIIII
+
+
+       Dilecto filio Ludovico de Henricis laico
+
+              Vicentino familiari nostro.","LITTERA DABREVI
+Aabcdeefgghiklmnopqrstuxyz
+~: MarcusAntonius (asanova:~
+Pierij vates, laudem fopera ista merentur,
+Praxiteli nostro carmina pauca date.
+Non placet hoc; nostri pietas laudanda Coryti est;
+ui dicat hæc; nisi vos forsan utruge monet;
+Debetis Saltem Dijs carmina,niquod,et istis
+Illa datis, iam nos mollia Saxa sumus.
+AABBCCDDEEJFGGHHJ1
+KLLMMNNOPPOPRRS
+STTUVYXXYZ&ERAR
+Ludovicus vicentinus Scribebat Romae anno
+falutis MDXXIIII
+Dilecto filio Ludovico de Henricis laico
+Vicentino familiari nostro."
+1,unknown,IMG_0001.JPG.jpeg,ppocr-v5-server,paddlepaddle,page,97,72,0.3608,0.8095,False,0.8611,0.6392,0.7337,98865.0,ok,"ABCDEFGHIJ 
+KLMNOPQRSTUV 
+WXYZ 
+
+abcdefghij
+klmnopqrstuv
+wxyz 
+
+... * ,; : / , ~ + () ? - _ ! . =","ABCDEFGHiJ
+KLMNOPQRSTUV
+WXYZ
+abcdefghij
+klmnopqrstuv
+Wxyz
+*，/，~+11？--10="
+8,pt,IMG_008.JPG.jpeg,ppocr-v5-server,paddlepaddle,page,113,111,0.1947,0.6842,False,0.8288,0.8142,0.8214,77762.6,ok,"② Biblioteca de anúncios (pesquisar cria-tivos que já estão rodando à mais de 1 semana).
+③ Modelagem do criativo.","2 Biblisteca de anincies  (pesquisar cria-
+πwo que gū ustas redande à mais de1
+semana).
+3 medelagem do criativo"
+10,en,IMG_010.JPG.jpeg,ppocr-v5-server,paddlepaddle,page,71,69,0.0282,0.0000,False,1.0000,0.9718,0.9857,25299.3,ok,"If you could teach 
+every child one 
+value, what would
+it be?
+One word.","If you could teach
+every child one
+value, what would
+it be?
+One word."
+17,es,IMG_017.JPG.JPG,ppocr-v5-server,paddlepaddle,page,112,101,0.3214,0.5789,False,0.8416,0.7589,0.7981,42077.1,ok,"""La risa no tiene tiempo, 
+-luisman
+la imaginación 
+no tiene edad 
+y los sueños son para siempre"".
+		Walt Disney","Ia pisa n tin tiempr, la imaginacion -luisman
+no tiene edad
+y los suis son
+para siempre?
+Wallt Disney"
+24,fr,IMG_024.JPG,ppocr-v5-server,paddlepaddle,page,950,67,0.9695,1.0000,False,0.4328,0.0305,0.0570,35237.4,ok,"La natune est le cadeau le plus précieux de la 
+Tenne. Elle nous entoune de beauté, d'harmonie 
+et de vie. Des rayons donés du soleil matinal à la 
+douce leven angentée de la lune, chaque aspect 
+de la natune neflite l'émerveillement et la sénérité. 
+Les fonets vendoyantes, les niviènes qui coulent, les 
+montagnes majestueuses, les Fleurs colorées, les
+et le chant des oiseaux créent un monde à la
+Fois enchanteur et inspinant. La nature n'est 
+pas seulement belle, elle est aussi essentielle à 
+notre existence. Elle nous Fourmit l'ain frais
+que nous nespinons, l'eau. purme que nous burons
+le sol fentile qui produit notre nourniture et
+d'innombrables resounces qui soutiennet la vie.
+Les saisons appontant divensité et charme au 
+monde natural. Le printemps courne la fenne
+de fleurs et de nenouveau, l'été apponte chaleun et abondance, 
+l'automne colone les paysages 
+de feintes dorées, et l'hiver les necouvne d'um
+voile de calme et de beauté.","AaBbbc DdEe Ff
+Ggh IiJjKkLl
+MmNnOoPpQqRr
+SsTtUuNuWwx
+YyZz1234567890"

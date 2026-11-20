@@ -1,0 +1,1031 @@
+{
+  "run_version": "phase7-run/1",
+  "metric_version": "lnx-bench-1/metrics/1",
+  "run_id": "paddle_v6_medium_stratified",
+  "generated_at": "2026-11-01T19:52:07.617951+00:00",
+  "corpus": {
+    "root": "corpus",
+    "pairs": 30,
+    "manifest_version": "htr-corpus/1",
+    "sample_ids": [
+      1,
+      8,
+      10,
+      11,
+      17,
+      18,
+      23,
+      24,
+      25,
+      27
+    ]
+  },
+  "args": {
+    "corpus": "corpus",
+    "engines": [
+      "ppocr-v6-medium"
+    ],
+    "variants": [
+      "original"
+    ],
+    "sample_ids": [
+      8,
+      11,
+      18,
+      10,
+      25,
+      17,
+      23,
+      24,
+      1,
+      27
+    ],
+    "out": "reports\\htr\\phase7_runs",
+    "run_id": "paddle_v6_medium_stratified",
+    "bootstrap": 1000,
+    "bootstrap_seed": 7,
+    "limit": 0,
+    "threads": 8,
+    "notes": ""
+  },
+  "environment": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "executable": "C:\\Users\\sandr\\LENS_ZERO_runtime\\venv-paddle312\\Scripts\\python.exe",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "packages": {
+      "paddleocr": "3.7.0",
+      "paddlepaddle": "3.3.1",
+      "paddlepaddle-gpu": null,
+      "paddlex": "3.7.2",
+      "rapidocr": null,
+      "onnxruntime": null,
+      "opencv-python-headless": null,
+      "opencv-python": null,
+      "numpy": "2.3.5",
+      "pillow": "13.0.0",
+      "pytest": null,
+      "psutil": "7.2.2"
+    },
+    "git": {
+      "commit": "c268d257511b0371a606e3e2fd5eb638052cb526",
+      "dirty": true,
+      "status_lines": 22
+    },
+    "paddle_runtime": {
+      "project_root": "C:\\Users\\sandr\\OneDrive\\Área de Trabalho\\LENS NEXT",
+      "runtime_root": "C:\\Users\\sandr\\OneDrive\\Área de Trabalho\\LENS NEXT\\.lab_runtime",
+      "cache_home": "C:\\Users\\sandr\\OneDrive\\Área de Trabalho\\LENS NEXT\\.lab_runtime\\paddlex_cache",
+      "cache_home_short": "C:\\Users\\sandr\\OneDrive\\READET~1\\LENSNE~1\\LAB_RU~1\\PADDLE~1",
+      "temp_dir": "C:\\Users\\sandr\\OneDrive\\READET~1\\LENSNE~1\\LAB_RU~1\\tmp",
+      "hf_home": "C:\\Users\\sandr\\OneDrive\\READET~1\\LENSNE~1\\LAB_RU~1\\hf",
+      "model_source": "huggingface",
+      "tempfile_patched": true,
+      "ascii_short_path_used": true,
+      "mkldnn_disabled": true
+    }
+  },
+  "engines": [
+    {
+      "engine": "ppocr-v6-medium",
+      "name": "PP-OCRv6 medium (det+rec)",
+      "runtime": "paddlepaddle",
+      "strategy": "page",
+      "version": "paddleocr 3.7.0 · paddlepaddle 3.3.1 · paddlex 3.7.2 · det=PP-OCRv6_medium_det · rec=PP-OCRv6_medium_rec · runtime paddlepaddle · device cpu",
+      "card": {
+        "documented_languages": "PP-OCRv6 declara 50 idiomas; o cartão do modelo no Hugging Face lista en/zh. Verificar a cobertura efetiva da versão instalada antes de usar como multilíngue.",
+        "documented_handwriting": "NÃO DOCUMENTADO como manuscrito. O cartão declara 83,2% de acurácia de reconhecimento e 86,2% de Hmean de detecção, +5,1 e +4,6 pontos sobre o PP-OCRv5_server em benchmark geral — não em manuscrito. Não presumir HTR por ser versão mais recente.",
+        "source": "cartão PP-OCRv6_medium_rec (Hugging Face) e technical report PP-OCRv6, acessados em 2026-11-01"
+      },
+      "status": "ok",
+      "load_ms": 766.8,
+      "detail": "",
+      "variants": {
+        "original": {
+          "strict": {
+            "metric_version": "lnx-bench-1/metrics/1",
+            "normalization": "fiel",
+            "scope": "ppocr-v6-medium/original/all_inputs",
+            "items": 10,
+            "items_by_status": {
+              "ok": 10
+            },
+            "cer_micro": 0.5655220742817099,
+            "cer_macro": 0.3855808701607542,
+            "wer_micro": 0.7301587301587301,
+            "exact_match_rate": 0.0,
+            "char_edits": {
+              "substitutions": 235,
+              "deletions": 1346,
+              "insertions": 33
+            },
+            "word_edits": {
+              "substitutions": 111,
+              "deletions": 252,
+              "insertions": 5
+            },
+            "ref_chars": 2854,
+            "ref_words": 504,
+            "items_without_reference": 0,
+            "hyp_chars_on_empty_reference": 0,
+            "undefined_cer_reason": null,
+            "hyp_chars": 1541,
+            "matches": 1273,
+            "precision_micro": 0.8260869565217391,
+            "recall_micro": 0.4460406447091801,
+            "f1_micro": 0.5792946530147894,
+            "bootstrap": {
+              "cer_strict": {
+                "point": 0.5655220742817099,
+                "low": 0.24152900462739382,
+                "high": 0.81065184562332,
+                "n_boot": 1000
+              },
+              "wer_strict": {
+                "point": 0.7301587301587301,
+                "low": 0.45314970117601694,
+                "high": 0.8994175204000195,
+                "n_boot": 1000
+              },
+              "exact_match": {
+                "point": 0.0,
+                "low": 0.0,
+                "high": 0.0,
+                "n_boot": 1000
+              },
+              "precision_recall_f1": {
+                "precision": 0.8260869565217391,
+                "recall": 0.4460406447091801,
+                "f1": 0.5792946530147894
+              }
+            }
+          },
+          "normalized": {
+            "metric_version": "lnx-bench-1/metrics/1",
+            "normalization": "fiel",
+            "scope": "ppocr-v6-medium/original/all_inputs",
+            "items": 10,
+            "items_by_status": {
+              "ok": 10
+            },
+            "cer_micro": 0.5441122185308231,
+            "cer_macro": 0.3622279249750846,
+            "wer_micro": 0.7301587301587301,
+            "exact_match_rate": 0.1,
+            "char_edits": {
+              "substitutions": 236,
+              "deletions": 1203,
+              "insertions": 35
+            },
+            "word_edits": {
+              "substitutions": 111,
+              "deletions": 252,
+              "insertions": 5
+            },
+            "ref_chars": 2709,
+            "ref_words": 504,
+            "items_without_reference": 0,
+            "hyp_chars_on_empty_reference": 0,
+            "undefined_cer_reason": null,
+            "hyp_chars": 1541,
+            "matches": 1270,
+            "precision_micro": 0.8241401687216093,
+            "recall_micro": 0.4688076781100037,
+            "f1_micro": 0.5976470588235293,
+            "bootstrap": {
+              "cer_strict": {
+                "point": 0.5441122185308231,
+                "low": 0.18339601010258283,
+                "high": 0.8088974888200894,
+                "n_boot": 1000
+              },
+              "wer_strict": {
+                "point": 0.7301587301587301,
+                "low": 0.45314970117601694,
+                "high": 0.8994175204000195,
+                "n_boot": 1000
+              },
+              "exact_match": {
+                "point": 0.1,
+                "low": 0.0,
+                "high": 0.3,
+                "n_boot": 1000
+              },
+              "precision_recall_f1": {
+                "precision": 0.8241401687216093,
+                "recall": 0.4688076781100037,
+                "f1": 0.5976470588235293
+              }
+            }
+          },
+          "by_language": {
+            "en": {
+              "metric_version": "lnx-bench-1/metrics/1",
+              "normalization": "fiel",
+              "scope": "ppocr-v6-medium/original/en",
+              "items": 2,
+              "items_by_status": {
+                "ok": 2
+              },
+              "cer_micro": 0.7456647398843931,
+              "cer_macro": 0.47953905249679896,
+              "wer_micro": 0.7941176470588235,
+              "exact_match_rate": 0.0,
+              "char_edits": {
+                "substitutions": 41,
+                "deletions": 217,
+                "insertions": 0
+              },
+              "word_edits": {
+                "substitutions": 6,
+                "deletions": 48,
+                "insertions": 0
+              },
+              "ref_chars": 346,
+              "ref_words": 68,
+              "items_without_reference": 0,
+              "hyp_chars_on_empty_reference": 0,
+              "undefined_cer_reason": null,
+              "hyp_chars": 129,
+              "matches": 88,
+              "precision_micro": 0.6821705426356589,
+              "recall_micro": 0.2543352601156069,
+              "f1_micro": 0.3705263157894737,
+              "bootstrap": {
+                "cer_strict": {
+                  "point": 0.7456647398843931,
+                  "low": 0.028169014084507043,
+                  "high": 0.9309090909090909,
+                  "n_boot": 1000
+                },
+                "wer_strict": {
+                  "point": 0.7941176470588235,
+                  "low": 0.0,
+                  "high": 1.0,
+                  "n_boot": 1000
+                },
+                "exact_match": {
+                  "point": 0.0,
+                  "low": 0.0,
+                  "high": 0.0,
+                  "n_boot": 1000
+                },
+                "precision_recall_f1": {
+                  "precision": 0.6821705426356589,
+                  "recall": 0.2543352601156069,
+                  "f1": 0.3705263157894737
+                }
+              }
+            },
+            "es": {
+              "metric_version": "lnx-bench-1/metrics/1",
+              "normalization": "fiel",
+              "scope": "ppocr-v6-medium/original/es",
+              "items": 2,
+              "items_by_status": {
+                "ok": 2
+              },
+              "cer_micro": 0.16206896551724137,
+              "cer_macro": 0.18995786516853932,
+              "wer_micro": 0.22641509433962265,
+              "exact_match_rate": 0.0,
+              "char_edits": {
+                "substitutions": 6,
+                "deletions": 41,
+                "insertions": 0
+              },
+              "word_edits": {
+                "substitutions": 6,
+                "deletions": 6,
+                "insertions": 0
+              },
+              "ref_chars": 290,
+              "ref_words": 53,
+              "items_without_reference": 0,
+              "hyp_chars_on_empty_reference": 0,
+              "undefined_cer_reason": null,
+              "hyp_chars": 249,
+              "matches": 243,
+              "precision_micro": 0.9759036144578314,
+              "recall_micro": 0.8379310344827586,
+              "f1_micro": 0.9016697588126159,
+              "bootstrap": {
+                "cer_strict": {
+                  "point": 0.16206896551724137,
+                  "low": 0.06741573033707865,
+                  "high": 0.3125,
+                  "n_boot": 1000
+                },
+                "wer_strict": {
+                  "point": 0.22641509433962265,
+                  "low": 0.14705882352941177,
+                  "high": 0.3684210526315789,
+                  "n_boot": 1000
+                },
+                "exact_match": {
+                  "point": 0.0,
+                  "low": 0.0,
+                  "high": 0.0,
+                  "n_boot": 1000
+                },
+                "precision_recall_f1": {
+                  "precision": 0.9759036144578314,
+                  "recall": 0.8379310344827586,
+                  "f1": 0.9016697588126159
+                }
+              }
+            },
+            "fr": {
+              "metric_version": "lnx-bench-1/metrics/1",
+              "normalization": "fiel",
+              "scope": "ppocr-v6-medium/original/fr",
+              "items": 1,
+              "items_by_status": {
+                "ok": 1
+              },
+              "cer_micro": 0.9515789473684211,
+              "cer_macro": 0.9515789473684211,
+              "wer_micro": 1.0,
+              "exact_match_rate": 0.0,
+              "char_edits": {
+                "substitutions": 40,
+                "deletions": 864,
+                "insertions": 0
+              },
+              "word_edits": {
+                "substitutions": 25,
+                "deletions": 129,
+                "insertions": 0
+              },
+              "ref_chars": 950,
+              "ref_words": 154,
+              "items_without_reference": 0,
+              "hyp_chars_on_empty_reference": 0,
+              "undefined_cer_reason": null,
+              "hyp_chars": 86,
+              "matches": 46,
+              "precision_micro": 0.5348837209302325,
+              "recall_micro": 0.04842105263157895,
+              "f1_micro": 0.0888030888030888,
+              "bootstrap": {
+                "cer_strict": {
+                  "point": 0.9515789473684211,
+                  "low": 0.9515789473684211,
+                  "high": 0.9515789473684211,
+                  "n_boot": 1000
+                },
+                "wer_strict": {
+                  "point": 1.0,
+                  "low": 1.0,
+                  "high": 1.0,
+                  "n_boot": 1000
+                },
+                "exact_match": {
+                  "point": 0.0,
+                  "low": 0.0,
+                  "high": 0.0,
+                  "n_boot": 1000
+                },
+                "precision_recall_f1": {
+                  "precision": 0.5348837209302325,
+                  "recall": 0.04842105263157895,
+                  "f1": 0.0888030888030888
+                }
+              }
+            },
+            "pt": {
+              "metric_version": "lnx-bench-1/metrics/1",
+              "normalization": "fiel",
+              "scope": "ppocr-v6-medium/original/pt",
+              "items": 3,
+              "items_by_status": {
+                "ok": 3
+              },
+              "cer_micro": 0.3459915611814346,
+              "cer_macro": 0.3473257270554759,
+              "wer_micro": 0.725,
+              "exact_match_rate": 0.0,
+              "char_edits": {
+                "substitutions": 105,
+                "deletions": 26,
+                "insertions": 33
+              },
+              "word_edits": {
+                "substitutions": 51,
+                "deletions": 2,
+                "insertions": 5
+              },
+              "ref_chars": 474,
+              "ref_words": 80,
+              "items_without_reference": 0,
+              "hyp_chars_on_empty_reference": 0,
+              "undefined_cer_reason": null,
+              "hyp_chars": 481,
+              "matches": 343,
+              "precision_micro": 0.7130977130977131,
+              "recall_micro": 0.7236286919831224,
+              "f1_micro": 0.718324607329843,
+              "bootstrap": {
+                "cer_strict": {
+                  "point": 0.3459915611814346,
+                  "low": 0.09734513274336283,
+                  "high": 0.726027397260274,
+                  "n_boot": 1000
+                },
+                "wer_strict": {
+                  "point": 0.725,
+                  "low": 0.3684210526315789,
+                  "high": 1.0,
+                  "n_boot": 1000
+                },
+                "exact_match": {
+                  "point": 0.0,
+                  "low": 0.0,
+                  "high": 0.0,
+                  "n_boot": 1000
+                },
+                "precision_recall_f1": {
+                  "precision": 0.7130977130977131,
+                  "recall": 0.7236286919831224,
+                  "f1": 0.718324607329843
+                }
+              }
+            },
+            "unknown": {
+              "metric_version": "lnx-bench-1/metrics/1",
+              "normalization": "fiel",
+              "scope": "ppocr-v6-medium/original/unknown",
+              "items": 2,
+              "items_by_status": {
+                "ok": 2
+              },
+              "cer_micro": 0.3035264483627204,
+              "cer_macro": 0.2616293688710083,
+              "wer_micro": 0.6040268456375839,
+              "exact_match_rate": 0.0,
+              "char_edits": {
+                "substitutions": 43,
+                "deletions": 198,
+                "insertions": 0
+              },
+              "word_edits": {
+                "substitutions": 23,
+                "deletions": 67,
+                "insertions": 0
+              },
+              "ref_chars": 794,
+              "ref_words": 149,
+              "items_without_reference": 0,
+              "hyp_chars_on_empty_reference": 0,
+              "undefined_cer_reason": null,
+              "hyp_chars": 596,
+              "matches": 553,
+              "precision_micro": 0.9278523489932886,
+              "recall_micro": 0.6964735516372796,
+              "f1_micro": 0.7956834532374102,
+              "bootstrap": {
+                "cer_strict": {
+                  "point": 0.3035264483627204,
+                  "low": 0.20618556701030927,
+                  "high": 0.3170731707317073,
+                  "n_boot": 1000
+                },
+                "wer_strict": {
+                  "point": 0.6040268456375839,
+                  "low": 0.47619047619047616,
+                  "high": 0.625,
+                  "n_boot": 1000
+                },
+                "exact_match": {
+                  "point": 0.0,
+                  "low": 0.0,
+                  "high": 0.0,
+                  "n_boot": 1000
+                },
+                "precision_recall_f1": {
+                  "precision": 0.9278523489932886,
+                  "recall": 0.6964735516372796,
+                  "f1": 0.7956834532374102
+                }
+              }
+            }
+          },
+          "latency": {
+            "n": 10,
+            "mean_ms": 17649.4,
+            "median_ms": 13724.7,
+            "p95_ms": 40261.5,
+            "max_ms": 40261.5
+          },
+          "memory": {
+            "rss_delta_mb_median": 3.4,
+            "rss_delta_mb_max": 44.9,
+            "tracemalloc_peak_mb_max": null
+          },
+          "line_counts": {
+            "engine_total": 70,
+            "reference_total": 82,
+            "engine_by_sample": [
+              7,
+              4,
+              5,
+              4,
+              6,
+              7,
+              10,
+              5,
+              6,
+              16
+            ],
+            "reference_by_sample": [
+              7,
+              2,
+              5,
+              4,
+              6,
+              6,
+              9,
+              20,
+              7,
+              16
+            ]
+          },
+          "errors": {
+            "substitutions": 235,
+            "deletions": 1346,
+            "insertions": 33,
+            "accent_lost": 8,
+            "accent_added": 0,
+            "case_errors": 7,
+            "punctuation_errors": 453,
+            "digit_errors": 0,
+            "space_errors": 439,
+            "top_confusions": [
+              ".→0:5",
+              " →\n:4",
+              "í→i:3",
+              "e→o:3",
+              " →P:3",
+              "s→S:3",
+              "v→w:2",
+              "ã→a:2",
+              "o→s:2",
+              "a→o:2",
+              "t→l:2",
+              "f→p:2"
+            ],
+            "top_lost": [
+              " :338",
+              "e:158",
+              "n:91",
+              "s:74",
+              "t:66",
+              "a:64",
+              "o:62",
+              "l:58",
+              "u:57",
+              "i:43",
+              "r:36",
+              "d:33"
+            ],
+            "top_invented": [
+              "g:4",
+              " :4",
+              "é:3",
+              "e:2",
+              "i:2",
+              "n:2",
+              "p:2",
+              "o:2",
+              "c:2",
+              "t:2",
+              "\n:1",
+              "r:1"
+            ]
+          }
+        }
+      },
+      "items": [
+        {
+          "engine": "ppocr-v6-medium",
+          "variant": "original",
+          "sample_id": 1,
+          "language": "unknown",
+          "image": "IMG_0001.JPG.jpeg",
+          "image_hash": "34cd9832b4013738349c43b0a0b6de8fbfa45b726225173e73fa93a3e5bd296f",
+          "image_width": 1600,
+          "image_height": 1200,
+          "reference": "ABCDEFGHIJ \nKLMNOPQRSTUV \nWXYZ \n\nabcdefghij\nklmnopqrstuv\nwxyz \n\n... * ,; : / , ~ + () ? - _ ! . =",
+          "status": "ok",
+          "error": "",
+          "latency_ms": 32261.5,
+          "load_ms": 766.8,
+          "engine_version": "paddleocr 3.7.0 · paddlepaddle 3.3.1 · paddlex 3.7.2 · det=PP-OCRv6_medium_det · rec=PP-OCRv6_medium_rec · runtime paddlepaddle · device cpu",
+          "engine_lines": 7,
+          "ref_lines": 7,
+          "confidence": 0.945,
+          "hypothesis": "ABCDEFGHIJ\nKLMNOPQRSTUV\nWXYZ\nabcdefghij\nKlmnopqrstuv\nwxyz\n000 *, j : / , ~ + 1) ?- - 10=",
+          "variant_geometry": {
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "offset_x": 0.0,
+            "offset_y": 0.0,
+            "rotation_deg": 0.0
+          },
+          "ref_chars": 97,
+          "hyp_chars": 88,
+          "cer": 0.20618556701030927,
+          "wer": 0.47619047619047616,
+          "exact_match": false,
+          "precision": 0.875,
+          "recall": 0.7938144329896907,
+          "f1": 0.8324324324324325,
+          "cer_normalized": 0.17204301075268819,
+          "wer_normalized": 0.47619047619047616,
+          "exact_match_normalized": false,
+          "substitutions": 11,
+          "deletions": 9,
+          "insertions": 0,
+          "matches": 77
+        },
+        {
+          "engine": "ppocr-v6-medium",
+          "variant": "original",
+          "sample_id": 8,
+          "language": "pt",
+          "image": "IMG_008.JPG.jpeg",
+          "image_hash": "89672e8ab6f8e64761e560380c0b1c3078ba453a2da28db7852d118950ff3767",
+          "image_width": 1599,
+          "image_height": 504,
+          "reference": "② Biblioteca de anúncios (pesquisar cria-tivos que já estão rodando à mais de 1 semana).\n③ Modelagem do criativo.",
+          "status": "ok",
+          "error": "",
+          "latency_ms": 18614.0,
+          "load_ms": 766.8,
+          "engine_version": "paddleocr 3.7.0 · paddlepaddle 3.3.1 · paddlex 3.7.2 · det=PP-OCRv6_medium_det · rec=PP-OCRv6_medium_rec · runtime paddlepaddle · device cpu",
+          "engine_lines": 4,
+          "ref_lines": 2,
+          "confidence": 0.9637,
+          "hypothesis": "② Biblioteca de anúncios (pesquisar cria-\nTwos que goi estas rodando à mais de1\nsemana).\n③ modelagem do criativo.",
+          "variant_geometry": {
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "offset_x": 0.0,
+            "offset_y": 0.0,
+            "rotation_deg": 0.0
+          },
+          "ref_chars": 113,
+          "hyp_chars": 113,
+          "cer": 0.09734513274336283,
+          "wer": 0.3684210526315789,
+          "exact_match": false,
+          "precision": 0.911504424778761,
+          "recall": 0.911504424778761,
+          "f1": 0.911504424778761,
+          "cer_normalized": 0.09734513274336283,
+          "wer_normalized": 0.3684210526315789,
+          "exact_match_normalized": false,
+          "substitutions": 9,
+          "deletions": 1,
+          "insertions": 1,
+          "matches": 103
+        },
+        {
+          "engine": "ppocr-v6-medium",
+          "variant": "original",
+          "sample_id": 10,
+          "language": "en",
+          "image": "IMG_010.JPG.jpeg",
+          "image_hash": "56548c2209808a90c79c75351e56a7e58559a04c72ffb4240e4ed1127ede516d",
+          "image_width": 536,
+          "image_height": 394,
+          "reference": "If you could teach \nevery child one \nvalue, what would\nit be?\nOne word.",
+          "status": "ok",
+          "error": "",
+          "latency_ms": 7449.9,
+          "load_ms": 766.8,
+          "engine_version": "paddleocr 3.7.0 · paddlepaddle 3.3.1 · paddlex 3.7.2 · det=PP-OCRv6_medium_det · rec=PP-OCRv6_medium_rec · runtime paddlepaddle · device cpu",
+          "engine_lines": 5,
+          "ref_lines": 5,
+          "confidence": 0.993,
+          "hypothesis": "If you could teach\nevery child one\nvalue, what would\nit be?\nOne word.",
+          "variant_geometry": {
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "offset_x": 0.0,
+            "offset_y": 0.0,
+            "rotation_deg": 0.0
+          },
+          "ref_chars": 71,
+          "hyp_chars": 69,
+          "cer": 0.028169014084507043,
+          "wer": 0.0,
+          "exact_match": false,
+          "precision": 1.0,
+          "recall": 0.971830985915493,
+          "f1": 0.9857142857142858,
+          "cer_normalized": 0.0,
+          "wer_normalized": 0.0,
+          "exact_match_normalized": true,
+          "substitutions": 0,
+          "deletions": 2,
+          "insertions": 0,
+          "matches": 69
+        },
+        {
+          "engine": "ppocr-v6-medium",
+          "variant": "original",
+          "sample_id": 11,
+          "language": "pt",
+          "image": "IMG_011.JPG.jpeg",
+          "image_hash": "607a5ca6f633394dd5cfdf2502dd5ad2b109aa4bf11131ba0664829431ef7999",
+          "image_width": 1599,
+          "image_height": 316,
+          "reference": "David Harvey, em sua obra \"A condição pós-moderna\", \nutiliza-se de um conceito específico para se referir ao aumento \nda velocidade nas trocas comerciais e de informações em escala mundial: \ncompressão espaço-tempo.",
+          "status": "ok",
+          "error": "",
+          "latency_ms": 16714.9,
+          "load_ms": 766.8,
+          "engine_version": "paddleocr 3.7.0 · paddlepaddle 3.3.1 · paddlex 3.7.2 · det=PP-OCRv6_medium_det · rec=PP-OCRv6_medium_rec · runtime paddlepaddle · device cpu",
+          "engine_lines": 4,
+          "ref_lines": 4,
+          "confidence": 0.8966,
+          "hypothesis": "Hovid Harwey, em sua oura \"A condisao yos -moderna\",\nulilija-se de em conceito especifico para se repirir so aumento\nda valitidade mas toros comerciais e de inpoimagé e de\ninprmagol em escale mundial: compressião espago-tempo.",
+          "variant_geometry": {
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "offset_x": 0.0,
+            "offset_y": 0.0,
+            "rotation_deg": 0.0
+          },
+          "ref_chars": 215,
+          "hyp_chars": 226,
+          "cer": 0.2186046511627907,
+          "wer": 0.6774193548387096,
+          "exact_match": false,
+          "precision": 0.8097345132743363,
+          "recall": 0.8511627906976744,
+          "f1": 0.8299319727891157,
+          "cer_normalized": 0.21226415094339623,
+          "wer_normalized": 0.6774193548387096,
+          "exact_match_normalized": false,
+          "substitutions": 28,
+          "deletions": 4,
+          "insertions": 15,
+          "matches": 183
+        },
+        {
+          "engine": "ppocr-v6-medium",
+          "variant": "original",
+          "sample_id": 17,
+          "language": "es",
+          "image": "IMG_017.JPG.JPG",
+          "image_hash": "571d2c8fc1b53dfeb975af658123e0028a7a0f9f009de3a78fdc4f2578555990",
+          "image_width": 736,
+          "image_height": 734,
+          "reference": "\"La risa no tiene tiempo, \n-luisman\nla imaginación \nno tiene edad \ny los sueños son para siempre\".\n\t\tWalt Disney",
+          "status": "ok",
+          "error": "",
+          "latency_ms": 13484.8,
+          "load_ms": 766.8,
+          "engine_version": "paddleocr 3.7.0 · paddlepaddle 3.3.1 · paddlex 3.7.2 · det=PP-OCRv6_medium_det · rec=PP-OCRv6_medium_rec · runtime paddlepaddle · device cpu",
+          "engine_lines": 6,
+          "ref_lines": 6,
+          "confidence": 0.961,
+          "hypothesis": "-luisman\nla imaginación\nno tiene edad\ny los suencs son\npara siempre\"\nWalt Disney",
+          "variant_geometry": {
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "offset_x": 0.0,
+            "offset_y": 0.0,
+            "rotation_deg": 0.0
+          },
+          "ref_chars": 112,
+          "hyp_chars": 80,
+          "cer": 0.3125,
+          "wer": 0.3684210526315789,
+          "exact_match": false,
+          "precision": 0.9625,
+          "recall": 0.6875,
+          "f1": 0.8020833333333334,
+          "cer_normalized": 0.2803738317757009,
+          "wer_normalized": 0.3684210526315789,
+          "exact_match_normalized": false,
+          "substitutions": 3,
+          "deletions": 32,
+          "insertions": 0,
+          "matches": 77
+        },
+        {
+          "engine": "ppocr-v6-medium",
+          "variant": "original",
+          "sample_id": 18,
+          "language": "pt",
+          "image": "IMG_018.JPG.jpg",
+          "image_hash": "cd41400e787fc5f3587079bf1eb9ac5a38836bd34ca6cafb04ca34da98847888",
+          "image_width": 695,
+          "image_height": 533,
+          "reference": "Entre ter e ser, \nprefiro ser. A essência \ntem valor, as coisas\ntem preço. Todo mundo pode ter\no que você tem, mas ninguém \npode ser o que você é.",
+          "status": "ok",
+          "error": "",
+          "latency_ms": 13339.1,
+          "load_ms": 766.8,
+          "engine_version": "paddleocr 3.7.0 · paddlepaddle 3.3.1 · paddlex 3.7.2 · det=PP-OCRv6_medium_det · rec=PP-OCRv6_medium_rec · runtime paddlepaddle · device cpu",
+          "engine_lines": 7,
+          "ref_lines": 6,
+          "confidence": 0.9685,
+          "hypothesis": "pode ser o que vocé e. tem, mas ninguem podé ter v que vocé Entre ter e ser, tem preco. Todo mundo tem valor, as coisas prefiro ser. Aessência",
+          "variant_geometry": {
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "offset_x": 0.0,
+            "offset_y": 0.0,
+            "rotation_deg": 0.0
+          },
+          "ref_chars": 146,
+          "hyp_chars": 142,
+          "cer": 0.726027397260274,
+          "wer": 1.0,
+          "exact_match": false,
+          "precision": 0.4014084507042254,
+          "recall": 0.3904109589041096,
+          "f1": 0.3958333333333333,
+          "cer_normalized": 0.7412587412587412,
+          "wer_normalized": 1.0,
+          "exact_match_normalized": false,
+          "substitutions": 68,
+          "deletions": 21,
+          "insertions": 17,
+          "matches": 57
+        },
+        {
+          "engine": "ppocr-v6-medium",
+          "variant": "original",
+          "sample_id": 23,
+          "language": "es",
+          "image": "IMG_023.JPG",
+          "image_hash": "a60601ac88052debe55eb34db66e12f5b19304d7451121c2df1ac62797b04afe",
+          "image_width": 236,
+          "image_height": 304,
+          "reference": "\"Solo hay dos maneras \nde vivir tu vida. \nUna de ellas es,\nComo si nada fuera \nun milagro y la otra es \nComo si todo fuera un Milagro\"\n\nAlbert Einstein \nFísico alemán\nJean Ladera",
+          "status": "ok",
+          "error": "",
+          "latency_ms": 9129.4,
+          "load_ms": 766.8,
+          "engine_version": "paddleocr 3.7.0 · paddlepaddle 3.3.1 · paddlex 3.7.2 · det=PP-OCRv6_medium_det · rec=PP-OCRv6_medium_rec · runtime paddlepaddle · device cpu",
+          "engine_lines": 10,
+          "ref_lines": 9,
+          "confidence": 0.9745,
+          "hypothesis": "\"Solo hay dos maneras\nde vivir tu vida\nUna de ellas es,\nComo si nada fuera un\nmilagro y la otra es\nComo si todo fuera un\nMilagro\nAlbert Einstein\nFisico alemán\nJeanLadera",
+          "variant_geometry": {
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "offset_x": 0.0,
+            "offset_y": 0.0,
+            "rotation_deg": 0.0
+          },
+          "ref_chars": 178,
+          "hyp_chars": 169,
+          "cer": 0.06741573033707865,
+          "wer": 0.14705882352941177,
+          "exact_match": false,
+          "precision": 0.9822485207100592,
+          "recall": 0.9325842696629213,
+          "f1": 0.956772334293948,
+          "cer_normalized": 0.046242774566473986,
+          "wer_normalized": 0.14705882352941177,
+          "exact_match_normalized": false,
+          "substitutions": 3,
+          "deletions": 9,
+          "insertions": 0,
+          "matches": 166
+        },
+        {
+          "engine": "ppocr-v6-medium",
+          "variant": "original",
+          "sample_id": 24,
+          "language": "fr",
+          "image": "IMG_024.JPG",
+          "image_hash": "ad0e36af176e80586e2dd2b326d78db56d6d79baa012b6a399616f5c1b43f4d4",
+          "image_width": 724,
+          "image_height": 724,
+          "reference": "La natune est le cadeau le plus précieux de la \nTenne. Elle nous entoune de beauté, d'harmonie \net de vie. Des rayons donés du soleil matinal à la \ndouce leven angentée de la lune, chaque aspect \nde la natune neflite l'émerveillement et la sénérité. \nLes fonets vendoyantes, les niviènes qui coulent, les \nmontagnes majestueuses, les Fleurs colorées, les\net le chant des oiseaux créent un monde à la\nFois enchanteur et inspinant. La nature n'est \npas seulement belle, elle est aussi essentielle à \nnotre existence. Elle nous Fourmit l'ain frais\nque nous nespinons, l'eau. purme que nous burons\nle sol fentile qui produit notre nourniture et\nd'innombrables resounces qui soutiennet la vie.\nLes saisons appontant divensité et charme au \nmonde natural. Le printemps courne la fenne\nde fleurs et de nenouveau, l'été apponte chaleun et abondance, \nl'automne colone les paysages \nde feintes dorées, et l'hiver les necouvne d'um\nvoile de calme et de beauté.",
+          "status": "ok",
+          "error": "",
+          "latency_ms": 13724.7,
+          "load_ms": 766.8,
+          "engine_version": "paddleocr 3.7.0 · paddlepaddle 3.3.1 · paddlex 3.7.2 · det=PP-OCRv6_medium_det · rec=PP-OCRv6_medium_rec · runtime paddlepaddle · device cpu",
+          "engine_lines": 5,
+          "ref_lines": 20,
+          "confidence": 0.8624,
+          "hypothesis": "A a Bb bc Dd Ee Ff\nGgHhIiJjKkLl\nMm Nn Oo PpQ q Rr\nSs T t U u Nv W w b x\nYyZz1234567890",
+          "variant_geometry": {
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "offset_x": 0.0,
+            "offset_y": 0.0,
+            "rotation_deg": 0.0
+          },
+          "ref_chars": 950,
+          "hyp_chars": 86,
+          "cer": 0.9515789473684211,
+          "wer": 1.0,
+          "exact_match": false,
+          "precision": 0.5348837209302325,
+          "recall": 0.04842105263157895,
+          "f1": 0.0888030888030888,
+          "cer_normalized": 0.9510117145899893,
+          "wer_normalized": 1.0,
+          "exact_match_normalized": false,
+          "substitutions": 40,
+          "deletions": 864,
+          "insertions": 0,
+          "matches": 46
+        },
+        {
+          "engine": "ppocr-v6-medium",
+          "variant": "original",
+          "sample_id": 25,
+          "language": "en",
+          "image": "IMG_025.PNG.png",
+          "image_hash": "b2992f43c46c7784d57f24260c4de4110496e1dddbda1cf91393e10464801540",
+          "image_width": 605,
+          "image_height": 627,
+          "reference": "Ta secede from the Union and set up another\ngovernment would cause war.\nIf go to war with the United \nStates, you wice never you as she has the money conquer her, \nand the men. \nIf she does not whip you by guns, powder, and steel, she wice starve \nyou to death. -Sam Houston.",
+          "status": "ok",
+          "error": "",
+          "latency_ms": 11513.9,
+          "load_ms": 766.8,
+          "engine_version": "paddleocr 3.7.0 · paddlepaddle 3.3.1 · paddlex 3.7.2 · det=PP-OCRv6_medium_det · rec=PP-OCRv6_medium_rec · runtime paddlepaddle · device cpu",
+          "engine_lines": 6,
+          "ref_lines": 7,
+          "confidence": 0.8576,
+          "hypothesis": "GHJIXL\nMNOPLRST\n4878XY2\nabcdefghisklm\nnopgrstuvxy\n123y56g8g0",
+          "variant_geometry": {
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "offset_x": 0.0,
+            "offset_y": 0.0,
+            "rotation_deg": 0.0
+          },
+          "ref_chars": 275,
+          "hyp_chars": 60,
+          "cer": 0.9309090909090909,
+          "wer": 1.0,
+          "exact_match": false,
+          "precision": 0.31666666666666665,
+          "recall": 0.06909090909090909,
+          "f1": 0.11343283582089553,
+          "cer_normalized": 0.9298892988929889,
+          "wer_normalized": 1.0,
+          "exact_match_normalized": false,
+          "substitutions": 41,
+          "deletions": 215,
+          "insertions": 0,
+          "matches": 19
+        },
+        {
+          "engine": "ppocr-v6-medium",
+          "variant": "original",
+          "sample_id": 27,
+          "language": "unknown",
+          "image": "IMG_027.JPG",
+          "image_hash": "9ec0b50e5fd520f463c256864e87dcd323d87030e072cf8e179b37a446c03bd5",
+          "image_width": 1003,
+          "image_height": 1568,
+          "reference": "                 LITTERA DABREVI\n\n\n     A a b c d e e f g g h i k l m n o p q r s s t u x y z\n             ~: Marcus Antonius Casanova :~\n\n\tPierij vates, laudem sí opera ista merentur,\n\tPraxiteli nostro carmina pauca date.\n\tNon placet hoc; nostri pietas laudanda Coryti est;\n\tQui dicat haec; nisí vos forsan utruqe monet;\n\tDebetis saltem Dijs carmina, ni quoque, et istis\n\tIlla datis, iam nos mollia saxa sumus.\n\n \tAa Bb C c d D Ee Ff  Gg Hh Ii\n        K Ll Mm Nn O Pp Qq R R S\n        S Tt U Vv X X Y Z & F & r & r\n\n\n       Ludovicus vicentinus scribebat Romae anno\n\n                    salutis MDXXIIII\n\n\n       Dilecto filio Ludovico de Henricis laico\n\n              Vicentino familiari nostro.",
+          "status": "ok",
+          "error": "",
+          "latency_ms": 40261.5,
+          "load_ms": 766.8,
+          "engine_version": "paddleocr 3.7.0 · paddlepaddle 3.3.1 · paddlex 3.7.2 · det=PP-OCRv6_medium_det · rec=PP-OCRv6_medium_rec · runtime paddlepaddle · device cpu",
+          "engine_lines": 16,
+          "ref_lines": 16,
+          "confidence": 0.9565,
+          "hypothesis": "LITTERA DABREVI\nAabcdeefgghiklmnopqrstuxyz\n~: MarcusAntonius (asanova:~\nPierij vates, laudem fopera ista merentur,\nPraxiteli nostro carmina pauca date.\nNon placet hoc; nostri pietas laudanda Coryti est;\nui dicat hæc; nisi vos forsan utruge monet;\nDebetis Saltem Dijs carmina,niquod,et istis\nIlla datis, iam nos mollia Saxa sumus.\nAABBCCDDEEJFGGHHJ1\nKLLMMNNOPPOPRRS\nSTTUVYXXYZ&ERAR\nLudovicus vicentinus Scribebat Romae anno\nfalutis MDXXIIII\nDilecto filio Ludovico de Henricis laico\nVicentino familiari nostro.",
+          "variant_geometry": {
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "offset_x": 0.0,
+            "offset_y": 0.0,
+            "rotation_deg": 0.0
+          },
+          "ref_chars": 697,
+          "hyp_chars": 508,
+          "cer": 0.3170731707317073,
+          "wer": 0.625,
+          "exact_match": false,
+          "precision": 0.937007874015748,
+          "recall": 0.6829268292682927,
+          "f1": 0.7900414937759337,
+          "cer_normalized": 0.19185059422750425,
+          "wer_normalized": 0.625,
+          "exact_match_normalized": false,
+          "substitutions": 32,
+          "deletions": 189,
+          "insertions": 0,
+          "matches": 476
+        }
+      ]
+    }
+  ]
+}

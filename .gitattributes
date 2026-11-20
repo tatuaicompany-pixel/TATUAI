@@ -1,0 +1,11 @@
+# Scripts do Windows com fim de linha CRLF (o PowerShell 5.1 e o cmd.exe esperam isso).
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.vbs text eol=crlf
+# Binários
+*.png binary
+*.ico binary
+*.jpg binary
+*.wav binary
+*.pdf binary

@@ -1,0 +1,12 @@
+# Motores do TATU'AI LENS NEXT dentro do TATUAI OCR (ver ocr_engine/lens/).
+# Versões fixadas pelo lock do LENS NEXT: pip install -r requirements-lens.txt -c "..\..\LENS NEXT(vfinal)\requirements.lock.txt"
+# O código (pacote lens_next) é encontrado em "LENS NEXT(vfinal)\src" ao lado deste projeto, ou via LENS_NEXT_SRC.
+# Os pesos PP-OCRv5 ficam em %USERPROFILE%\.tatuai\lens-next\models (ou LENS_NEXT_MODELS).
+onnxruntime
+rapidocr
+opencv-python-headless
+pyclipper
+PyYAML
+pydantic
+numpy
+pillow

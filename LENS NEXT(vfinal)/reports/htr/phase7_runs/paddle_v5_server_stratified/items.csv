@@ -1,0 +1,64 @@
+cer,cer_normalized,confidence,deletions,engine,engine_lines,engine_version,error,exact_match,exact_match_normalized,f1,hyp_chars,image,image_hash,image_height,image_width,insertions,language,latency_ms,load_ms,matches,precision,recall,ref_chars,ref_lines,sample_id,status,substitutions,variant,variant_geometry,wer,wer_normalized,reference,hypothesis
+0.36082474226804123,0.3333333333333333,0.8834,25,ppocr-v5-server,7,paddleocr 3.7.0 · paddlepaddle 3.3.1 · paddlex 3.7.2 · det=PP-OCRv5_server_det · rec=PP-OCRv5_server_rec · runtime paddlepaddle · device cpu,,False,False,0.7337278106508877,72,IMG_0001.JPG.jpeg,34cd9832b4013738349c43b0a0b6de8fbfa45b726225173e73fa93a3e5bd296f,1200,1600,0,unknown,98865.0,1070.7,62,0.8611111111111112,0.6391752577319587,97,7,1,ok,10,original,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.8095238095238095,0.8095238095238095,"ABCDEFGHIJ 
+KLMNOPQRSTUV 
+WXYZ 
+
+abcdefghij
+klmnopqrstuv
+wxyz 
+
+... * ,; : / , ~ + () ? - _ ! . =","ABCDEFGHiJ
+KLMNOPQRSTUV
+WXYZ
+abcdefghij
+klmnopqrstuv
+Wxyz
+*，/，~+11？--10="
+0.19469026548672566,0.18584070796460178,0.8072,3,ppocr-v5-server,16,paddleocr 3.7.0 · paddlepaddle 3.3.1 · paddlex 3.7.2 · det=PP-OCRv5_server_det · rec=PP-OCRv5_server_rec · runtime paddlepaddle · device cpu,,False,False,0.8214285714285715,111,IMG_008.JPG.jpeg,89672e8ab6f8e64761e560380c0b1c3078ba453a2da28db7852d118950ff3767,504,1599,1,pt,77762.6,1070.7,92,0.8288288288288288,0.8141592920353983,113,2,8,ok,18,original,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.6842105263157895,0.6842105263157895,"② Biblioteca de anúncios (pesquisar cria-tivos que já estão rodando à mais de 1 semana).
+③ Modelagem do criativo.","2 Biblisteca de anincies  (pesquisar cria-
+πwo que gū ustas redande à mais de1
+semana).
+3 medelagem do criativo"
+0.028169014084507043,0.0,0.9779,2,ppocr-v5-server,5,paddleocr 3.7.0 · paddlepaddle 3.3.1 · paddlex 3.7.2 · det=PP-OCRv5_server_det · rec=PP-OCRv5_server_rec · runtime paddlepaddle · device cpu,,False,True,0.9857142857142858,69,IMG_010.JPG.jpeg,56548c2209808a90c79c75351e56a7e58559a04c72ffb4240e4ed1127ede516d,394,536,0,en,25299.3,1070.7,69,1.0,0.971830985915493,71,5,10,ok,0,original,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.0,0.0,"If you could teach 
+every child one 
+value, what would
+it be?
+One word.","If you could teach
+every child one
+value, what would
+it be?
+One word."
+0.32142857142857145,0.308411214953271,0.8624,20,ppocr-v5-server,7,paddleocr 3.7.0 · paddlepaddle 3.3.1 · paddlex 3.7.2 · det=PP-OCRv5_server_det · rec=PP-OCRv5_server_rec · runtime paddlepaddle · device cpu,,False,False,0.7981220657276994,101,IMG_017.JPG.JPG,571d2c8fc1b53dfeb975af658123e0028a7a0f9f009de3a78fdc4f2578555990,734,736,9,es,42077.1,1070.7,85,0.8415841584158416,0.7589285714285714,112,6,17,ok,7,original,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",0.5789473684210527,0.5789473684210527,"""La risa no tiene tiempo, 
+-luisman
+la imaginación 
+no tiene edad 
+y los sueños son para siempre"".
+		Walt Disney","Ia pisa n tin tiempr, la imaginacion -luisman
+no tiene edad
+y los suis son
+para siempre?
+Wallt Disney"
+0.9694736842105263,0.9691160809371672,0.8058,883,ppocr-v5-server,5,paddleocr 3.7.0 · paddlepaddle 3.3.1 · paddlex 3.7.2 · det=PP-OCRv5_server_det · rec=PP-OCRv5_server_rec · runtime paddlepaddle · device cpu,,False,False,0.05703048180924287,67,IMG_024.JPG,ad0e36af176e80586e2dd2b326d78db56d6d79baa012b6a399616f5c1b43f4d4,724,724,0,fr,35237.4,1070.7,29,0.43283582089552236,0.030526315789473683,950,20,24,ok,38,original,"{'scale_x': 1.0, 'scale_y': 1.0, 'offset_x': 0.0, 'offset_y': 0.0, 'rotation_deg': 0.0}",1.0,1.0,"La natune est le cadeau le plus précieux de la 
+Tenne. Elle nous entoune de beauté, d'harmonie 
+et de vie. Des rayons donés du soleil matinal à la 
+douce leven angentée de la lune, chaque aspect 
+de la natune neflite l'émerveillement et la sénérité. 
+Les fonets vendoyantes, les niviènes qui coulent, les 
+montagnes majestueuses, les Fleurs colorées, les
+et le chant des oiseaux créent un monde à la
+Fois enchanteur et inspinant. La nature n'est 
+pas seulement belle, elle est aussi essentielle à 
+notre existence. Elle nous Fourmit l'ain frais
+que nous nespinons, l'eau. purme que nous burons
+le sol fentile qui produit notre nourniture et
+d'innombrables resounces qui soutiennet la vie.
+Les saisons appontant divensité et charme au 
+monde natural. Le printemps courne la fenne
+de fleurs et de nenouveau, l'été apponte chaleun et abondance, 
+l'automne colone les paysages 
+de feintes dorées, et l'hiver les necouvne d'um
+voile de calme et de beauté.","AaBbbc DdEe Ff
+Ggh IiJjKkLl
+MmNnOoPpQqRr
+SsTtUuNuWwx
+YyZz1234567890"

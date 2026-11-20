@@ -1,0 +1,38 @@
+# Configuração padrão do TATU'AI LENS NEXT (versionada).
+# Preferências do usuário ficam em <runtime>/data/settings.json e sobrepõem estes valores
+# somente nos campos editáveis (ver lens_next.config.EDITABLE_FIELDS).
+
+[server]
+host = "127.0.0.1"   # nunca expor fora da máquina local
+port = 8765          # o inicializador escolhe outra porta livre se esta estiver ocupada
+
+[limits]
+max_upload_mb = 50
+max_pdf_pages = 20
+max_image_megapixels = 80
+pdf_render_dpi = 200
+max_page_side_px = 4000
+preview_max_side_px = 2000
+
+[processing]
+device = "auto"                  # auto | cpu | gpu
+model_idle_unload_minutes = 10   # descarrega modelos ociosos para liberar RAM/VRAM
+stage_timeout_seconds = 300
+max_queued_jobs = 12             # tarefas aguardando na fila; acima disso o envio é recusado (429 queue_full)
+
+[language]
+candidates = ["pt", "en", "es", "fr", "de", "it"]
+
+[retention]
+documents_days = 7   # originais e imagens de página; 0 = somente durante a sessão
+results_days = 90    # textos e metadados de resultado
+
+[system]
+idle_shutdown_minutes = 5   # encerra o servidor sem interface aberta e sem tarefas; 0 desativa
+
+[llm]
+# Revisão textual por LLM remoto (Groq), posterior ao OCR — ADR-0008 e docs/ai/llm-postprocessing.md.
+# Desligada por padrão. Ligada, só envia o TEXTO reconhecido (nunca a imagem) após clique de consentimento
+# por documento, e cada envio fica em "Serviços remotos". A chave vem de GROQ_API_KEY ou do cofre local (DPAPI).
+enabled = false
+mode = "auto"      # auto | selective | contextual

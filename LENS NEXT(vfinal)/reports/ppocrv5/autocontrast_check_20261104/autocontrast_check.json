@@ -1,0 +1,1866 @@
+{
+ "summary": [
+  {
+   "split": "C",
+   "group": "arabic",
+   "variant": "photo",
+   "pages": 8,
+   "cer_with_autocontrast": 0.16255144032921812,
+   "cer_without": 0.1337448559670782
+  },
+  {
+   "split": "C",
+   "group": "cjk",
+   "variant": "photo",
+   "pages": 5,
+   "cer_with_autocontrast": 0.02142857142857143,
+   "cer_without": 0.014285714285714285
+  },
+  {
+   "split": "C",
+   "group": "cyrillic",
+   "variant": "photo",
+   "pages": 12,
+   "cer_with_autocontrast": 0.0021551724137931034,
+   "cer_without": 0.003232758620689655
+  },
+  {
+   "split": "C",
+   "group": "devanagari",
+   "variant": "photo",
+   "pages": 4,
+   "cer_with_autocontrast": 0.016194331983805668,
+   "cer_without": 0.020242914979757085
+  },
+  {
+   "split": "C",
+   "group": "greek",
+   "variant": "photo",
+   "pages": 2,
+   "cer_with_autocontrast": 0.0,
+   "cer_without": 0.00390625
+  },
+  {
+   "split": "C",
+   "group": "korean",
+   "variant": "photo",
+   "pages": 2,
+   "cer_with_autocontrast": 0.0875,
+   "cer_without": 0.0875
+  },
+  {
+   "split": "C",
+   "group": "latin",
+   "variant": "photo",
+   "pages": 20,
+   "cer_with_autocontrast": 0.008571428571428572,
+   "cer_without": 0.008571428571428572
+  },
+  {
+   "split": "C",
+   "group": "tamil",
+   "variant": "photo",
+   "pages": 1,
+   "cer_with_autocontrast": 0.0,
+   "cer_without": 0.0
+  },
+  {
+   "split": "C",
+   "group": "telugu",
+   "variant": "photo",
+   "pages": 1,
+   "cer_with_autocontrast": 0.05063291139240506,
+   "cer_without": 0.06329113924050633
+  },
+  {
+   "split": "C",
+   "group": "thai",
+   "variant": "photo",
+   "pages": 4,
+   "cer_with_autocontrast": 0.0,
+   "cer_without": 0.0
+  },
+  {
+   "split": "all",
+   "group": "arabic",
+   "variant": "photo",
+   "pages": 18,
+   "cer_with_autocontrast": 0.28347826086956524,
+   "cer_without": 0.19304347826086957
+  },
+  {
+   "split": "all",
+   "group": "cjk",
+   "variant": "photo",
+   "pages": 14,
+   "cer_with_autocontrast": 0.018475750577367205,
+   "cer_without": 0.018475750577367205
+  },
+  {
+   "split": "all",
+   "group": "cyrillic",
+   "variant": "photo",
+   "pages": 30,
+   "cer_with_autocontrast": 0.003411675511751327,
+   "cer_without": 0.00530705079605762
+  },
+  {
+   "split": "all",
+   "group": "devanagari",
+   "variant": "photo",
+   "pages": 9,
+   "cer_with_autocontrast": 0.03161397670549085,
+   "cer_without": 0.028286189683860232
+  },
+  {
+   "split": "all",
+   "group": "greek",
+   "variant": "photo",
+   "pages": 8,
+   "cer_with_autocontrast": 0.0,
+   "cer_without": 0.0012135922330097086
+  },
+  {
+   "split": "all",
+   "group": "korean",
+   "variant": "photo",
+   "pages": 5,
+   "cer_with_autocontrast": 0.0861244019138756,
+   "cer_without": 0.07177033492822966
+  },
+  {
+   "split": "all",
+   "group": "latin",
+   "variant": "photo",
+   "pages": 64,
+   "cer_with_autocontrast": 0.016230838593327322,
+   "cer_without": 0.01142170123234145
+  },
+  {
+   "split": "all",
+   "group": "tamil",
+   "variant": "photo",
+   "pages": 3,
+   "cer_with_autocontrast": 0.008438818565400843,
+   "cer_without": 0.008438818565400843
+  },
+  {
+   "split": "all",
+   "group": "telugu",
+   "variant": "photo",
+   "pages": 3,
+   "cer_with_autocontrast": 0.048458149779735685,
+   "cer_without": 0.048458149779735685
+  },
+  {
+   "split": "all",
+   "group": "thai",
+   "variant": "photo",
+   "pages": 8,
+   "cer_with_autocontrast": 0.0019230769230769232,
+   "cer_without": 0.0019230769230769232
+  },
+  {
+   "split": "dev",
+   "group": "arabic",
+   "variant": "photo",
+   "pages": 10,
+   "cer_with_autocontrast": 0.37198795180722893,
+   "cer_without": 0.23644578313253012
+  },
+  {
+   "split": "dev",
+   "group": "cjk",
+   "variant": "photo",
+   "pages": 9,
+   "cer_with_autocontrast": 0.017064846416382253,
+   "cer_without": 0.020477815699658702
+  },
+  {
+   "split": "dev",
+   "group": "cyrillic",
+   "variant": "photo",
+   "pages": 18,
+   "cer_with_autocontrast": 0.004093567251461989,
+   "cer_without": 0.006432748538011696
+  },
+  {
+   "split": "dev",
+   "group": "devanagari",
+   "variant": "photo",
+   "pages": 5,
+   "cer_with_autocontrast": 0.0423728813559322,
+   "cer_without": 0.03389830508474576
+  },
+  {
+   "split": "dev",
+   "group": "greek",
+   "variant": "photo",
+   "pages": 6,
+   "cer_with_autocontrast": 0.0,
+   "cer_without": 0.0
+  },
+  {
+   "split": "dev",
+   "group": "korean",
+   "variant": "photo",
+   "pages": 3,
+   "cer_with_autocontrast": 0.08527131782945736,
+   "cer_without": 0.06201550387596899
+  },
+  {
+   "split": "dev",
+   "group": "latin",
+   "variant": "photo",
+   "pages": 44,
+   "cer_with_autocontrast": 0.019762845849802372,
+   "cer_without": 0.012736056214317084
+  },
+  {
+   "split": "dev",
+   "group": "tamil",
+   "variant": "photo",
+   "pages": 2,
+   "cer_with_autocontrast": 0.012195121951219513,
+   "cer_without": 0.012195121951219513
+  },
+  {
+   "split": "dev",
+   "group": "telugu",
+   "variant": "photo",
+   "pages": 2,
+   "cer_with_autocontrast": 0.0472972972972973,
+   "cer_without": 0.04054054054054054
+  },
+  {
+   "split": "dev",
+   "group": "thai",
+   "variant": "photo",
+   "pages": 4,
+   "cer_with_autocontrast": 0.0033112582781456954,
+   "cer_without": 0.0033112582781456954
+  }
+ ],
+ "rows": [
+  {
+   "set": "ppocrv5_set",
+   "item": "pt-A1-f1-photo",
+   "split": "A",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 102,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "pt-A1-f2-photo",
+   "split": "A",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 102,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "pt-B1-f1-photo",
+   "split": "B",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 112,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "pt-B1-f2-photo",
+   "split": "B",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 112,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "pt-B2-f1-photo",
+   "split": "B",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 107,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "pt-B2-f2-photo",
+   "split": "B",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 107,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "es-A1-f1-photo",
+   "split": "A",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 92,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "es-A1-f2-photo",
+   "split": "A",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 92,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "es-B1-f1-photo",
+   "split": "B",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 112,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "es-B1-f2-photo",
+   "split": "B",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 112,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "es-B2-f1-photo",
+   "split": "B",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 113,
+   "edits_with": 1,
+   "edits_without": 2
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "es-B2-f2-photo",
+   "split": "B",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 113,
+   "edits_with": 1,
+   "edits_without": 1
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "fr-A1-f1-photo",
+   "split": "A",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 94,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "fr-A1-f2-photo",
+   "split": "A",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 94,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "fr-B1-f1-photo",
+   "split": "B",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 112,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "fr-B1-f2-photo",
+   "split": "B",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 112,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "fr-B2-f1-photo",
+   "split": "B",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 106,
+   "edits_with": 1,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "fr-B2-f2-photo",
+   "split": "B",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 106,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "de-A1-f1-photo",
+   "split": "A",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 108,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "de-A1-f2-photo",
+   "split": "A",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 108,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "de-B1-f1-photo",
+   "split": "B",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 116,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "de-B1-f2-photo",
+   "split": "B",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 116,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "it-A1-f1-photo",
+   "split": "A",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 113,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "it-A1-f2-photo",
+   "split": "A",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 113,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "it-B1-f1-photo",
+   "split": "B",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 112,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "it-B1-f2-photo",
+   "split": "B",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 112,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "pl-A1-f1-photo",
+   "split": "A",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 92,
+   "edits_with": 1,
+   "edits_without": 1
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "pl-A1-f2-photo",
+   "split": "A",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 92,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "pl-B1-f1-photo",
+   "split": "B",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 114,
+   "edits_with": 1,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "pl-B1-f2-photo",
+   "split": "B",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 114,
+   "edits_with": 2,
+   "edits_without": 2
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "tr-A1-f1-photo",
+   "split": "A",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 84,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "tr-A1-f2-photo",
+   "split": "A",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 84,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "tr-B1-f1-photo",
+   "split": "B",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 111,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "tr-B1-f2-photo",
+   "split": "B",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 111,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "vi-A1-f1-photo",
+   "split": "A",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 81,
+   "edits_with": 13,
+   "edits_without": 12
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "vi-A1-f2-photo",
+   "split": "A",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 81,
+   "edits_with": 12,
+   "edits_without": 11
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "vi-B1-f1-photo",
+   "split": "B",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 101,
+   "edits_with": 12,
+   "edits_without": 11
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "vi-B1-f2-photo",
+   "split": "B",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 101,
+   "edits_with": 42,
+   "edits_without": 13
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "cs-B1-f1-photo",
+   "split": "B",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 83,
+   "edits_with": 2,
+   "edits_without": 2
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "cs-B1-f2-photo",
+   "split": "B",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 83,
+   "edits_with": 2,
+   "edits_without": 3
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "en-A1-f1-photo",
+   "split": "A",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 89,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "en-A1-f2-photo",
+   "split": "A",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 89,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "en-B1-f1-photo",
+   "split": "B",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 123,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "en-B1-f2-photo",
+   "split": "B",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 123,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "ru-A1-f1-photo",
+   "split": "A",
+   "group": "cyrillic",
+   "variant": "photo",
+   "ref_chars": 100,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "ru-A1-f2-photo",
+   "split": "A",
+   "group": "cyrillic",
+   "variant": "photo",
+   "ref_chars": 100,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "ru-B1-f1-photo",
+   "split": "B",
+   "group": "cyrillic",
+   "variant": "photo",
+   "ref_chars": 110,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "ru-B1-f2-photo",
+   "split": "B",
+   "group": "cyrillic",
+   "variant": "photo",
+   "ref_chars": 110,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "ru-B2-f1-photo",
+   "split": "B",
+   "group": "cyrillic",
+   "variant": "photo",
+   "ref_chars": 104,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "ru-B2-f2-photo",
+   "split": "B",
+   "group": "cyrillic",
+   "variant": "photo",
+   "ref_chars": 104,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "uk-A1-f1-photo",
+   "split": "A",
+   "group": "cyrillic",
+   "variant": "photo",
+   "ref_chars": 78,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "uk-A1-f2-photo",
+   "split": "A",
+   "group": "cyrillic",
+   "variant": "photo",
+   "ref_chars": 78,
+   "edits_with": 1,
+   "edits_without": 1
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "uk-B1-f1-photo",
+   "split": "B",
+   "group": "cyrillic",
+   "variant": "photo",
+   "ref_chars": 106,
+   "edits_with": 1,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "uk-B1-f2-photo",
+   "split": "B",
+   "group": "cyrillic",
+   "variant": "photo",
+   "ref_chars": 106,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "bg-B1-f1-photo",
+   "split": "B",
+   "group": "cyrillic",
+   "variant": "photo",
+   "ref_chars": 93,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "bg-B1-f2-photo",
+   "split": "B",
+   "group": "cyrillic",
+   "variant": "photo",
+   "ref_chars": 93,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "sr-B1-f1-photo",
+   "split": "B",
+   "group": "cyrillic",
+   "variant": "photo",
+   "ref_chars": 91,
+   "edits_with": 0,
+   "edits_without": 2
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "sr-B1-f2-photo",
+   "split": "B",
+   "group": "cyrillic",
+   "variant": "photo",
+   "ref_chars": 91,
+   "edits_with": 0,
+   "edits_without": 1
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "kk-B1-f1-photo",
+   "split": "B",
+   "group": "cyrillic",
+   "variant": "photo",
+   "ref_chars": 83,
+   "edits_with": 1,
+   "edits_without": 2
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "kk-B1-f2-photo",
+   "split": "B",
+   "group": "cyrillic",
+   "variant": "photo",
+   "ref_chars": 83,
+   "edits_with": 4,
+   "edits_without": 5
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "mn-B1-f1-photo",
+   "split": "B",
+   "group": "cyrillic",
+   "variant": "photo",
+   "ref_chars": 90,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "mn-B1-f2-photo",
+   "split": "B",
+   "group": "cyrillic",
+   "variant": "photo",
+   "ref_chars": 90,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "el-A1-f1-photo",
+   "split": "A",
+   "group": "greek",
+   "variant": "photo",
+   "ref_chars": 74,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "el-A1-f2-photo",
+   "split": "A",
+   "group": "greek",
+   "variant": "photo",
+   "ref_chars": 74,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "el-B1-f1-photo",
+   "split": "B",
+   "group": "greek",
+   "variant": "photo",
+   "ref_chars": 112,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "el-B1-f2-photo",
+   "split": "B",
+   "group": "greek",
+   "variant": "photo",
+   "ref_chars": 112,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "el-B2-f1-photo",
+   "split": "B",
+   "group": "greek",
+   "variant": "photo",
+   "ref_chars": 98,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "el-B2-f2-photo",
+   "split": "B",
+   "group": "greek",
+   "variant": "photo",
+   "ref_chars": 98,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "ar-A1-f1-photo",
+   "split": "A",
+   "group": "arabic",
+   "variant": "photo",
+   "ref_chars": 88,
+   "edits_with": 21,
+   "edits_without": 9
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "ar-A1-f2-photo",
+   "split": "A",
+   "group": "arabic",
+   "variant": "photo",
+   "ref_chars": 88,
+   "edits_with": 32,
+   "edits_without": 3
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "ar-B1-f1-photo",
+   "split": "B",
+   "group": "arabic",
+   "variant": "photo",
+   "ref_chars": 84,
+   "edits_with": 33,
+   "edits_without": 18
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "ar-B1-f2-photo",
+   "split": "B",
+   "group": "arabic",
+   "variant": "photo",
+   "ref_chars": 84,
+   "edits_with": 59,
+   "edits_without": 31
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "ar-B2-f1-photo",
+   "split": "B",
+   "group": "arabic",
+   "variant": "photo",
+   "ref_chars": 55,
+   "edits_with": 4,
+   "edits_without": 4
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "ar-B2-f2-photo",
+   "split": "B",
+   "group": "arabic",
+   "variant": "photo",
+   "ref_chars": 55,
+   "edits_with": 48,
+   "edits_without": 46
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "fa-B1-f1-photo",
+   "split": "B",
+   "group": "arabic",
+   "variant": "photo",
+   "ref_chars": 48,
+   "edits_with": 6,
+   "edits_without": 9
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "fa-B1-f2-photo",
+   "split": "B",
+   "group": "arabic",
+   "variant": "photo",
+   "ref_chars": 48,
+   "edits_with": 6,
+   "edits_without": 5
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "ur-B1-f1-photo",
+   "split": "B",
+   "group": "arabic",
+   "variant": "photo",
+   "ref_chars": 57,
+   "edits_with": 18,
+   "edits_without": 16
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "ur-B1-f2-photo",
+   "split": "B",
+   "group": "arabic",
+   "variant": "photo",
+   "ref_chars": 57,
+   "edits_with": 20,
+   "edits_without": 16
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "hi-A1-f1-photo",
+   "split": "A",
+   "group": "devanagari",
+   "variant": "photo",
+   "ref_chars": 99,
+   "edits_with": 9,
+   "edits_without": 6
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "hi-B1-f1-photo",
+   "split": "B",
+   "group": "devanagari",
+   "variant": "photo",
+   "ref_chars": 75,
+   "edits_with": 1,
+   "edits_without": 1
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "hi-B2-f1-photo",
+   "split": "B",
+   "group": "devanagari",
+   "variant": "photo",
+   "ref_chars": 57,
+   "edits_with": 1,
+   "edits_without": 1
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "mr-B1-f1-photo",
+   "split": "B",
+   "group": "devanagari",
+   "variant": "photo",
+   "ref_chars": 68,
+   "edits_with": 4,
+   "edits_without": 2
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "ne-B1-f1-photo",
+   "split": "B",
+   "group": "devanagari",
+   "variant": "photo",
+   "ref_chars": 55,
+   "edits_with": 0,
+   "edits_without": 2
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "ta-A1-f1-photo",
+   "split": "A",
+   "group": "tamil",
+   "variant": "photo",
+   "ref_chars": 83,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "ta-B1-f1-photo",
+   "split": "B",
+   "group": "tamil",
+   "variant": "photo",
+   "ref_chars": 81,
+   "edits_with": 2,
+   "edits_without": 2
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "te-A1-f1-photo",
+   "split": "A",
+   "group": "telugu",
+   "variant": "photo",
+   "ref_chars": 59,
+   "edits_with": 4,
+   "edits_without": 3
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "te-B1-f1-photo",
+   "split": "B",
+   "group": "telugu",
+   "variant": "photo",
+   "ref_chars": 89,
+   "edits_with": 3,
+   "edits_without": 3
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "th-A1-f1-photo",
+   "split": "A",
+   "group": "thai",
+   "variant": "photo",
+   "ref_chars": 94,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "th-A1-f2-photo",
+   "split": "A",
+   "group": "thai",
+   "variant": "photo",
+   "ref_chars": 94,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "th-B1-f1-photo",
+   "split": "B",
+   "group": "thai",
+   "variant": "photo",
+   "ref_chars": 57,
+   "edits_with": 1,
+   "edits_without": 1
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "th-B1-f2-photo",
+   "split": "B",
+   "group": "thai",
+   "variant": "photo",
+   "ref_chars": 57,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "ko-A1-f1-photo",
+   "split": "A",
+   "group": "korean",
+   "variant": "photo",
+   "ref_chars": 56,
+   "edits_with": 2,
+   "edits_without": 2
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "ko-B1-f1-photo",
+   "split": "B",
+   "group": "korean",
+   "variant": "photo",
+   "ref_chars": 34,
+   "edits_with": 4,
+   "edits_without": 3
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "ko-B2-f1-photo",
+   "split": "B",
+   "group": "korean",
+   "variant": "photo",
+   "ref_chars": 39,
+   "edits_with": 5,
+   "edits_without": 3
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "zh-Hans-A1-f1-photo",
+   "split": "A",
+   "group": "cjk",
+   "variant": "photo",
+   "ref_chars": 34,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "zh-Hans-A1-f2-photo",
+   "split": "A",
+   "group": "cjk",
+   "variant": "photo",
+   "ref_chars": 34,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "zh-Hans-B1-f1-photo",
+   "split": "B",
+   "group": "cjk",
+   "variant": "photo",
+   "ref_chars": 28,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "zh-Hans-B1-f2-photo",
+   "split": "B",
+   "group": "cjk",
+   "variant": "photo",
+   "ref_chars": 28,
+   "edits_with": 1,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "zh-Hant-B1-f1-photo",
+   "split": "B",
+   "group": "cjk",
+   "variant": "photo",
+   "ref_chars": 33,
+   "edits_with": 3,
+   "edits_without": 4
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "ja-A1-f1-photo",
+   "split": "A",
+   "group": "cjk",
+   "variant": "photo",
+   "ref_chars": 35,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "ja-A1-f2-photo",
+   "split": "A",
+   "group": "cjk",
+   "variant": "photo",
+   "ref_chars": 35,
+   "edits_with": 0,
+   "edits_without": 1
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "ja-B1-f1-photo",
+   "split": "B",
+   "group": "cjk",
+   "variant": "photo",
+   "ref_chars": 33,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set",
+   "item": "ja-B1-f2-photo",
+   "split": "B",
+   "group": "cjk",
+   "variant": "photo",
+   "ref_chars": 33,
+   "edits_with": 1,
+   "edits_without": 1
+  },
+  {
+   "set": "ppocrv5_set_C",
+   "item": "pt-C1-f1-photo",
+   "split": "C",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 153,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set_C",
+   "item": "pt-C1-f2-photo",
+   "split": "C",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 153,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set_C",
+   "item": "es-C1-f1-photo",
+   "split": "C",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 140,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set_C",
+   "item": "es-C1-f2-photo",
+   "split": "C",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 140,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set_C",
+   "item": "fr-C1-f1-photo",
+   "split": "C",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 129,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set_C",
+   "item": "fr-C1-f2-photo",
+   "split": "C",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 129,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set_C",
+   "item": "de-C1-f1-photo",
+   "split": "C",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 87,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set_C",
+   "item": "de-C1-f2-photo",
+   "split": "C",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 87,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set_C",
+   "item": "it-C1-f1-photo",
+   "split": "C",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 86,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set_C",
+   "item": "it-C1-f2-photo",
+   "split": "C",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 86,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set_C",
+   "item": "pl-C1-f1-photo",
+   "split": "C",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 94,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set_C",
+   "item": "pl-C1-f2-photo",
+   "split": "C",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 94,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set_C",
+   "item": "tr-C1-f1-photo",
+   "split": "C",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 92,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set_C",
+   "item": "tr-C1-f2-photo",
+   "split": "C",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 92,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set_C",
+   "item": "vi-C1-f1-photo",
+   "split": "C",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 69,
+   "edits_with": 9,
+   "edits_without": 9
+  },
+  {
+   "set": "ppocrv5_set_C",
+   "item": "vi-C1-f2-photo",
+   "split": "C",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 69,
+   "edits_with": 9,
+   "edits_without": 9
+  },
+  {
+   "set": "ppocrv5_set_C",
+   "item": "cs-C1-f1-photo",
+   "split": "C",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 72,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set_C",
+   "item": "cs-C1-f2-photo",
+   "split": "C",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 72,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set_C",
+   "item": "en-C1-f1-photo",
+   "split": "C",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 128,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set_C",
+   "item": "en-C1-f2-photo",
+   "split": "C",
+   "group": "latin",
+   "variant": "photo",
+   "ref_chars": 128,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set_C",
+   "item": "ru-C1-f1-photo",
+   "split": "C",
+   "group": "cyrillic",
+   "variant": "photo",
+   "ref_chars": 135,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set_C",
+   "item": "ru-C1-f2-photo",
+   "split": "C",
+   "group": "cyrillic",
+   "variant": "photo",
+   "ref_chars": 135,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set_C",
+   "item": "uk-C1-f1-photo",
+   "split": "C",
+   "group": "cyrillic",
+   "variant": "photo",
+   "ref_chars": 66,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set_C",
+   "item": "uk-C1-f2-photo",
+   "split": "C",
+   "group": "cyrillic",
+   "variant": "photo",
+   "ref_chars": 66,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set_C",
+   "item": "bg-C1-f1-photo",
+   "split": "C",
+   "group": "cyrillic",
+   "variant": "photo",
+   "ref_chars": 71,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set_C",
+   "item": "bg-C1-f2-photo",
+   "split": "C",
+   "group": "cyrillic",
+   "variant": "photo",
+   "ref_chars": 71,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set_C",
+   "item": "sr-C1-f1-photo",
+   "split": "C",
+   "group": "cyrillic",
+   "variant": "photo",
+   "ref_chars": 74,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set_C",
+   "item": "sr-C1-f2-photo",
+   "split": "C",
+   "group": "cyrillic",
+   "variant": "photo",
+   "ref_chars": 74,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set_C",
+   "item": "kk-C1-f1-photo",
+   "split": "C",
+   "group": "cyrillic",
+   "variant": "photo",
+   "ref_chars": 59,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set_C",
+   "item": "kk-C1-f2-photo",
+   "split": "C",
+   "group": "cyrillic",
+   "variant": "photo",
+   "ref_chars": 59,
+   "edits_with": 2,
+   "edits_without": 3
+  },
+  {
+   "set": "ppocrv5_set_C",
+   "item": "mn-C1-f1-photo",
+   "split": "C",
+   "group": "cyrillic",
+   "variant": "photo",
+   "ref_chars": 59,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set_C",
+   "item": "mn-C1-f2-photo",
+   "split": "C",
+   "group": "cyrillic",
+   "variant": "photo",
+   "ref_chars": 59,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set_C",
+   "item": "el-C1-f1-photo",
+   "split": "C",
+   "group": "greek",
+   "variant": "photo",
+   "ref_chars": 128,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set_C",
+   "item": "el-C1-f2-photo",
+   "split": "C",
+   "group": "greek",
+   "variant": "photo",
+   "ref_chars": 128,
+   "edits_with": 0,
+   "edits_without": 1
+  },
+  {
+   "set": "ppocrv5_set_C",
+   "item": "ar-C1-f1-photo",
+   "split": "C",
+   "group": "arabic",
+   "variant": "photo",
+   "ref_chars": 69,
+   "edits_with": 11,
+   "edits_without": 4
+  },
+  {
+   "set": "ppocrv5_set_C",
+   "item": "ar-C1-f2-photo",
+   "split": "C",
+   "group": "arabic",
+   "variant": "photo",
+   "ref_chars": 69,
+   "edits_with": 6,
+   "edits_without": 3
+  },
+  {
+   "set": "ppocrv5_set_C",
+   "item": "ar-C2-f1-photo",
+   "split": "C",
+   "group": "arabic",
+   "variant": "photo",
+   "ref_chars": 58,
+   "edits_with": 6,
+   "edits_without": 5
+  },
+  {
+   "set": "ppocrv5_set_C",
+   "item": "ar-C2-f2-photo",
+   "split": "C",
+   "group": "arabic",
+   "variant": "photo",
+   "ref_chars": 58,
+   "edits_with": 7,
+   "edits_without": 5
+  },
+  {
+   "set": "ppocrv5_set_C",
+   "item": "fa-C1-f1-photo",
+   "split": "C",
+   "group": "arabic",
+   "variant": "photo",
+   "ref_chars": 56,
+   "edits_with": 7,
+   "edits_without": 7
+  },
+  {
+   "set": "ppocrv5_set_C",
+   "item": "fa-C1-f2-photo",
+   "split": "C",
+   "group": "arabic",
+   "variant": "photo",
+   "ref_chars": 56,
+   "edits_with": 6,
+   "edits_without": 7
+  },
+  {
+   "set": "ppocrv5_set_C",
+   "item": "ur-C1-f1-photo",
+   "split": "C",
+   "group": "arabic",
+   "variant": "photo",
+   "ref_chars": 60,
+   "edits_with": 19,
+   "edits_without": 17
+  },
+  {
+   "set": "ppocrv5_set_C",
+   "item": "ur-C1-f2-photo",
+   "split": "C",
+   "group": "arabic",
+   "variant": "photo",
+   "ref_chars": 60,
+   "edits_with": 17,
+   "edits_without": 17
+  },
+  {
+   "set": "ppocrv5_set_C",
+   "item": "hi-C1-f1-photo",
+   "split": "C",
+   "group": "devanagari",
+   "variant": "photo",
+   "ref_chars": 76,
+   "edits_with": 1,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set_C",
+   "item": "hi-C2-f1-photo",
+   "split": "C",
+   "group": "devanagari",
+   "variant": "photo",
+   "ref_chars": 59,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set_C",
+   "item": "mr-C1-f1-photo",
+   "split": "C",
+   "group": "devanagari",
+   "variant": "photo",
+   "ref_chars": 57,
+   "edits_with": 2,
+   "edits_without": 1
+  },
+  {
+   "set": "ppocrv5_set_C",
+   "item": "ne-C1-f1-photo",
+   "split": "C",
+   "group": "devanagari",
+   "variant": "photo",
+   "ref_chars": 55,
+   "edits_with": 1,
+   "edits_without": 4
+  },
+  {
+   "set": "ppocrv5_set_C",
+   "item": "ta-C1-f1-photo",
+   "split": "C",
+   "group": "tamil",
+   "variant": "photo",
+   "ref_chars": 73,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set_C",
+   "item": "te-C1-f1-photo",
+   "split": "C",
+   "group": "telugu",
+   "variant": "photo",
+   "ref_chars": 79,
+   "edits_with": 4,
+   "edits_without": 5
+  },
+  {
+   "set": "ppocrv5_set_C",
+   "item": "th-C1-f1-photo",
+   "split": "C",
+   "group": "thai",
+   "variant": "photo",
+   "ref_chars": 63,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set_C",
+   "item": "th-C1-f2-photo",
+   "split": "C",
+   "group": "thai",
+   "variant": "photo",
+   "ref_chars": 63,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set_C",
+   "item": "th-C2-f1-photo",
+   "split": "C",
+   "group": "thai",
+   "variant": "photo",
+   "ref_chars": 46,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set_C",
+   "item": "th-C2-f2-photo",
+   "split": "C",
+   "group": "thai",
+   "variant": "photo",
+   "ref_chars": 46,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set_C",
+   "item": "ko-C1-f1-photo",
+   "split": "C",
+   "group": "korean",
+   "variant": "photo",
+   "ref_chars": 42,
+   "edits_with": 4,
+   "edits_without": 4
+  },
+  {
+   "set": "ppocrv5_set_C",
+   "item": "ko-C2-f1-photo",
+   "split": "C",
+   "group": "korean",
+   "variant": "photo",
+   "ref_chars": 38,
+   "edits_with": 3,
+   "edits_without": 3
+  },
+  {
+   "set": "ppocrv5_set_C",
+   "item": "zh-Hans-C1-f1-photo",
+   "split": "C",
+   "group": "cjk",
+   "variant": "photo",
+   "ref_chars": 22,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set_C",
+   "item": "zh-Hans-C1-f2-photo",
+   "split": "C",
+   "group": "cjk",
+   "variant": "photo",
+   "ref_chars": 22,
+   "edits_with": 2,
+   "edits_without": 1
+  },
+  {
+   "set": "ppocrv5_set_C",
+   "item": "zh-Hant-C1-f1-photo",
+   "split": "C",
+   "group": "cjk",
+   "variant": "photo",
+   "ref_chars": 22,
+   "edits_with": 1,
+   "edits_without": 1
+  },
+  {
+   "set": "ppocrv5_set_C",
+   "item": "ja-C1-f1-photo",
+   "split": "C",
+   "group": "cjk",
+   "variant": "photo",
+   "ref_chars": 37,
+   "edits_with": 0,
+   "edits_without": 0
+  },
+  {
+   "set": "ppocrv5_set_C",
+   "item": "ja-C1-f2-photo",
+   "split": "C",
+   "group": "cjk",
+   "variant": "photo",
+   "ref_chars": 37,
+   "edits_with": 0,
+   "edits_without": 0
+  }
+ ]
+}

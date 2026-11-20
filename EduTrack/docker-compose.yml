@@ -1,0 +1,26 @@
+version: "3.9"
+
+# Optional: dedicated PostgreSQL database for EduTrack (production target).
+# The local demo defaults to SQLite (isolated file). To use PostgreSQL:
+#   1. docker compose up -d db
+#   2. set DATABASE_URL=postgresql+psycopg://edutrack:edutrack@localhost:5432/edutrack
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: edutrack-db
+    environment:
+      POSTGRES_DB: edutrack
+      POSTGRES_USER: edutrack
+      POSTGRES_PASSWORD: edutrack
+    ports:
+      - "5432:5432"
+    volumes:
+      - edutrack_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U edutrack -d edutrack"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  edutrack_pgdata:

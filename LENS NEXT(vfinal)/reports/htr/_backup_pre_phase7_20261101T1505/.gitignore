@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+build/
+dist/
+
+# Ambientes virtuais (o venv oficial fica fora do OneDrive — ver ADR-0002)
+.venv/
+venv/
+lab/.venv/
+
+# Dados de execução nunca entram no repositório
+var/
+*.log
+*.sqlite3
+.env
+.env.*
+
+# Dados do LAB (documentos e ground truth autorizados ficam fora do Git)
+lab/data/
+lab/runs/
+
+# Sistema
+Thumbs.db
+desktop.ini

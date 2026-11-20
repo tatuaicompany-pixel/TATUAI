@@ -1,0 +1,24 @@
+unicode_family_or_block,latin_PP-OCRv5_mobile_rec,PP-OCRv5_mobile_rec,PP-OCRv5_server_rec,PP-OCRv6_medium_rec,PP-OCRv6_small_rec,proven_recognition_corpus,limitations
+Arrows,9,112,112,112,112,NÃO COMPROVADO,Símbolos e formas isoladas
+Basic Latin (ASCII),94,94,94,94,94,SIM (todos os modelos),Dígitos e pontuações misturados sofrem confusão em manuscrito
+CJK Unified Ideographs,0,15565,15565,15565,15565,NÃO AVALIADO (corpus latino),15.565 ideogramas geram espaço de busca gigantesco e confusão em caracteres latinos
+Currency Symbols,7,32,32,32,32,NÃO COMPROVADO,Símbolos e formas isoladas
+Cyrillic,0,11,11,0,0,NÃO COMPROVADO EM MANUSCRITO,Apenas caracteres esparsos no vocabulário; sem suporte a escrita contínua
+Devanagari,1,1,1,0,0,NÃO COMPROVADO,Símbolos e formas isoladas
+General Punctuation,37,14,14,18,18,NÃO COMPROVADO,Símbolos e formas isoladas
+Greek and Coptic,49,76,76,76,76,NÃO COMPROVADO EM MANUSCRITO,Apenas caracteres esparsos no vocabulário; sem suporte a escrita contínua
+Hangul Syllables,0,2,2,0,0,NÃO COMPROVADO,Símbolos e formas isoladas
+Hiragana,0,86,86,86,86,NÃO COMPROVADO,Símbolos e formas isoladas
+IPA Extensions,0,96,96,96,96,NÃO COMPROVADO,Símbolos e formas isoladas
+Katakana,0,94,94,94,94,NÃO COMPROVADO,Símbolos e formas isoladas
+Latin Extended Additional,0,2,2,2,2,SIM (especialmente latin_PP-OCRv5),"v5 server/mobile omitiram diacríticos e pontuação invertida (¿, ¡)"
+Latin Extended-A,128,29,29,128,128,SIM (especialmente latin_PP-OCRv5),"v5 server/mobile omitiram diacríticos e pontuação invertida (¿, ¡)"
+Latin Extended-B,209,13,13,208,208,SIM (especialmente latin_PP-OCRv5),"v5 server/mobile omitiram diacríticos e pontuação invertida (¿, ¡)"
+Latin-1 Supplement,156,58,58,93,93,SIM (especialmente latin_PP-OCRv5),"v5 server/mobile omitiram diacríticos e pontuação invertida (¿, ¡)"
+Letterlike Symbols,8,15,15,16,16,NÃO COMPROVADO,Símbolos e formas isoladas
+Mathematical Operators,51,182,182,182,182,NÃO COMPROVADO,Símbolos e formas isoladas
+Multi-char Token,0,10,10,0,0,NÃO COMPROVADO,Símbolos e formas isoladas
+Number Forms,24,28,28,28,28,NÃO COMPROVADO,Símbolos e formas isoladas
+Other Miscellaneous Blocks,63,1833,1833,1849,1849,NÃO COMPROVADO,Símbolos e formas isoladas
+Spacing Modifier Letters,0,1,1,0,0,NÃO COMPROVADO,Símbolos e formas isoladas
+Superscripts and Subscripts,0,29,29,29,29,NÃO COMPROVADO,Símbolos e formas isoladas

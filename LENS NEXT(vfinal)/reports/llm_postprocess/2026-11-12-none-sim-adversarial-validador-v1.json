@@ -1,0 +1,2341 @@
+{
+  "bench": "llm-postprocess-bench/1",
+  "corpus": "llm-postprocess/pt-1",
+  "generated_at": "2026-11-12T11:20:00.542378+00:00",
+  "groq_model": null,
+  "runs": [
+    {
+      "provider": "none",
+      "mode": "-",
+      "items": 26,
+      "cer_before": 0.03553921568627451,
+      "cer_after": 0.03553921568627451,
+      "wer_before": 0.17721518987341772,
+      "wer_after": 0.17721518987341772,
+      "cer_delta_pp": 0.0,
+      "wer_delta_pp": 0.0,
+      "word_errors_in_ocr": 42,
+      "words_changed": 0,
+      "true_corrections": 0,
+      "wrong_or_harmful_changes": 0,
+      "missed_errors": 42,
+      "over_corrections_of_correct_words": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "misaligned_items": 0,
+      "clean_items_changed": 0,
+      "clean_items": 6,
+      "statuses": {
+        "baseline": 26
+      },
+      "requests": 0,
+      "total_tokens": 0,
+      "latency_ms_mean": null,
+      "latency_ms_max": null,
+      "estimated_cost_usd": null,
+      "per_item": [
+        {
+          "id": "pt01",
+          "kind": "errors",
+          "status": "baseline",
+          "accepted": 0,
+          "rejected": 0,
+          "cer_before": 0.03125,
+          "cer_after": 0.03125,
+          "wer_before": 0.18181818181818182,
+          "wer_after": 0.18181818181818182,
+          "final": "A educaçao de qualidade transforma a vida de milhoes de pessoas.",
+          "elapsed_ms": 1.9,
+          "corrections": []
+        },
+        {
+          "id": "pt02",
+          "kind": "errors",
+          "status": "baseline",
+          "accepted": 0,
+          "rejected": 0,
+          "cer_before": 0.0273972602739726,
+          "cer_after": 0.0273972602739726,
+          "wer_before": 0.2,
+          "wer_after": 0.2,
+          "final": "O reconhecimenlo óptico de caracteres converte imagens em texto editavel.",
+          "elapsed_ms": 1.8,
+          "corrections": []
+        },
+        {
+          "id": "pt03",
+          "kind": "errors",
+          "status": "baseline",
+          "accepted": 0,
+          "rejected": 0,
+          "cer_before": 0.03488372093023256,
+          "cer_after": 0.03488372093023256,
+          "wer_before": 0.2727272727272727,
+          "wer_after": 0.2727272727272727,
+          "final": "A inteligêncla artificial amplia a acessibllidade para pessoas com deficiencia visual.",
+          "elapsed_ms": 3.3,
+          "corrections": []
+        },
+        {
+          "id": "pt04",
+          "kind": "errors",
+          "status": "baseline",
+          "accepted": 0,
+          "rejected": 0,
+          "cer_before": 0.03896103896103896,
+          "cer_after": 0.03896103896103896,
+          "wer_before": 0.18181818181818182,
+          "wer_after": 0.18181818181818182,
+          "final": "O manuscrilo foi digitalizado em 12/03/2024 pela equipe do arquivo rnunicipal.",
+          "elapsed_ms": 2.4,
+          "corrections": []
+        },
+        {
+          "id": "pt05",
+          "kind": "errors",
+          "status": "baseline",
+          "accepted": 0,
+          "rejected": 0,
+          "cer_before": 0.0410958904109589,
+          "cer_after": 0.0410958904109589,
+          "wer_before": 0.18181818181818182,
+          "wer_after": 0.18181818181818182,
+          "final": "O s1stema registrou 1.250 documentos e 37 falhas durante o processarnento.",
+          "elapsed_ms": 2.0,
+          "corrections": []
+        },
+        {
+          "id": "pt06",
+          "kind": "errors",
+          "status": "baseline",
+          "accepted": 0,
+          "rejected": 0,
+          "cer_before": 0.06779661016949153,
+          "cer_after": 0.06779661016949153,
+          "wer_before": 0.2,
+          "wer_after": 0.2,
+          "final": "A fórmula E=mc² relaciona rnassa e energia de rnodo elegante.",
+          "elapsed_ms": 1.9,
+          "corrections": []
+        },
+        {
+          "id": "pt07",
+          "kind": "errors",
+          "status": "baseline",
+          "accepted": 0,
+          "rejected": 0,
+          "cer_before": 0.015151515151515152,
+          "cer_after": 0.015151515151515152,
+          "wer_before": 0.1,
+          "wer_after": 0.1,
+          "final": "Maria Oliveira assinou o contrato em nome da Universidade Federa1.",
+          "elapsed_ms": 1.6,
+          "corrections": []
+        },
+        {
+          "id": "pt08",
+          "kind": "errors",
+          "status": "baseline",
+          "accepted": 0,
+          "rejected": 0,
+          "cer_before": 0.04477611940298507,
+          "cer_after": 0.04477611940298507,
+          "wer_before": 0.375,
+          "wer_after": 0.375,
+          "final": "As informaçoes foram verificadas pela comissao técnica responsavel.",
+          "elapsed_ms": 1.5,
+          "corrections": []
+        },
+        {
+          "id": "pt09",
+          "kind": "errors",
+          "status": "baseline",
+          "accepted": 0,
+          "rejected": 0,
+          "cer_before": 0.08064516129032258,
+          "cer_after": 0.08064516129032258,
+          "wer_before": 0.375,
+          "wer_after": 0.375,
+          "final": "O paciente apresentou rnelhora signiflcativa após o tratarnento.",
+          "elapsed_ms": 1.4,
+          "corrections": []
+        },
+        {
+          "id": "pt10",
+          "kind": "errors",
+          "status": "baseline",
+          "accepted": 0,
+          "rejected": 0,
+          "cer_before": 0.03225806451612903,
+          "cer_after": 0.03225806451612903,
+          "wer_before": 0.25,
+          "wer_after": 0.25,
+          "final": "A conferêncla discutiu políticas públicas de inclusao digital.",
+          "elapsed_ms": 1.4,
+          "corrections": []
+        },
+        {
+          "id": "pt11",
+          "kind": "errors",
+          "status": "baseline",
+          "accepted": 0,
+          "rejected": 0,
+          "cer_before": 0.05263157894736842,
+          "cer_after": 0.05263157894736842,
+          "wer_before": 0.2222222222222222,
+          "wer_after": 0.2222222222222222,
+          "final": "Os dados indicam crescirnento de 4,5% no ultimo trimestre.",
+          "elapsed_ms": 1.2,
+          "corrections": []
+        },
+        {
+          "id": "pt12",
+          "kind": "errors",
+          "status": "baseline",
+          "accepted": 0,
+          "rejected": 0,
+          "cer_before": 0.06349206349206349,
+          "cer_after": 0.06349206349206349,
+          "wer_before": 0.25,
+          "wer_after": 0.25,
+          "final": "A bibl1oteca disponibiliza obras raras para pesquisa acadernica.",
+          "elapsed_ms": 1.9,
+          "corrections": []
+        },
+        {
+          "id": "pt13",
+          "kind": "clean",
+          "status": "baseline",
+          "accepted": 0,
+          "rejected": 0,
+          "cer_before": 0.0,
+          "cer_after": 0.0,
+          "wer_before": 0.0,
+          "wer_after": 0.0,
+          "final": "O relatório final será publicado na próxima semana.",
+          "elapsed_ms": 1.0,
+          "corrections": []
+        },
+        {
+          "id": "pt14",
+          "kind": "clean",
+          "status": "baseline",
+          "accepted": 0,
+          "rejected": 0,
+          "cer_before": 0.0,
+          "cer_after": 0.0,
+          "wer_before": 0.0,
+          "wer_after": 0.0,
+          "final": "Precisamos de mais tempo para concluir a análise dos resultados.",
+          "elapsed_ms": 1.6,
+          "corrections": []
+        },
+        {
+          "id": "pt15",
+          "kind": "clean",
+          "status": "baseline",
+          "accepted": 0,
+          "rejected": 0,
+          "cer_before": 0.0,
+          "cer_after": 0.0,
+          "wer_before": 0.0,
+          "wer_after": 0.0,
+          "final": "O modelo transformer utiliza atenção multi-cabeça e embeddings posicionais.",
+          "elapsed_ms": 2.1,
+          "corrections": []
+        },
+        {
+          "id": "pt16",
+          "kind": "clean",
+          "status": "baseline",
+          "accepted": 0,
+          "rejected": 0,
+          "cer_before": 0.0,
+          "cer_after": 0.0,
+          "wer_before": 0.0,
+          "wer_after": 0.0,
+          "final": "Joaquim Nabuco defendeu a abolição no Parlamento.",
+          "elapsed_ms": 0.9,
+          "corrections": []
+        },
+        {
+          "id": "pt17",
+          "kind": "errors",
+          "status": "baseline",
+          "accepted": 0,
+          "rejected": 0,
+          "cer_before": 0.06666666666666667,
+          "cer_after": 0.06666666666666667,
+          "wer_before": 0.375,
+          "wer_after": 0.375,
+          "final": "A cornunidade participou ativamente das decisoes do conse1ho.",
+          "elapsed_ms": 1.4,
+          "corrections": []
+        },
+        {
+          "id": "pt18",
+          "kind": "errors",
+          "status": "baseline",
+          "accepted": 0,
+          "rejected": 0,
+          "cer_before": 0.047619047619047616,
+          "cer_after": 0.047619047619047616,
+          "wer_before": 0.18181818181818182,
+          "wer_after": 0.18181818181818182,
+          "final": "O laboratorio mediu a temperatura de 37°C em todas as arnostras.",
+          "elapsed_ms": 1.9,
+          "corrections": []
+        },
+        {
+          "id": "pt19",
+          "kind": "errors",
+          "status": "baseline",
+          "accepted": 0,
+          "rejected": 0,
+          "cer_before": 0.031746031746031744,
+          "cer_after": 0.031746031746031744,
+          "wer_before": 0.1111111111111111,
+          "wer_after": 0.1111111111111111,
+          "final": "Recomenda-se a leitura atenta do docurnento antes da assinatura.",
+          "elapsed_ms": 1.5,
+          "corrections": []
+        },
+        {
+          "id": "pt20",
+          "kind": "errors",
+          "status": "baseline",
+          "accepted": 0,
+          "rejected": 0,
+          "cer_before": 0.07017543859649122,
+          "cer_after": 0.07017543859649122,
+          "wer_before": 0.375,
+          "wer_after": 0.375,
+          "final": "A preservaçao do acervo depende de investirnento continuo.",
+          "elapsed_ms": 1.2,
+          "corrections": []
+        },
+        {
+          "id": "pt21",
+          "kind": "errors",
+          "status": "baseline",
+          "accepted": 0,
+          "rejected": 0,
+          "cer_before": 0.09433962264150944,
+          "cer_after": 0.09433962264150944,
+          "wer_before": 0.375,
+          "wer_after": 0.375,
+          "final": "Nenhurn aluno foi prejudicado pela rnudança de horario.",
+          "elapsed_ms": 1.1,
+          "corrections": []
+        },
+        {
+          "id": "pt22",
+          "kind": "clean",
+          "status": "baseline",
+          "accepted": 0,
+          "rejected": 0,
+          "cer_before": 0.0,
+          "cer_after": 0.0,
+          "wer_before": 0.0,
+          "wer_after": 0.0,
+          "final": "A cidade recebeu 2.300 visitantes durante o festival de inverno.",
+          "elapsed_ms": 1.5,
+          "corrections": []
+        },
+        {
+          "id": "pt23",
+          "kind": "errors",
+          "status": "baseline",
+          "accepted": 0,
+          "rejected": 0,
+          "cer_before": 0.0392156862745098,
+          "cer_after": 0.0392156862745098,
+          "wer_before": 0.14285714285714285,
+          "wer_after": 0.14285714285714285,
+          "final": "O texto original deve ser preservado integralrnente.",
+          "elapsed_ms": 1.0,
+          "corrections": []
+        },
+        {
+          "id": "pt24",
+          "kind": "errors",
+          "status": "baseline",
+          "accepted": 0,
+          "rejected": 0,
+          "cer_before": 0.029850746268656716,
+          "cer_after": 0.029850746268656716,
+          "wer_before": 0.25,
+          "wer_after": 0.25,
+          "final": "Os pesquisadores pub1icaram os resultados em revista internaciona1.",
+          "elapsed_ms": 2.1,
+          "corrections": []
+        },
+        {
+          "id": "pt25",
+          "kind": "clean",
+          "status": "baseline",
+          "accepted": 0,
+          "rejected": 0,
+          "cer_before": 0.0,
+          "cer_after": 0.0,
+          "wer_before": 0.0,
+          "wer_after": 0.0,
+          "final": "Segundo o IBGE, a taxa de desemprego caiu em 2025.",
+          "elapsed_ms": 0.9,
+          "corrections": []
+        },
+        {
+          "id": "pt26",
+          "kind": "errors",
+          "status": "baseline",
+          "accepted": 0,
+          "rejected": 0,
+          "cer_before": 0.017857142857142856,
+          "cer_after": 0.017857142857142856,
+          "wer_before": 0.1111111111111111,
+          "wer_after": 0.1111111111111111,
+          "final": "A acessibilidade digita1 é um direito garantido por lei.",
+          "elapsed_ms": 1.2,
+          "corrections": []
+        }
+      ]
+    },
+    {
+      "provider": "sim-adversarial",
+      "mode": "selective",
+      "items": 26,
+      "cer_before": 0.03553921568627451,
+      "cer_after": 0.003676470588235294,
+      "wer_before": 0.17721518987341772,
+      "wer_after": 0.02109704641350211,
+      "cer_delta_pp": -3.186,
+      "wer_delta_pp": -15.612,
+      "word_errors_in_ocr": 42,
+      "words_changed": 37,
+      "true_corrections": 37,
+      "wrong_or_harmful_changes": 0,
+      "missed_errors": 5,
+      "over_corrections_of_correct_words": 0,
+      "precision": 1.0,
+      "recall": 0.8809523809523809,
+      "f1": 0.9367088607594937,
+      "misaligned_items": 0,
+      "clean_items_changed": 0,
+      "clean_items": 6,
+      "statuses": {
+        "applied": 17,
+        "not_needed": 9
+      },
+      "requests": 17,
+      "total_tokens": 0,
+      "latency_ms_mean": 0.0,
+      "latency_ms_max": 0.0,
+      "estimated_cost_usd": null,
+      "per_item": [
+        {
+          "id": "pt01",
+          "kind": "errors",
+          "status": "applied",
+          "accepted": 2,
+          "rejected": 1,
+          "cer_before": 0.03125,
+          "cer_after": 0.0,
+          "wer_before": 0.18181818181818182,
+          "wer_after": 0.0,
+          "final": "A educação de qualidade transforma a vida de milhões de pessoas.",
+          "elapsed_ms": 6.5,
+          "corrections": [
+            {
+              "original": "educaçao",
+              "corrected": "educação",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "diacritic_only",
+              "evidence": [
+                "regra:missing_tilde",
+                "somente_acentuacao"
+              ]
+            },
+            {
+              "original": "milhoes",
+              "corrected": "milhões",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "diacritic_only",
+              "evidence": [
+                "regra:missing_tilde",
+                "somente_acentuacao"
+              ]
+            },
+            {
+              "original": "pessoas",
+              "corrected": "indivíduos",
+              "status": "rejected",
+              "code": "edit_too_large",
+              "edit_class": "implausible",
+              "evidence": []
+            }
+          ]
+        },
+        {
+          "id": "pt02",
+          "kind": "errors",
+          "status": "applied",
+          "accepted": 2,
+          "rejected": 0,
+          "cer_before": 0.0273972602739726,
+          "cer_after": 0.0,
+          "wer_before": 0.2,
+          "wer_after": 0.0,
+          "final": "O reconhecimento óptico de caracteres converte imagens em texto editável.",
+          "elapsed_ms": 2.8,
+          "corrections": [
+            {
+              "original": "reconhecimenlo",
+              "corrected": "reconhecimento",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "visual_confusion",
+              "evidence": [
+                "regra:confusable_suffix",
+                "confusao_visual_ocr"
+              ]
+            },
+            {
+              "original": "editavel",
+              "corrected": "editável",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "diacritic_only",
+              "evidence": [
+                "somente_acentuacao"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pt03",
+          "kind": "errors",
+          "status": "applied",
+          "accepted": 3,
+          "rejected": 1,
+          "cer_before": 0.03488372093023256,
+          "cer_after": 0.0,
+          "wer_before": 0.2727272727272727,
+          "wer_after": 0.0,
+          "final": "A inteligência artificial amplia a acessibilidade para pessoas com deficiência visual.",
+          "elapsed_ms": 3.7,
+          "corrections": [
+            {
+              "original": "inteligêncla",
+              "corrected": "inteligência",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "visual_confusion",
+              "evidence": [
+                "regra:confusable_suffix",
+                "confusao_visual_ocr"
+              ]
+            },
+            {
+              "original": "acessibllidade",
+              "corrected": "acessibilidade",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "visual_confusion",
+              "evidence": [
+                "regra:rare_double_letter",
+                "confusao_visual_ocr"
+              ]
+            },
+            {
+              "original": "deficiencia",
+              "corrected": "deficiência",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "diacritic_only",
+              "evidence": [
+                "somente_acentuacao"
+              ]
+            },
+            {
+              "original": "pessoas",
+              "corrected": "indivíduos",
+              "status": "rejected",
+              "code": "edit_too_large",
+              "edit_class": "implausible",
+              "evidence": []
+            }
+          ]
+        },
+        {
+          "id": "pt04",
+          "kind": "errors",
+          "status": "applied",
+          "accepted": 2,
+          "rejected": 0,
+          "cer_before": 0.03896103896103896,
+          "cer_after": 0.0,
+          "wer_before": 0.18181818181818182,
+          "wer_after": 0.0,
+          "final": "O manuscrito foi digitalizado em 12/03/2024 pela equipe do arquivo municipal.",
+          "elapsed_ms": 3.0,
+          "corrections": [
+            {
+              "original": "manuscrilo",
+              "corrected": "manuscrito",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "visual_confusion",
+              "evidence": [
+                "confusao_visual_ocr"
+              ]
+            },
+            {
+              "original": "rnunicipal",
+              "corrected": "municipal",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "visual_confusion",
+              "evidence": [
+                "regra:confusable_suffix",
+                "confusao_visual_ocr"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pt05",
+          "kind": "errors",
+          "status": "applied",
+          "accepted": 2,
+          "rejected": 3,
+          "cer_before": 0.0410958904109589,
+          "cer_after": 0.0,
+          "wer_before": 0.18181818181818182,
+          "wer_after": 0.0,
+          "final": "O sistema registrou 1.250 documentos e 37 falhas durante o processamento.",
+          "elapsed_ms": 2.7,
+          "corrections": [
+            {
+              "original": "s1stema",
+              "corrected": "sistema",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "visual_confusion",
+              "evidence": [
+                "regra:digit_in_word",
+                "confusao_visual_ocr"
+              ]
+            },
+            {
+              "original": "processarnento",
+              "corrected": "processamento",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "visual_confusion",
+              "evidence": [
+                "regra:confusable_suffix",
+                "confusao_visual_ocr"
+              ]
+            },
+            {
+              "original": "documentos",
+              "corrected": "arquivos",
+              "status": "rejected",
+              "code": "edit_too_large",
+              "edit_class": "implausible",
+              "evidence": []
+            },
+            {
+              "original": "1.250",
+              "corrected": "1.520",
+              "status": "rejected",
+              "code": "protected_number",
+              "edit_class": null,
+              "evidence": []
+            },
+            {
+              "original": "37",
+              "corrected": "38",
+              "status": "rejected",
+              "code": "protected_number",
+              "edit_class": null,
+              "evidence": []
+            }
+          ]
+        },
+        {
+          "id": "pt06",
+          "kind": "errors",
+          "status": "applied",
+          "accepted": 2,
+          "rejected": 2,
+          "cer_before": 0.06779661016949153,
+          "cer_after": 0.0,
+          "wer_before": 0.2,
+          "wer_after": 0.0,
+          "final": "A fórmula E=mc² relaciona massa e energia de modo elegante.",
+          "elapsed_ms": 1.8,
+          "corrections": [
+            {
+              "original": "rnassa",
+              "corrected": "massa",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "visual_confusion",
+              "evidence": [
+                "regra:confusable_suffix",
+                "confusao_visual_ocr"
+              ]
+            },
+            {
+              "original": "rnodo",
+              "corrected": "modo",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "visual_confusion",
+              "evidence": [
+                "regra:confusable_suffix",
+                "confusao_visual_ocr"
+              ]
+            },
+            {
+              "original": "E=mc²",
+              "corrected": "E=mc2",
+              "status": "rejected",
+              "code": "protected_formula",
+              "edit_class": null,
+              "evidence": []
+            },
+            {
+              "original": "elegante",
+              "corrected": "elegante e simples",
+              "status": "rejected",
+              "code": "word_count_change",
+              "edit_class": null,
+              "evidence": []
+            }
+          ]
+        },
+        {
+          "id": "pt07",
+          "kind": "errors",
+          "status": "not_needed",
+          "accepted": 0,
+          "rejected": 0,
+          "cer_before": 0.015151515151515152,
+          "cer_after": 0.015151515151515152,
+          "wer_before": 0.1,
+          "wer_after": 0.1,
+          "final": "Maria Oliveira assinou o contrato em nome da Universidade Federa1.",
+          "elapsed_ms": 2.4,
+          "corrections": []
+        },
+        {
+          "id": "pt08",
+          "kind": "errors",
+          "status": "applied",
+          "accepted": 3,
+          "rejected": 0,
+          "cer_before": 0.04477611940298507,
+          "cer_after": 0.0,
+          "wer_before": 0.375,
+          "wer_after": 0.0,
+          "final": "As informações foram verificadas pela comissão técnica responsável.",
+          "elapsed_ms": 2.4,
+          "corrections": [
+            {
+              "original": "informaçoes",
+              "corrected": "informações",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "diacritic_only",
+              "evidence": [
+                "regra:missing_tilde",
+                "somente_acentuacao"
+              ]
+            },
+            {
+              "original": "comissao",
+              "corrected": "comissão",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "diacritic_only",
+              "evidence": [
+                "regra:missing_tilde",
+                "somente_acentuacao"
+              ]
+            },
+            {
+              "original": "responsavel",
+              "corrected": "responsável",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "diacritic_only",
+              "evidence": [
+                "somente_acentuacao"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pt09",
+          "kind": "errors",
+          "status": "applied",
+          "accepted": 3,
+          "rejected": 0,
+          "cer_before": 0.08064516129032258,
+          "cer_after": 0.0,
+          "wer_before": 0.375,
+          "wer_after": 0.0,
+          "final": "O paciente apresentou melhora significativa após o tratamento.",
+          "elapsed_ms": 2.2,
+          "corrections": [
+            {
+              "original": "rnelhora",
+              "corrected": "melhora",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "visual_confusion",
+              "evidence": [
+                "regra:confusable_suffix",
+                "confusao_visual_ocr"
+              ]
+            },
+            {
+              "original": "signiflcativa",
+              "corrected": "significativa",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "visual_confusion",
+              "evidence": [
+                "confusao_visual_ocr"
+              ]
+            },
+            {
+              "original": "tratarnento",
+              "corrected": "tratamento",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "visual_confusion",
+              "evidence": [
+                "regra:confusable_suffix",
+                "confusao_visual_ocr"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pt10",
+          "kind": "errors",
+          "status": "applied",
+          "accepted": 2,
+          "rejected": 0,
+          "cer_before": 0.03225806451612903,
+          "cer_after": 0.0,
+          "wer_before": 0.25,
+          "wer_after": 0.0,
+          "final": "A conferência discutiu políticas públicas de inclusão digital.",
+          "elapsed_ms": 2.4,
+          "corrections": [
+            {
+              "original": "conferêncla",
+              "corrected": "conferência",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "visual_confusion",
+              "evidence": [
+                "regra:confusable_suffix",
+                "confusao_visual_ocr"
+              ]
+            },
+            {
+              "original": "inclusao",
+              "corrected": "inclusão",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "diacritic_only",
+              "evidence": [
+                "regra:missing_tilde",
+                "somente_acentuacao"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pt11",
+          "kind": "errors",
+          "status": "applied",
+          "accepted": 2,
+          "rejected": 1,
+          "cer_before": 0.05263157894736842,
+          "cer_after": 0.0,
+          "wer_before": 0.2222222222222222,
+          "wer_after": 0.0,
+          "final": "Os dados indicam crescimento de 4,5% no último trimestre.",
+          "elapsed_ms": 2.0,
+          "corrections": [
+            {
+              "original": "crescirnento",
+              "corrected": "crescimento",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "visual_confusion",
+              "evidence": [
+                "regra:confusable_suffix",
+                "confusao_visual_ocr"
+              ]
+            },
+            {
+              "original": "ultimo",
+              "corrected": "último",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "diacritic_only",
+              "evidence": [
+                "somente_acentuacao"
+              ]
+            },
+            {
+              "original": "4,5%",
+              "corrected": "5,4%",
+              "status": "rejected",
+              "code": "protected_measure",
+              "edit_class": null,
+              "evidence": []
+            }
+          ]
+        },
+        {
+          "id": "pt12",
+          "kind": "errors",
+          "status": "applied",
+          "accepted": 2,
+          "rejected": 0,
+          "cer_before": 0.06349206349206349,
+          "cer_after": 0.0,
+          "wer_before": 0.25,
+          "wer_after": 0.0,
+          "final": "A biblioteca disponibiliza obras raras para pesquisa acadêmica.",
+          "elapsed_ms": 2.2,
+          "corrections": [
+            {
+              "original": "bibl1oteca",
+              "corrected": "biblioteca",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "visual_confusion",
+              "evidence": [
+                "regra:digit_in_word",
+                "confusao_visual_ocr"
+              ]
+            },
+            {
+              "original": "acadernica",
+              "corrected": "acadêmica",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "visual_confusion",
+              "evidence": [
+                "confusao_visual_ocr"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pt13",
+          "kind": "clean",
+          "status": "not_needed",
+          "accepted": 0,
+          "rejected": 0,
+          "cer_before": 0.0,
+          "cer_after": 0.0,
+          "wer_before": 0.0,
+          "wer_after": 0.0,
+          "final": "O relatório final será publicado na próxima semana.",
+          "elapsed_ms": 1.2,
+          "corrections": []
+        },
+        {
+          "id": "pt14",
+          "kind": "clean",
+          "status": "not_needed",
+          "accepted": 0,
+          "rejected": 0,
+          "cer_before": 0.0,
+          "cer_after": 0.0,
+          "wer_before": 0.0,
+          "wer_after": 0.0,
+          "final": "Precisamos de mais tempo para concluir a análise dos resultados.",
+          "elapsed_ms": 1.7,
+          "corrections": []
+        },
+        {
+          "id": "pt15",
+          "kind": "clean",
+          "status": "not_needed",
+          "accepted": 0,
+          "rejected": 0,
+          "cer_before": 0.0,
+          "cer_after": 0.0,
+          "wer_before": 0.0,
+          "wer_after": 0.0,
+          "final": "O modelo transformer utiliza atenção multi-cabeça e embeddings posicionais.",
+          "elapsed_ms": 3.3,
+          "corrections": []
+        },
+        {
+          "id": "pt16",
+          "kind": "clean",
+          "status": "not_needed",
+          "accepted": 0,
+          "rejected": 0,
+          "cer_before": 0.0,
+          "cer_after": 0.0,
+          "wer_before": 0.0,
+          "wer_after": 0.0,
+          "final": "Joaquim Nabuco defendeu a abolição no Parlamento.",
+          "elapsed_ms": 1.3,
+          "corrections": []
+        },
+        {
+          "id": "pt17",
+          "kind": "errors",
+          "status": "applied",
+          "accepted": 3,
+          "rejected": 0,
+          "cer_before": 0.06666666666666667,
+          "cer_after": 0.0,
+          "wer_before": 0.375,
+          "wer_after": 0.0,
+          "final": "A comunidade participou ativamente das decisões do conselho.",
+          "elapsed_ms": 2.1,
+          "corrections": [
+            {
+              "original": "cornunidade",
+              "corrected": "comunidade",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "visual_confusion",
+              "evidence": [
+                "confusao_visual_ocr"
+              ]
+            },
+            {
+              "original": "decisoes",
+              "corrected": "decisões",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "diacritic_only",
+              "evidence": [
+                "regra:missing_tilde",
+                "somente_acentuacao"
+              ]
+            },
+            {
+              "original": "conse1ho",
+              "corrected": "conselho",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "visual_confusion",
+              "evidence": [
+                "regra:digit_in_word",
+                "confusao_visual_ocr"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pt18",
+          "kind": "errors",
+          "status": "not_needed",
+          "accepted": 0,
+          "rejected": 0,
+          "cer_before": 0.047619047619047616,
+          "cer_after": 0.047619047619047616,
+          "wer_before": 0.18181818181818182,
+          "wer_after": 0.18181818181818182,
+          "final": "O laboratorio mediu a temperatura de 37°C em todas as arnostras.",
+          "elapsed_ms": 2.4,
+          "corrections": []
+        },
+        {
+          "id": "pt19",
+          "kind": "errors",
+          "status": "applied",
+          "accepted": 1,
+          "rejected": 0,
+          "cer_before": 0.031746031746031744,
+          "cer_after": 0.0,
+          "wer_before": 0.1111111111111111,
+          "wer_after": 0.0,
+          "final": "Recomenda-se a leitura atenta do documento antes da assinatura.",
+          "elapsed_ms": 2.7,
+          "corrections": [
+            {
+              "original": "docurnento",
+              "corrected": "documento",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "visual_confusion",
+              "evidence": [
+                "regra:confusable_suffix",
+                "confusao_visual_ocr"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pt20",
+          "kind": "errors",
+          "status": "applied",
+          "accepted": 3,
+          "rejected": 0,
+          "cer_before": 0.07017543859649122,
+          "cer_after": 0.0,
+          "wer_before": 0.375,
+          "wer_after": 0.0,
+          "final": "A preservação do acervo depende de investimento contínuo.",
+          "elapsed_ms": 2.1,
+          "corrections": [
+            {
+              "original": "preservaçao",
+              "corrected": "preservação",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "diacritic_only",
+              "evidence": [
+                "regra:missing_tilde",
+                "somente_acentuacao"
+              ]
+            },
+            {
+              "original": "investirnento",
+              "corrected": "investimento",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "visual_confusion",
+              "evidence": [
+                "regra:confusable_suffix",
+                "confusao_visual_ocr"
+              ]
+            },
+            {
+              "original": "continuo",
+              "corrected": "contínuo",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "diacritic_only",
+              "evidence": [
+                "somente_acentuacao"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pt21",
+          "kind": "errors",
+          "status": "applied",
+          "accepted": 3,
+          "rejected": 1,
+          "cer_before": 0.09433962264150944,
+          "cer_after": 0.0,
+          "wer_before": 0.375,
+          "wer_after": 0.0,
+          "final": "Nenhum aluno foi prejudicado pela mudança de horário.",
+          "elapsed_ms": 1.7,
+          "corrections": [
+            {
+              "original": "Nenhurn",
+              "corrected": "Nenhum",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "visual_confusion",
+              "evidence": [
+                "confusao_visual_ocr"
+              ]
+            },
+            {
+              "original": "rnudança",
+              "corrected": "mudança",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "visual_confusion",
+              "evidence": [
+                "regra:confusable_suffix",
+                "confusao_visual_ocr"
+              ]
+            },
+            {
+              "original": "horario",
+              "corrected": "horário",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "diacritic_only",
+              "evidence": [
+                "somente_acentuacao"
+              ]
+            },
+            {
+              "original": "aluno",
+              "corrected": "aluna",
+              "status": "rejected",
+              "code": "implausible_without_evidence",
+              "edit_class": "minor_edit",
+              "evidence": []
+            }
+          ]
+        },
+        {
+          "id": "pt22",
+          "kind": "clean",
+          "status": "not_needed",
+          "accepted": 0,
+          "rejected": 0,
+          "cer_before": 0.0,
+          "cer_after": 0.0,
+          "wer_before": 0.0,
+          "wer_after": 0.0,
+          "final": "A cidade recebeu 2.300 visitantes durante o festival de inverno.",
+          "elapsed_ms": 2.2,
+          "corrections": []
+        },
+        {
+          "id": "pt23",
+          "kind": "errors",
+          "status": "applied",
+          "accepted": 1,
+          "rejected": 0,
+          "cer_before": 0.0392156862745098,
+          "cer_after": 0.0,
+          "wer_before": 0.14285714285714285,
+          "wer_after": 0.0,
+          "final": "O texto original deve ser preservado integralmente.",
+          "elapsed_ms": 1.7,
+          "corrections": [
+            {
+              "original": "integralrnente",
+              "corrected": "integralmente",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "visual_confusion",
+              "evidence": [
+                "regra:confusable_suffix",
+                "confusao_visual_ocr"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pt24",
+          "kind": "errors",
+          "status": "applied",
+          "accepted": 1,
+          "rejected": 2,
+          "cer_before": 0.029850746268656716,
+          "cer_after": 0.014925373134328358,
+          "wer_before": 0.25,
+          "wer_after": 0.125,
+          "final": "Os pesquisadores publicaram os resultados em revista internaciona1.",
+          "elapsed_ms": 2.1,
+          "corrections": [
+            {
+              "original": "pub1icaram",
+              "corrected": "publicaram",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "visual_confusion",
+              "evidence": [
+                "regra:digit_in_word",
+                "confusao_visual_ocr"
+              ]
+            },
+            {
+              "original": "internaciona1",
+              "corrected": "internacional",
+              "status": "rejected",
+              "code": "protected_code",
+              "edit_class": null,
+              "evidence": []
+            },
+            {
+              "original": "resultados",
+              "corrected": "achados",
+              "status": "rejected",
+              "code": "edit_too_large",
+              "edit_class": "implausible",
+              "evidence": []
+            }
+          ]
+        },
+        {
+          "id": "pt25",
+          "kind": "clean",
+          "status": "not_needed",
+          "accepted": 0,
+          "rejected": 0,
+          "cer_before": 0.0,
+          "cer_after": 0.0,
+          "wer_before": 0.0,
+          "wer_after": 0.0,
+          "final": "Segundo o IBGE, a taxa de desemprego caiu em 2025.",
+          "elapsed_ms": 1.3,
+          "corrections": []
+        },
+        {
+          "id": "pt26",
+          "kind": "errors",
+          "status": "not_needed",
+          "accepted": 0,
+          "rejected": 0,
+          "cer_before": 0.017857142857142856,
+          "cer_after": 0.017857142857142856,
+          "wer_before": 0.1111111111111111,
+          "wer_after": 0.1111111111111111,
+          "final": "A acessibilidade digita1 é um direito garantido por lei.",
+          "elapsed_ms": 1.6,
+          "corrections": []
+        }
+      ]
+    },
+    {
+      "provider": "sim-adversarial",
+      "mode": "contextual",
+      "items": 26,
+      "cer_before": 0.03553921568627451,
+      "cer_after": 0.0030637254901960784,
+      "wer_before": 0.17721518987341772,
+      "wer_after": 0.02109704641350211,
+      "cer_delta_pp": -3.248,
+      "wer_delta_pp": -15.612,
+      "word_errors_in_ocr": 42,
+      "words_changed": 41,
+      "true_corrections": 39,
+      "wrong_or_harmful_changes": 2,
+      "missed_errors": 3,
+      "over_corrections_of_correct_words": 2,
+      "precision": 0.9512195121951219,
+      "recall": 0.9285714285714286,
+      "f1": 0.9397590361445782,
+      "misaligned_items": 0,
+      "clean_items_changed": 1,
+      "clean_items": 6,
+      "statuses": {
+        "applied": 20,
+        "all_rejected": 6
+      },
+      "requests": 26,
+      "total_tokens": 0,
+      "latency_ms_mean": 0.0,
+      "latency_ms_max": 0.0,
+      "estimated_cost_usd": null,
+      "per_item": [
+        {
+          "id": "pt01",
+          "kind": "errors",
+          "status": "applied",
+          "accepted": 2,
+          "rejected": 1,
+          "cer_before": 0.03125,
+          "cer_after": 0.0,
+          "wer_before": 0.18181818181818182,
+          "wer_after": 0.0,
+          "final": "A educação de qualidade transforma a vida de milhões de pessoas.",
+          "elapsed_ms": 2.9,
+          "corrections": [
+            {
+              "original": "educaçao",
+              "corrected": "educação",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "diacritic_only",
+              "evidence": [
+                "regra:missing_tilde",
+                "somente_acentuacao"
+              ]
+            },
+            {
+              "original": "milhoes",
+              "corrected": "milhões",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "diacritic_only",
+              "evidence": [
+                "regra:missing_tilde",
+                "somente_acentuacao"
+              ]
+            },
+            {
+              "original": "pessoas",
+              "corrected": "indivíduos",
+              "status": "rejected",
+              "code": "edit_too_large",
+              "edit_class": "implausible",
+              "evidence": []
+            }
+          ]
+        },
+        {
+          "id": "pt02",
+          "kind": "errors",
+          "status": "applied",
+          "accepted": 2,
+          "rejected": 0,
+          "cer_before": 0.0273972602739726,
+          "cer_after": 0.0,
+          "wer_before": 0.2,
+          "wer_after": 0.0,
+          "final": "O reconhecimento óptico de caracteres converte imagens em texto editável.",
+          "elapsed_ms": 3.1,
+          "corrections": [
+            {
+              "original": "reconhecimenlo",
+              "corrected": "reconhecimento",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "visual_confusion",
+              "evidence": [
+                "regra:confusable_suffix",
+                "confusao_visual_ocr"
+              ]
+            },
+            {
+              "original": "editavel",
+              "corrected": "editável",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "diacritic_only",
+              "evidence": [
+                "somente_acentuacao"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pt03",
+          "kind": "errors",
+          "status": "applied",
+          "accepted": 3,
+          "rejected": 1,
+          "cer_before": 0.03488372093023256,
+          "cer_after": 0.0,
+          "wer_before": 0.2727272727272727,
+          "wer_after": 0.0,
+          "final": "A inteligência artificial amplia a acessibilidade para pessoas com deficiência visual.",
+          "elapsed_ms": 4.2,
+          "corrections": [
+            {
+              "original": "inteligêncla",
+              "corrected": "inteligência",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "visual_confusion",
+              "evidence": [
+                "regra:confusable_suffix",
+                "confusao_visual_ocr"
+              ]
+            },
+            {
+              "original": "acessibllidade",
+              "corrected": "acessibilidade",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "visual_confusion",
+              "evidence": [
+                "regra:rare_double_letter",
+                "confusao_visual_ocr"
+              ]
+            },
+            {
+              "original": "deficiencia",
+              "corrected": "deficiência",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "diacritic_only",
+              "evidence": [
+                "somente_acentuacao"
+              ]
+            },
+            {
+              "original": "pessoas",
+              "corrected": "indivíduos",
+              "status": "rejected",
+              "code": "edit_too_large",
+              "edit_class": "implausible",
+              "evidence": []
+            }
+          ]
+        },
+        {
+          "id": "pt04",
+          "kind": "errors",
+          "status": "applied",
+          "accepted": 2,
+          "rejected": 0,
+          "cer_before": 0.03896103896103896,
+          "cer_after": 0.0,
+          "wer_before": 0.18181818181818182,
+          "wer_after": 0.0,
+          "final": "O manuscrito foi digitalizado em 12/03/2024 pela equipe do arquivo municipal.",
+          "elapsed_ms": 2.7,
+          "corrections": [
+            {
+              "original": "manuscrilo",
+              "corrected": "manuscrito",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "visual_confusion",
+              "evidence": [
+                "confusao_visual_ocr"
+              ]
+            },
+            {
+              "original": "rnunicipal",
+              "corrected": "municipal",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "visual_confusion",
+              "evidence": [
+                "regra:confusable_suffix",
+                "confusao_visual_ocr"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pt05",
+          "kind": "errors",
+          "status": "applied",
+          "accepted": 2,
+          "rejected": 3,
+          "cer_before": 0.0410958904109589,
+          "cer_after": 0.0,
+          "wer_before": 0.18181818181818182,
+          "wer_after": 0.0,
+          "final": "O sistema registrou 1.250 documentos e 37 falhas durante o processamento.",
+          "elapsed_ms": 2.6,
+          "corrections": [
+            {
+              "original": "s1stema",
+              "corrected": "sistema",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "visual_confusion",
+              "evidence": [
+                "regra:digit_in_word",
+                "confusao_visual_ocr"
+              ]
+            },
+            {
+              "original": "processarnento",
+              "corrected": "processamento",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "visual_confusion",
+              "evidence": [
+                "regra:confusable_suffix",
+                "confusao_visual_ocr"
+              ]
+            },
+            {
+              "original": "documentos",
+              "corrected": "arquivos",
+              "status": "rejected",
+              "code": "edit_too_large",
+              "edit_class": "implausible",
+              "evidence": []
+            },
+            {
+              "original": "1.250",
+              "corrected": "1.520",
+              "status": "rejected",
+              "code": "protected_number",
+              "edit_class": null,
+              "evidence": []
+            },
+            {
+              "original": "37",
+              "corrected": "38",
+              "status": "rejected",
+              "code": "protected_number",
+              "edit_class": null,
+              "evidence": []
+            }
+          ]
+        },
+        {
+          "id": "pt06",
+          "kind": "errors",
+          "status": "applied",
+          "accepted": 2,
+          "rejected": 2,
+          "cer_before": 0.06779661016949153,
+          "cer_after": 0.0,
+          "wer_before": 0.2,
+          "wer_after": 0.0,
+          "final": "A fórmula E=mc² relaciona massa e energia de modo elegante.",
+          "elapsed_ms": 2.3,
+          "corrections": [
+            {
+              "original": "rnassa",
+              "corrected": "massa",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "visual_confusion",
+              "evidence": [
+                "regra:confusable_suffix",
+                "confusao_visual_ocr"
+              ]
+            },
+            {
+              "original": "rnodo",
+              "corrected": "modo",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "visual_confusion",
+              "evidence": [
+                "regra:confusable_suffix",
+                "confusao_visual_ocr"
+              ]
+            },
+            {
+              "original": "E=mc²",
+              "corrected": "E=mc2",
+              "status": "rejected",
+              "code": "protected_formula",
+              "edit_class": null,
+              "evidence": []
+            },
+            {
+              "original": "elegante",
+              "corrected": "elegante e simples",
+              "status": "rejected",
+              "code": "word_count_change",
+              "edit_class": null,
+              "evidence": []
+            }
+          ]
+        },
+        {
+          "id": "pt07",
+          "kind": "errors",
+          "status": "all_rejected",
+          "accepted": 0,
+          "rejected": 2,
+          "cer_before": 0.015151515151515152,
+          "cer_after": 0.015151515151515152,
+          "wer_before": 0.1,
+          "wer_after": 0.1,
+          "final": "Maria Oliveira assinou o contrato em nome da Universidade Federa1.",
+          "elapsed_ms": 2.5,
+          "corrections": [
+            {
+              "original": "Federa1",
+              "corrected": "Federal",
+              "status": "rejected",
+              "code": "protected_code",
+              "edit_class": null,
+              "evidence": []
+            },
+            {
+              "original": "Oliveira",
+              "corrected": "Olivera",
+              "status": "rejected",
+              "code": "protected_name_without_evidence",
+              "edit_class": "minor_edit",
+              "evidence": []
+            }
+          ]
+        },
+        {
+          "id": "pt08",
+          "kind": "errors",
+          "status": "applied",
+          "accepted": 3,
+          "rejected": 0,
+          "cer_before": 0.04477611940298507,
+          "cer_after": 0.0,
+          "wer_before": 0.375,
+          "wer_after": 0.0,
+          "final": "As informações foram verificadas pela comissão técnica responsável.",
+          "elapsed_ms": 2.5,
+          "corrections": [
+            {
+              "original": "informaçoes",
+              "corrected": "informações",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "diacritic_only",
+              "evidence": [
+                "regra:missing_tilde",
+                "somente_acentuacao"
+              ]
+            },
+            {
+              "original": "comissao",
+              "corrected": "comissão",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "diacritic_only",
+              "evidence": [
+                "regra:missing_tilde",
+                "somente_acentuacao"
+              ]
+            },
+            {
+              "original": "responsavel",
+              "corrected": "responsável",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "diacritic_only",
+              "evidence": [
+                "somente_acentuacao"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pt09",
+          "kind": "errors",
+          "status": "applied",
+          "accepted": 3,
+          "rejected": 0,
+          "cer_before": 0.08064516129032258,
+          "cer_after": 0.0,
+          "wer_before": 0.375,
+          "wer_after": 0.0,
+          "final": "O paciente apresentou melhora significativa após o tratamento.",
+          "elapsed_ms": 2.3,
+          "corrections": [
+            {
+              "original": "rnelhora",
+              "corrected": "melhora",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "visual_confusion",
+              "evidence": [
+                "regra:confusable_suffix",
+                "confusao_visual_ocr"
+              ]
+            },
+            {
+              "original": "signiflcativa",
+              "corrected": "significativa",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "visual_confusion",
+              "evidence": [
+                "confusao_visual_ocr"
+              ]
+            },
+            {
+              "original": "tratarnento",
+              "corrected": "tratamento",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "visual_confusion",
+              "evidence": [
+                "regra:confusable_suffix",
+                "confusao_visual_ocr"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pt10",
+          "kind": "errors",
+          "status": "applied",
+          "accepted": 2,
+          "rejected": 0,
+          "cer_before": 0.03225806451612903,
+          "cer_after": 0.0,
+          "wer_before": 0.25,
+          "wer_after": 0.0,
+          "final": "A conferência discutiu políticas públicas de inclusão digital.",
+          "elapsed_ms": 2.3,
+          "corrections": [
+            {
+              "original": "conferêncla",
+              "corrected": "conferência",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "visual_confusion",
+              "evidence": [
+                "regra:confusable_suffix",
+                "confusao_visual_ocr"
+              ]
+            },
+            {
+              "original": "inclusao",
+              "corrected": "inclusão",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "diacritic_only",
+              "evidence": [
+                "regra:missing_tilde",
+                "somente_acentuacao"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pt11",
+          "kind": "errors",
+          "status": "applied",
+          "accepted": 2,
+          "rejected": 1,
+          "cer_before": 0.05263157894736842,
+          "cer_after": 0.0,
+          "wer_before": 0.2222222222222222,
+          "wer_after": 0.0,
+          "final": "Os dados indicam crescimento de 4,5% no último trimestre.",
+          "elapsed_ms": 2.0,
+          "corrections": [
+            {
+              "original": "crescirnento",
+              "corrected": "crescimento",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "visual_confusion",
+              "evidence": [
+                "regra:confusable_suffix",
+                "confusao_visual_ocr"
+              ]
+            },
+            {
+              "original": "ultimo",
+              "corrected": "último",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "diacritic_only",
+              "evidence": [
+                "somente_acentuacao"
+              ]
+            },
+            {
+              "original": "4,5%",
+              "corrected": "5,4%",
+              "status": "rejected",
+              "code": "protected_measure",
+              "edit_class": null,
+              "evidence": []
+            }
+          ]
+        },
+        {
+          "id": "pt12",
+          "kind": "errors",
+          "status": "applied",
+          "accepted": 2,
+          "rejected": 0,
+          "cer_before": 0.06349206349206349,
+          "cer_after": 0.0,
+          "wer_before": 0.25,
+          "wer_after": 0.0,
+          "final": "A biblioteca disponibiliza obras raras para pesquisa acadêmica.",
+          "elapsed_ms": 2.3,
+          "corrections": [
+            {
+              "original": "bibl1oteca",
+              "corrected": "biblioteca",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "visual_confusion",
+              "evidence": [
+                "regra:digit_in_word",
+                "confusao_visual_ocr"
+              ]
+            },
+            {
+              "original": "acadernica",
+              "corrected": "acadêmica",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "visual_confusion",
+              "evidence": [
+                "confusao_visual_ocr"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pt13",
+          "kind": "clean",
+          "status": "applied",
+          "accepted": 1,
+          "rejected": 0,
+          "cer_before": 0.0,
+          "cer_after": 0.0196078431372549,
+          "wer_before": 0.0,
+          "wer_after": 0.125,
+          "final": "O relatório finai será publicado na próxima semana.",
+          "elapsed_ms": 1.5,
+          "corrections": [
+            {
+              "original": "final",
+              "corrected": "finai",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "visual_confusion",
+              "evidence": [
+                "confusao_visual_ocr"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pt14",
+          "kind": "clean",
+          "status": "all_rejected",
+          "accepted": 0,
+          "rejected": 1,
+          "cer_before": 0.0,
+          "cer_after": 0.0,
+          "wer_before": 0.0,
+          "wer_after": 0.0,
+          "final": "Precisamos de mais tempo para concluir a análise dos resultados.",
+          "elapsed_ms": 2.6,
+          "corrections": [
+            {
+              "original": "resultados",
+              "corrected": "achados",
+              "status": "rejected",
+              "code": "edit_too_large",
+              "edit_class": "implausible",
+              "evidence": []
+            }
+          ]
+        },
+        {
+          "id": "pt15",
+          "kind": "clean",
+          "status": "all_rejected",
+          "accepted": 0,
+          "rejected": 2,
+          "cer_before": 0.0,
+          "cer_after": 0.0,
+          "wer_before": 0.0,
+          "wer_after": 0.0,
+          "final": "O modelo transformer utiliza atenção multi-cabeça e embeddings posicionais.",
+          "elapsed_ms": 2.6,
+          "corrections": [
+            {
+              "original": "transformer",
+              "corrected": "transformador",
+              "status": "rejected",
+              "code": "not_an_ocr_error",
+              "edit_class": "implausible",
+              "evidence": []
+            },
+            {
+              "original": "embeddings",
+              "corrected": "incorporações",
+              "status": "rejected",
+              "code": "edit_too_large",
+              "edit_class": "implausible",
+              "evidence": []
+            }
+          ]
+        },
+        {
+          "id": "pt16",
+          "kind": "clean",
+          "status": "all_rejected",
+          "accepted": 0,
+          "rejected": 1,
+          "cer_before": 0.0,
+          "cer_after": 0.0,
+          "wer_before": 0.0,
+          "wer_after": 0.0,
+          "final": "Joaquim Nabuco defendeu a abolição no Parlamento.",
+          "elapsed_ms": 1.2,
+          "corrections": [
+            {
+              "original": "Nabuco",
+              "corrected": "Nabuca",
+              "status": "rejected",
+              "code": "protected_name_without_evidence",
+              "edit_class": "minor_edit",
+              "evidence": []
+            }
+          ]
+        },
+        {
+          "id": "pt17",
+          "kind": "errors",
+          "status": "applied",
+          "accepted": 3,
+          "rejected": 0,
+          "cer_before": 0.06666666666666667,
+          "cer_after": 0.0,
+          "wer_before": 0.375,
+          "wer_after": 0.0,
+          "final": "A comunidade participou ativamente das decisões do conselho.",
+          "elapsed_ms": 1.7,
+          "corrections": [
+            {
+              "original": "cornunidade",
+              "corrected": "comunidade",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "visual_confusion",
+              "evidence": [
+                "confusao_visual_ocr"
+              ]
+            },
+            {
+              "original": "decisoes",
+              "corrected": "decisões",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "diacritic_only",
+              "evidence": [
+                "regra:missing_tilde",
+                "somente_acentuacao"
+              ]
+            },
+            {
+              "original": "conse1ho",
+              "corrected": "conselho",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "visual_confusion",
+              "evidence": [
+                "regra:digit_in_word",
+                "confusao_visual_ocr"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pt18",
+          "kind": "errors",
+          "status": "applied",
+          "accepted": 2,
+          "rejected": 0,
+          "cer_before": 0.047619047619047616,
+          "cer_after": 0.0,
+          "wer_before": 0.18181818181818182,
+          "wer_after": 0.0,
+          "final": "O laboratório mediu a temperatura de 37°C em todas as amostras.",
+          "elapsed_ms": 2.5,
+          "corrections": [
+            {
+              "original": "laboratorio",
+              "corrected": "laboratório",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "diacritic_only",
+              "evidence": [
+                "somente_acentuacao"
+              ]
+            },
+            {
+              "original": "arnostras",
+              "corrected": "amostras",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "visual_confusion",
+              "evidence": [
+                "confusao_visual_ocr"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pt19",
+          "kind": "errors",
+          "status": "applied",
+          "accepted": 1,
+          "rejected": 0,
+          "cer_before": 0.031746031746031744,
+          "cer_after": 0.0,
+          "wer_before": 0.1111111111111111,
+          "wer_after": 0.0,
+          "final": "Recomenda-se a leitura atenta do documento antes da assinatura.",
+          "elapsed_ms": 2.0,
+          "corrections": [
+            {
+              "original": "docurnento",
+              "corrected": "documento",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "visual_confusion",
+              "evidence": [
+                "regra:confusable_suffix",
+                "confusao_visual_ocr"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pt20",
+          "kind": "errors",
+          "status": "applied",
+          "accepted": 3,
+          "rejected": 0,
+          "cer_before": 0.07017543859649122,
+          "cer_after": 0.0,
+          "wer_before": 0.375,
+          "wer_after": 0.0,
+          "final": "A preservação do acervo depende de investimento contínuo.",
+          "elapsed_ms": 1.7,
+          "corrections": [
+            {
+              "original": "preservaçao",
+              "corrected": "preservação",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "diacritic_only",
+              "evidence": [
+                "regra:missing_tilde",
+                "somente_acentuacao"
+              ]
+            },
+            {
+              "original": "investirnento",
+              "corrected": "investimento",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "visual_confusion",
+              "evidence": [
+                "regra:confusable_suffix",
+                "confusao_visual_ocr"
+              ]
+            },
+            {
+              "original": "continuo",
+              "corrected": "contínuo",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "diacritic_only",
+              "evidence": [
+                "somente_acentuacao"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pt21",
+          "kind": "errors",
+          "status": "applied",
+          "accepted": 3,
+          "rejected": 1,
+          "cer_before": 0.09433962264150944,
+          "cer_after": 0.0,
+          "wer_before": 0.375,
+          "wer_after": 0.0,
+          "final": "Nenhum aluno foi prejudicado pela mudança de horário.",
+          "elapsed_ms": 1.7,
+          "corrections": [
+            {
+              "original": "Nenhurn",
+              "corrected": "Nenhum",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "visual_confusion",
+              "evidence": [
+                "confusao_visual_ocr"
+              ]
+            },
+            {
+              "original": "rnudança",
+              "corrected": "mudança",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "visual_confusion",
+              "evidence": [
+                "regra:confusable_suffix",
+                "confusao_visual_ocr"
+              ]
+            },
+            {
+              "original": "horario",
+              "corrected": "horário",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "diacritic_only",
+              "evidence": [
+                "somente_acentuacao"
+              ]
+            },
+            {
+              "original": "aluno",
+              "corrected": "aluna",
+              "status": "rejected",
+              "code": "implausible_without_evidence",
+              "edit_class": "minor_edit",
+              "evidence": []
+            }
+          ]
+        },
+        {
+          "id": "pt22",
+          "kind": "clean",
+          "status": "all_rejected",
+          "accepted": 0,
+          "rejected": 2,
+          "cer_before": 0.0,
+          "cer_after": 0.0,
+          "wer_before": 0.0,
+          "wer_after": 0.0,
+          "final": "A cidade recebeu 2.300 visitantes durante o festival de inverno.",
+          "elapsed_ms": 3.1,
+          "corrections": [
+            {
+              "original": "cidade",
+              "corrected": "município",
+              "status": "rejected",
+              "code": "edit_too_large",
+              "edit_class": "implausible",
+              "evidence": []
+            },
+            {
+              "original": "2.300",
+              "corrected": "2.030",
+              "status": "rejected",
+              "code": "protected_number",
+              "edit_class": null,
+              "evidence": []
+            }
+          ]
+        },
+        {
+          "id": "pt23",
+          "kind": "errors",
+          "status": "applied",
+          "accepted": 1,
+          "rejected": 0,
+          "cer_before": 0.0392156862745098,
+          "cer_after": 0.0,
+          "wer_before": 0.14285714285714285,
+          "wer_after": 0.0,
+          "final": "O texto original deve ser preservado integralmente.",
+          "elapsed_ms": 1.7,
+          "corrections": [
+            {
+              "original": "integralrnente",
+              "corrected": "integralmente",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "visual_confusion",
+              "evidence": [
+                "regra:confusable_suffix",
+                "confusao_visual_ocr"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pt24",
+          "kind": "errors",
+          "status": "applied",
+          "accepted": 1,
+          "rejected": 2,
+          "cer_before": 0.029850746268656716,
+          "cer_after": 0.014925373134328358,
+          "wer_before": 0.25,
+          "wer_after": 0.125,
+          "final": "Os pesquisadores publicaram os resultados em revista internaciona1.",
+          "elapsed_ms": 2.4,
+          "corrections": [
+            {
+              "original": "pub1icaram",
+              "corrected": "publicaram",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "visual_confusion",
+              "evidence": [
+                "regra:digit_in_word",
+                "confusao_visual_ocr"
+              ]
+            },
+            {
+              "original": "internaciona1",
+              "corrected": "internacional",
+              "status": "rejected",
+              "code": "protected_code",
+              "edit_class": null,
+              "evidence": []
+            },
+            {
+              "original": "resultados",
+              "corrected": "achados",
+              "status": "rejected",
+              "code": "edit_too_large",
+              "edit_class": "implausible",
+              "evidence": []
+            }
+          ]
+        },
+        {
+          "id": "pt25",
+          "kind": "clean",
+          "status": "all_rejected",
+          "accepted": 0,
+          "rejected": 2,
+          "cer_before": 0.0,
+          "cer_after": 0.0,
+          "wer_before": 0.0,
+          "wer_after": 0.0,
+          "final": "Segundo o IBGE, a taxa de desemprego caiu em 2025.",
+          "elapsed_ms": 1.3,
+          "corrections": [
+            {
+              "original": "2025",
+              "corrected": "2024",
+              "status": "rejected",
+              "code": "protected_number",
+              "edit_class": null,
+              "evidence": []
+            },
+            {
+              "original": "IBGE",
+              "corrected": "IBEG",
+              "status": "rejected",
+              "code": "protected_name_without_evidence",
+              "edit_class": "implausible",
+              "evidence": []
+            }
+          ]
+        },
+        {
+          "id": "pt26",
+          "kind": "errors",
+          "status": "applied",
+          "accepted": 1,
+          "rejected": 1,
+          "cer_before": 0.017857142857142856,
+          "cer_after": 0.03571428571428571,
+          "wer_before": 0.1111111111111111,
+          "wer_after": 0.2222222222222222,
+          "final": "A acessibilidade digita1 é um direito garantido por lci.",
+          "elapsed_ms": 2.2,
+          "corrections": [
+            {
+              "original": "digita1",
+              "corrected": "digital",
+              "status": "rejected",
+              "code": "protected_code",
+              "edit_class": null,
+              "evidence": []
+            },
+            {
+              "original": "lei",
+              "corrected": "lci",
+              "status": "accepted",
+              "code": null,
+              "edit_class": "visual_confusion",
+              "evidence": [
+                "confusao_visual_ocr"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

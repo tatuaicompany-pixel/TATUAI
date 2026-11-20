@@ -1,0 +1,2 @@
+e8a81fcc066ecc529669822d07d7d94389cbfcba719f9817c4c25579d4d0d828  ocr_teste_easy_openv2.3.py
+# 100390 bytes. Arquivo do baseline NÃO foi alterado nesta fase.

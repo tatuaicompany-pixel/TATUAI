@@ -1,0 +1,231 @@
+<#
+    TATU'AI LENS NEXT - inicializador oficial.
+
+    Acionado pelo atalho "LENS_NEXT" da Area de Trabalho, atraves de launcher\lens-next.vbs
+    (que o executa sem janela de terminal).
+
+    O que faz, nesta ordem:
+      1. Entra no diretorio do projeto (raiz, nao a Area de Trabalho).
+      2. Verifica se ja existe uma instancia ativa; se houver, apenas reabre a interface nela.
+      3. Confere o ambiente Python com "python -m lens_next check".
+      4. Escolhe uma porta livre (preferencia: config/default.toml).
+      5. Sobe o backend com pythonw.exe (sem console) e espera /api/v1/health responder.
+      6. Abre a interface no navegador padrao.
+    Qualquer falha vira uma caixa de mensagem legivel + registro em <runtime>\logs\launcher.log.
+
+    Para encerrar com seguranca: launcher\Stop-LensNext.ps1
+#>
+[CmdletBinding()]
+param(
+    [switch]$NoBrowser,
+    [int]$Port = 0
+)
+
+$ErrorActionPreference = 'Stop'
+
+$ProjectRoot = Split-Path -Parent $PSScriptRoot
+$RuntimeHome = if ($env:LENS_NEXT_HOME) { $env:LENS_NEXT_HOME } else { Join-Path $env:USERPROFILE '.tatuai\lens-next' }
+$RunFile = Join-Path $RuntimeHome 'run\server.json'
+$LogDir  = Join-Path $RuntimeHome 'logs'
+$LogFile = Join-Path $LogDir 'launcher.log'
+$VenvDir = Join-Path $RuntimeHome 'venv'
+$PyW     = Join-Path $VenvDir 'Scripts\pythonw.exe'
+$Py      = Join-Path $VenvDir 'Scripts\python.exe'
+
+New-Item -ItemType Directory -Force -Path $LogDir | Out-Null
+
+function Write-Log {
+    param([string]$Message)
+    $line = '{0}  {1}' -f (Get-Date -Format 'yyyy-MM-dd HH:mm:ss'), $Message
+    try { Add-Content -LiteralPath $LogFile -Value $line -Encoding UTF8 } catch { }
+}
+
+function Show-Problem {
+    param([string]$Title, [string]$Message)
+    Write-Log ("ERRO [{0}] {1}" -f $Title, ($Message -replace '\r?\n', ' | '))
+    try {
+        Add-Type -AssemblyName System.Windows.Forms | Out-Null
+        $full = $Message + "`r`n`r`nRegistro completo:`r`n" + $LogFile
+        [System.Windows.Forms.MessageBox]::Show($full, "LENS NEXT - $Title",
+            [System.Windows.Forms.MessageBoxButtons]::OK,
+            [System.Windows.Forms.MessageBoxIcon]::Error) | Out-Null
+    } catch {
+        Write-Log "nao foi possivel exibir a caixa de mensagem: $($_.Exception.Message)"
+    }
+}
+
+function Test-Health {
+    param([int]$HealthPort)
+    try {
+        $r = Invoke-RestMethod -Uri "http://127.0.0.1:$HealthPort/api/v1/health" -TimeoutSec 3 -Method Get
+        if ($r.app -eq 'lens-next') { return $r }
+    } catch { }
+    return $null
+}
+
+function Get-RunningInstance {
+    if (-not (Test-Path -LiteralPath $RunFile)) { return $null }
+    try {
+        $info = Get-Content -LiteralPath $RunFile -Raw -Encoding UTF8 | ConvertFrom-Json
+    } catch {
+        Write-Log 'run\server.json ilegivel; sera descartado'
+        Remove-Item -LiteralPath $RunFile -Force -ErrorAction SilentlyContinue
+        return $null
+    }
+    if (-not $info.port) { return $null }
+    $health = Test-Health -HealthPort ([int]$info.port)
+    if ($health) {
+        return [pscustomobject]@{ Port = [int]$info.port; Health = $health }
+    }
+    Write-Log ("instancia registrada na porta {0} nao respondeu; registro obsoleto removido" -f $info.port)
+    Remove-Item -LiteralPath $RunFile -Force -ErrorAction SilentlyContinue
+    return $null
+}
+
+function Test-PortFree {
+    param([int]$Candidate)
+    try {
+        $listener = New-Object System.Net.Sockets.TcpListener([System.Net.IPAddress]::Loopback, $Candidate)
+        $listener.Start(); $listener.Stop()
+        return $true
+    } catch { return $false }
+}
+
+function Get-PreferredPort {
+    $configFile = Join-Path $ProjectRoot 'config\default.toml'
+    if (Test-Path -LiteralPath $configFile) {
+        $match = Select-String -LiteralPath $configFile -Pattern '^\s*port\s*=\s*(\d+)' | Select-Object -First 1
+        if ($match) { return [int]$match.Matches[0].Groups[1].Value }
+    }
+    return 8765
+}
+
+function Get-FreePort {
+    param([int]$Preferred)
+    if ($Preferred -gt 0 -and (Test-PortFree $Preferred)) { return $Preferred }
+    $listener = New-Object System.Net.Sockets.TcpListener([System.Net.IPAddress]::Loopback, 0)
+    $listener.Start()
+    $free = $listener.LocalEndpoint.Port
+    $listener.Stop()
+    Write-Log "porta $Preferred ocupada; usando $free"
+    return $free
+}
+
+function Open-Interface {
+    param([int]$UiPort)
+    if ($NoBrowser) { return }
+    Start-Process "http://127.0.0.1:$UiPort/" | Out-Null
+}
+
+try {
+    Write-Log '================ inicio ================'
+    if (-not (Test-Path -LiteralPath $ProjectRoot)) { throw "pasta do projeto inexistente: $ProjectRoot" }
+
+    # (2) diretorio de trabalho correto: a raiz do projeto
+    Set-Location -LiteralPath $ProjectRoot
+    Write-Log "projeto: $ProjectRoot"
+    $env:PYTHONPATH = Join-Path $ProjectRoot 'src'
+    $env:PYTHONUTF8 = '1'
+
+    # (4) instancia unica: reaproveita a que ja estiver no ar
+    $running = Get-RunningInstance
+    if ($running) {
+        Write-Log ("instancia ativa na porta {0} (status {1}); reabrindo a interface" -f $running.Port, $running.Health.status)
+        Open-Interface -UiPort $running.Port
+        exit 0
+    }
+
+    # (5) ambiente Python
+    if (-not (Test-Path -LiteralPath $Py)) {
+        Show-Problem 'Ambiente nao encontrado' @"
+O ambiente Python do LENS NEXT nao foi encontrado em:
+$VenvDir
+
+Para criar o ambiente, abra o PowerShell na pasta do projeto e execute:
+  py -3.12 -m venv "$VenvDir"
+  & "$Py" -m pip install -r requirements.lock.txt
+"@
+        exit 1
+    }
+
+    $checkOut = Join-Path $LogDir 'check.out'
+    $checkErr = Join-Path $LogDir 'check.err'
+    $check = Start-Process -FilePath $Py -ArgumentList @('-X', 'utf8', '-m', 'lens_next', 'check') `
+        -WorkingDirectory $ProjectRoot -WindowStyle Hidden -Wait -PassThru `
+        -RedirectStandardOutput $checkOut -RedirectStandardError $checkErr
+    $checkText = if (Test-Path -LiteralPath $checkOut) { (Get-Content -LiteralPath $checkOut -Raw) } else { '' }
+    Write-Log "check (codigo $($check.ExitCode)): $($checkText.Trim())"
+    if ($check.ExitCode -ne 0) {
+        $problems = ''
+        try { $problems = (($checkText | ConvertFrom-Json).problems) -join "`r`n  - " } catch { }
+        if (-not $problems) {
+            $problems = (Get-Content -LiteralPath $checkErr -Raw -ErrorAction SilentlyContinue)
+        }
+        Show-Problem 'Ambiente incompleto' @"
+O LENS NEXT nao pode iniciar porque o ambiente esta incompleto:
+
+  - $problems
+
+Reinstale as dependencias com:
+  & "$Py" -m pip install -r "$ProjectRoot\requirements.lock.txt"
+"@
+        exit 1
+    }
+
+    # (1) backend
+    $chosenPort = if ($Port -gt 0) { Get-FreePort -Preferred $Port } else { Get-FreePort -Preferred (Get-PreferredPort) }
+    $exe = if (Test-Path -LiteralPath $PyW) { $PyW } else { $Py }
+    Write-Log "subindo o servidor em 127.0.0.1:$chosenPort com $exe"
+    $server = Start-Process -FilePath $exe -ArgumentList @('-X', 'utf8', '-m', 'lens_next', 'serve', '--port', "$chosenPort") `
+        -WorkingDirectory $ProjectRoot -WindowStyle Hidden -PassThru
+
+    $deadline = (Get-Date).AddSeconds(90)
+    $health = $null
+    while ((Get-Date) -lt $deadline) {
+        if ($server.HasExited) { break }
+        $health = Test-Health -HealthPort $chosenPort
+        if ($health) { break }
+        Start-Sleep -Milliseconds 400
+    }
+
+    if (-not $health) {
+        $tail = ''
+        $stderrLog = Join-Path $LogDir 'stderr.log'
+        foreach ($candidate in @($stderrLog, (Join-Path $LogDir 'lens-next.log'))) {
+            if (Test-Path -LiteralPath $candidate) {
+                $tail = (Get-Content -LiteralPath $candidate -Tail 15 -ErrorAction SilentlyContinue) -join "`r`n"
+                if ($tail) { break }
+            }
+        }
+        if ($server.HasExited) {
+            Show-Problem 'O servidor encerrou ao iniciar' @"
+O backend do LENS NEXT terminou sozinho (codigo $($server.ExitCode)) antes de ficar pronto.
+
+Ultimas mensagens:
+$tail
+"@
+        } else {
+            try { $server.Kill() } catch { }
+            Show-Problem 'O servidor nao respondeu' @"
+O backend nao respondeu em http://127.0.0.1:$chosenPort apos 90 segundos e foi encerrado.
+
+Ultimas mensagens:
+$tail
+"@
+        }
+        exit 1
+    }
+
+    Write-Log ("pronto: porta {0}, status {1}, instancia {2}" -f $chosenPort, $health.status, $health.instance_id)
+    if ($health.status -ne 'ok') {
+        Write-Log ("atencao: verificacoes degradadas -> {0}" -f ($health.checks | ConvertTo-Json -Compress))
+    }
+
+    # (interface)
+    Open-Interface -UiPort $chosenPort
+    exit 0
+}
+catch {
+    Show-Problem 'Falha inesperada' $_.Exception.Message
+    exit 1
+}

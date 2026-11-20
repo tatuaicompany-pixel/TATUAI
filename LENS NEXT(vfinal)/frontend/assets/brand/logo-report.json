@@ -1,0 +1,23 @@
+{
+  "source": "branding/source/tatuai-logo-original.png",
+  "master_size": 289,
+  "symbol_color": "#1597E5",
+  "outputs": [
+    "tatuai-symbol.png",
+    "tatuai-symbol-32.png",
+    "tatuai-symbol-64.png",
+    "tatuai-symbol-128.png",
+    "tatuai-symbol-256.png",
+    "launcher/lens-next.ico"
+  ],
+  "background_rgb": [
+    56.0,
+    182.0,
+    255.0
+  ],
+  "symbol_rgb": [
+    254.0,
+    248.0,
+    243.0
+  ]
+}

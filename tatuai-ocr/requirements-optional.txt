@@ -1,0 +1,35 @@
+# Dependências opcionais — NÃO entram no pipeline de produção automaticamente
+
+Instale somente para experimentos. O motor oficial continua EasyOCR.
+
+## Tesseract
+
+Pacote Python: `pytesseract>=0.3.13`
+Binário de sistema: Tesseract OCR (não é o pip)
+Variáveis: `TESSERACT_CMD` (caminho do .exe) e opcionalmente `TESSDATA_PREFIX`
+Tamanho: ~80–200 MB com tessdata por/eng
+CPU/GPU: CPU
+Limitação: neste ambiente o binário não estava no PATH; pytesseract sozinho não executa OCR.
+
+Instalação Windows (manual, não silenciosa):
+https://github.com/UB-Mannheim/tesseract/wiki
+
+## PaddleOCR
+
+Pacote: `paddleocr` + `paddlepaddle`
+Tamanho: ~200–800 MB de wheels + modelos no primeiro uso
+CPU/GPU: CPU possível, GPU opcional
+Limitação: suporte a Python 3.14 é incerto; se o import falhar, permanece experimental.
+
+## TrOCR / Transformers
+
+Pacotes: `transformers`, `torch`
+Modelo avaliado (não baixado por padrão): `microsoft/trocr-base-printed` (~500 MB)
+CPU/GPU: CPU muito lenta; GPU recomendada se for usado
+Limitação: `enable_trocr=False` por padrão. Não carrega pesos só para sondar disponibilidade.
+
+## EasyOCR (produção)
+
+Pacote: `easyocr>=1.7` (já em requirements.txt)
+Modelos: baixados na primeira execução (~100 MB craft+latin)
+CPU/GPU: CPU neste projeto (`gpu=false` na UI)

@@ -1,0 +1,34 @@
+sample_id,language,image,engine,status,cer,latency_ms,failure_kind,diagnostic
+13,unknown,IMG_013.JPG.jpeg,ppocr-current,ok,1.0000,5451.8,high_cer_loss,"CER=1.000 (S=0, D=17, I=0)"
+24,fr,IMG_024.JPG,ppocr-current,ok,0.9484,2459.9,high_cer_loss,"CER=0.948 (S=40, D=861, I=0)"
+25,en,IMG_025.PNG.png,ppocr-current,ok,0.9164,2829.8,high_cer_loss,"CER=0.916 (S=53, D=199, I=0)"
+1,unknown,IMG_0001.JPG.jpeg,ppocr-current+linecrops,ok,0.3918,85386.9,excessive_latency,latency=85387ms (CPU constraint)
+2,unknown,IMG_0002.JPG.jpeg,ppocr-current+linecrops,ok,0.5000,48220.8,excessive_latency,latency=48221ms (CPU constraint)
+3,unknown,IMG_0003.JPG.jpeg,ppocr-current+linecrops,ok,0.7360,48912.9,excessive_latency,latency=48913ms (CPU constraint)
+5,unknown,IMG_005.JPG.jpg,ppocr-current+linecrops,ok,0.5327,42519.7,excessive_latency,latency=42520ms (CPU constraint)
+6,unknown,IMG_006.JPG.jpeg,ppocr-current+linecrops,ok,0.6709,36762.1,excessive_latency,latency=36762ms (CPU constraint)
+8,pt,IMG_008.JPG.jpeg,ppocr-current+linecrops,ok,0.4071,33833.0,excessive_latency,latency=33833ms (CPU constraint)
+13,unknown,IMG_013.JPG.jpeg,ppocr-current+linecrops,ok,1.0000,7015.5,high_cer_loss,"CER=1.000 (S=0, D=17, I=0)"
+15,pt,IMG_015.JPG.png,ppocr-current+linecrops,ok,0.1965,33121.7,excessive_latency,latency=33122ms (CPU constraint)
+16,unknown,IMG_016.PNG.png,ppocr-current+linecrops,ok,0.5253,41285.2,excessive_latency,latency=41285ms (CPU constraint)
+21,pt,IMG_021.JPG,ppocr-current+linecrops,ok,0.2170,47799.3,excessive_latency,latency=47799ms (CPU constraint)
+24,fr,IMG_024.JPG,ppocr-current+linecrops,ok,0.9684,26836.0,high_cer_loss,"CER=0.968 (S=17, D=903, I=0)"
+25,en,IMG_025.PNG.png,ppocr-current+linecrops,ok,0.9018,3387.7,high_cer_loss,"CER=0.902 (S=45, D=203, I=0)"
+27,unknown,IMG_027.JPG,ppocr-current+linecrops,ok,0.3443,42380.8,excessive_latency,latency=42381ms (CPU constraint)
+30,es,IMG_030.JPG,ppocr-current+linecrops,ok,0.1336,38792.7,excessive_latency,latency=38793ms (CPU constraint)
+14,unknown,IMG_014.JPG.jpeg,ppocr-v5-mobile,ok,0.8636,1086.7,high_cer_loss,"CER=0.864 (S=6, D=13, I=0)"
+24,fr,IMG_024.JPG,ppocr-v5-mobile,ok,0.9474,1899.6,high_cer_loss,"CER=0.947 (S=37, D=863, I=0)"
+25,en,IMG_025.PNG.png,ppocr-v5-mobile,ok,0.9127,2273.6,high_cer_loss,"CER=0.913 (S=47, D=204, I=0)"
+14,unknown,IMG_014.JPG.jpeg,ppocr-v5-latin-mobile,ok,0.9091,1056.6,high_cer_loss,"CER=0.909 (S=5, D=15, I=0)"
+24,fr,IMG_024.JPG,ppocr-v5-latin-mobile,ok,0.9705,1769.7,high_cer_loss,"CER=0.971 (S=39, D=883, I=0)"
+25,en,IMG_025.PNG.png,ppocr-v5-latin-mobile,ok,0.9200,2155.0,high_cer_loss,"CER=0.920 (S=49, D=204, I=0)"
+24,fr,IMG_024.JPG,ppocr-v5-latin-mobile+linecrops,ok,0.9684,1973.6,high_cer_loss,"CER=0.968 (S=36, D=884, I=0)"
+25,en,IMG_025.PNG.png,ppocr-v5-latin-mobile+linecrops,ok,0.9055,2217.0,high_cer_loss,"CER=0.905 (S=50, D=199, I=0)"
+1,unknown,IMG_0001.JPG.jpeg,ppocr-v6-medium,ok,0.2062,32261.5,excessive_latency,latency=32262ms (CPU constraint)
+24,fr,IMG_024.JPG,ppocr-v6-medium,ok,0.9516,13724.7,high_cer_loss,"CER=0.952 (S=40, D=864, I=0)"
+25,en,IMG_025.PNG.png,ppocr-v6-medium,ok,0.9309,11513.9,high_cer_loss,"CER=0.931 (S=41, D=215, I=0)"
+27,unknown,IMG_027.JPG,ppocr-v6-medium,ok,0.3171,40261.5,excessive_latency,latency=40262ms (CPU constraint)
+1,unknown,IMG_0001.JPG.jpeg,ppocr-v5-server,ok,0.3608,98865.0,excessive_latency,latency=98865ms (CPU constraint)
+8,pt,IMG_008.JPG.jpeg,ppocr-v5-server,ok,0.1947,77762.6,excessive_latency,latency=77763ms (CPU constraint)
+17,es,IMG_017.JPG.JPG,ppocr-v5-server,ok,0.3214,42077.1,excessive_latency,latency=42077ms (CPU constraint)
+24,fr,IMG_024.JPG,ppocr-v5-server,ok,0.9695,35237.4,high_cer_loss; excessive_latency,"CER=0.969 (S=38, D=883, I=0); latency=35237ms (CPU constraint)"

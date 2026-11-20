@@ -1,0 +1,798 @@
+{
+  "run_version": "phase7-run/1",
+  "metric_version": "lnx-bench-1/metrics/1",
+  "run_id": "paddle_v5_server_stratified",
+  "generated_at": "2026-11-01T20:07:31.761381+00:00",
+  "corpus": {
+    "root": "corpus",
+    "pairs": 30,
+    "manifest_version": "htr-corpus/1",
+    "sample_ids": [
+      1,
+      8,
+      10,
+      17,
+      24
+    ]
+  },
+  "args": {
+    "corpus": "corpus",
+    "engines": [
+      "ppocr-v5-server"
+    ],
+    "variants": [
+      "original"
+    ],
+    "sample_ids": [
+      1,
+      8,
+      10,
+      17,
+      24
+    ],
+    "out": "reports\\htr\\phase7_runs",
+    "run_id": "paddle_v5_server_stratified",
+    "bootstrap": 1000,
+    "bootstrap_seed": 7,
+    "limit": 0,
+    "threads": 8,
+    "notes": ""
+  },
+  "environment": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "executable": "C:\\Users\\sandr\\LENS_ZERO_runtime\\venv-paddle312\\Scripts\\python.exe",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "packages": {
+      "paddleocr": "3.7.0",
+      "paddlepaddle": "3.3.1",
+      "paddlepaddle-gpu": null,
+      "paddlex": "3.7.2",
+      "rapidocr": null,
+      "onnxruntime": null,
+      "opencv-python-headless": null,
+      "opencv-python": null,
+      "numpy": "2.3.5",
+      "pillow": "13.0.0",
+      "pytest": null,
+      "psutil": "7.2.2"
+    },
+    "git": {
+      "commit": "c268d257511b0371a606e3e2fd5eb638052cb526",
+      "dirty": true,
+      "status_lines": 22
+    },
+    "paddle_runtime": {
+      "project_root": "C:\\Users\\sandr\\OneDrive\\Área de Trabalho\\LENS NEXT",
+      "runtime_root": "C:\\Users\\sandr\\OneDrive\\Área de Trabalho\\LENS NEXT\\.lab_runtime",
+      "cache_home": "C:\\Users\\sandr\\OneDrive\\Área de Trabalho\\LENS NEXT\\.lab_runtime\\paddlex_cache",
+      "cache_home_short": "C:\\Users\\sandr\\OneDrive\\READET~1\\LENSNE~1\\LAB_RU~1\\PADDLE~1",
+      "temp_dir": "C:\\Users\\sandr\\OneDrive\\READET~1\\LENSNE~1\\LAB_RU~1\\tmp",
+      "hf_home": "C:\\Users\\sandr\\OneDrive\\READET~1\\LENSNE~1\\LAB_RU~1\\hf",
+      "model_source": "huggingface",
+      "tempfile_patched": true,
+      "ascii_short_path_used": true,
+      "mkldnn_disabled": true
+    }
+  },
+  "engines": [
+    {
+      "engine": "ppocr-v5-server",
+      "name": "PP-OCRv5 Server (det+rec)",
+      "runtime": "paddlepaddle",
+      "strategy": "page",
+      "version": "paddleocr 3.7.0 · paddlepaddle 3.3.1 · paddlex 3.7.2 · det=PP-OCRv5_server_det · rec=PP-OCRv5_server_rec · runtime paddlepaddle · device cpu",
+      "card": {
+        "documented_languages": "Chinês simplificado, chinês tradicional, inglês, japonês e pinyin (5 tipos de texto num único modelo). Não documenta português, espanhol ou francês.",
+        "documented_handwriting": "SIM, medido apenas em chinês e inglês: 0,5807 em manuscrito chinês e 0,5806 em manuscrito inglês, contra 0,8679 em inglês impresso. Não há benchmark de manuscrito em português.",
+        "source": "model card oficial PP-OCRv5_server_rec (PaddleOCR/Hugging Face), acessado em 2026-11-01"
+      },
+      "status": "ok",
+      "load_ms": 1070.7,
+      "detail": "",
+      "variants": {
+        "original": {
+          "strict": {
+            "metric_version": "lnx-bench-1/metrics/1",
+            "normalization": "fiel",
+            "scope": "ppocr-v5-server/original/all_inputs",
+            "items": 5,
+            "items_by_status": {
+              "ok": 5
+            },
+            "cer_micro": 0.7565152643335815,
+            "cer_macro": 0.37491725549567434,
+            "wer_micro": 0.8590308370044053,
+            "exact_match_rate": 0.0,
+            "char_edits": {
+              "substitutions": 73,
+              "deletions": 933,
+              "insertions": 10
+            },
+            "word_edits": {
+              "substitutions": 33,
+              "deletions": 161,
+              "insertions": 1
+            },
+            "ref_chars": 1343,
+            "ref_words": 227,
+            "items_without_reference": 0,
+            "hyp_chars_on_empty_reference": 0,
+            "undefined_cer_reason": null,
+            "hyp_chars": 420,
+            "matches": 337,
+            "precision_micro": 0.8023809523809524,
+            "recall_micro": 0.2509307520476545,
+            "f1_micro": 0.38230289279636986,
+            "bootstrap": {
+              "cer_strict": {
+                "point": 0.7565152643335815,
+                "low": 0.175,
+                "high": 0.9235080778107484,
+                "n_boot": 1000
+              },
+              "wer_strict": {
+                "point": 0.8590308370044053,
+                "low": 0.36585365853658536,
+                "high": 0.972,
+                "n_boot": 1000
+              },
+              "exact_match": {
+                "point": 0.0,
+                "low": 0.0,
+                "high": 0.0,
+                "n_boot": 1000
+              },
+              "precision_recall_f1": {
+                "precision": 0.8023809523809524,
+                "recall": 0.2509307520476545,
+                "f1": 0.38230289279636986
+              }
+            }
+          },
+          "normalized": {
+            "metric_version": "lnx-bench-1/metrics/1",
+            "normalization": "fiel",
+            "scope": "ppocr-v5-server/original/all_inputs",
+            "items": 5,
+            "items_by_status": {
+              "ok": 5
+            },
+            "cer_micro": 0.753217259651779,
+            "cer_macro": 0.35934026743767467,
+            "wer_micro": 0.8590308370044053,
+            "exact_match_rate": 0.2,
+            "char_edits": {
+              "substitutions": 89,
+              "deletions": 904,
+              "insertions": 2
+            },
+            "word_edits": {
+              "substitutions": 33,
+              "deletions": 161,
+              "insertions": 1
+            },
+            "ref_chars": 1321,
+            "ref_words": 227,
+            "items_without_reference": 0,
+            "hyp_chars_on_empty_reference": 0,
+            "undefined_cer_reason": null,
+            "hyp_chars": 419,
+            "matches": 328,
+            "precision_micro": 0.7828162291169452,
+            "recall_micro": 0.24829674489023468,
+            "f1_micro": 0.37701149425287356,
+            "bootstrap": {
+              "cer_strict": {
+                "point": 0.753217259651779,
+                "low": 0.15723619322194143,
+                "high": 0.9231540260608085,
+                "n_boot": 1000
+              },
+              "wer_strict": {
+                "point": 0.8590308370044053,
+                "low": 0.36585365853658536,
+                "high": 0.972,
+                "n_boot": 1000
+              },
+              "exact_match": {
+                "point": 0.2,
+                "low": 0.0,
+                "high": 0.6,
+                "n_boot": 1000
+              },
+              "precision_recall_f1": {
+                "precision": 0.7828162291169452,
+                "recall": 0.24829674489023468,
+                "f1": 0.37701149425287356
+              }
+            }
+          },
+          "by_language": {
+            "en": {
+              "metric_version": "lnx-bench-1/metrics/1",
+              "normalization": "fiel",
+              "scope": "ppocr-v5-server/original/en",
+              "items": 1,
+              "items_by_status": {
+                "ok": 1
+              },
+              "cer_micro": 0.028169014084507043,
+              "cer_macro": 0.028169014084507043,
+              "wer_micro": 0.0,
+              "exact_match_rate": 0.0,
+              "char_edits": {
+                "substitutions": 0,
+                "deletions": 2,
+                "insertions": 0
+              },
+              "word_edits": {
+                "substitutions": 0,
+                "deletions": 0,
+                "insertions": 0
+              },
+              "ref_chars": 71,
+              "ref_words": 14,
+              "items_without_reference": 0,
+              "hyp_chars_on_empty_reference": 0,
+              "undefined_cer_reason": null,
+              "hyp_chars": 69,
+              "matches": 69,
+              "precision_micro": 1.0,
+              "recall_micro": 0.971830985915493,
+              "f1_micro": 0.9857142857142858,
+              "bootstrap": {
+                "cer_strict": {
+                  "point": 0.028169014084507043,
+                  "low": 0.028169014084507043,
+                  "high": 0.028169014084507043,
+                  "n_boot": 1000
+                },
+                "wer_strict": {
+                  "point": 0.0,
+                  "low": 0.0,
+                  "high": 0.0,
+                  "n_boot": 1000
+                },
+                "exact_match": {
+                  "point": 0.0,
+                  "low": 0.0,
+                  "high": 0.0,
+                  "n_boot": 1000
+                },
+                "precision_recall_f1": {
+                  "precision": 1.0,
+                  "recall": 0.971830985915493,
+                  "f1": 0.9857142857142858
+                }
+              }
+            },
+            "es": {
+              "metric_version": "lnx-bench-1/metrics/1",
+              "normalization": "fiel",
+              "scope": "ppocr-v5-server/original/es",
+              "items": 1,
+              "items_by_status": {
+                "ok": 1
+              },
+              "cer_micro": 0.32142857142857145,
+              "cer_macro": 0.32142857142857145,
+              "wer_micro": 0.5789473684210527,
+              "exact_match_rate": 0.0,
+              "char_edits": {
+                "substitutions": 7,
+                "deletions": 20,
+                "insertions": 9
+              },
+              "word_edits": {
+                "substitutions": 11,
+                "deletions": 0,
+                "insertions": 0
+              },
+              "ref_chars": 112,
+              "ref_words": 19,
+              "items_without_reference": 0,
+              "hyp_chars_on_empty_reference": 0,
+              "undefined_cer_reason": null,
+              "hyp_chars": 101,
+              "matches": 85,
+              "precision_micro": 0.8415841584158416,
+              "recall_micro": 0.7589285714285714,
+              "f1_micro": 0.7981220657276994,
+              "bootstrap": {
+                "cer_strict": {
+                  "point": 0.32142857142857145,
+                  "low": 0.32142857142857145,
+                  "high": 0.32142857142857145,
+                  "n_boot": 1000
+                },
+                "wer_strict": {
+                  "point": 0.5789473684210527,
+                  "low": 0.5789473684210527,
+                  "high": 0.5789473684210527,
+                  "n_boot": 1000
+                },
+                "exact_match": {
+                  "point": 0.0,
+                  "low": 0.0,
+                  "high": 0.0,
+                  "n_boot": 1000
+                },
+                "precision_recall_f1": {
+                  "precision": 0.8415841584158416,
+                  "recall": 0.7589285714285714,
+                  "f1": 0.7981220657276994
+                }
+              }
+            },
+            "fr": {
+              "metric_version": "lnx-bench-1/metrics/1",
+              "normalization": "fiel",
+              "scope": "ppocr-v5-server/original/fr",
+              "items": 1,
+              "items_by_status": {
+                "ok": 1
+              },
+              "cer_micro": 0.9694736842105263,
+              "cer_macro": 0.9694736842105263,
+              "wer_micro": 1.0,
+              "exact_match_rate": 0.0,
+              "char_edits": {
+                "substitutions": 38,
+                "deletions": 883,
+                "insertions": 0
+              },
+              "word_edits": {
+                "substitutions": 8,
+                "deletions": 146,
+                "insertions": 0
+              },
+              "ref_chars": 950,
+              "ref_words": 154,
+              "items_without_reference": 0,
+              "hyp_chars_on_empty_reference": 0,
+              "undefined_cer_reason": null,
+              "hyp_chars": 67,
+              "matches": 29,
+              "precision_micro": 0.43283582089552236,
+              "recall_micro": 0.030526315789473683,
+              "f1_micro": 0.05703048180924287,
+              "bootstrap": {
+                "cer_strict": {
+                  "point": 0.9694736842105263,
+                  "low": 0.9694736842105263,
+                  "high": 0.9694736842105263,
+                  "n_boot": 1000
+                },
+                "wer_strict": {
+                  "point": 1.0,
+                  "low": 1.0,
+                  "high": 1.0,
+                  "n_boot": 1000
+                },
+                "exact_match": {
+                  "point": 0.0,
+                  "low": 0.0,
+                  "high": 0.0,
+                  "n_boot": 1000
+                },
+                "precision_recall_f1": {
+                  "precision": 0.43283582089552236,
+                  "recall": 0.030526315789473683,
+                  "f1": 0.05703048180924287
+                }
+              }
+            },
+            "pt": {
+              "metric_version": "lnx-bench-1/metrics/1",
+              "normalization": "fiel",
+              "scope": "ppocr-v5-server/original/pt",
+              "items": 1,
+              "items_by_status": {
+                "ok": 1
+              },
+              "cer_micro": 0.19469026548672566,
+              "cer_macro": 0.19469026548672566,
+              "wer_micro": 0.6842105263157895,
+              "exact_match_rate": 0.0,
+              "char_edits": {
+                "substitutions": 18,
+                "deletions": 3,
+                "insertions": 1
+              },
+              "word_edits": {
+                "substitutions": 11,
+                "deletions": 1,
+                "insertions": 1
+              },
+              "ref_chars": 113,
+              "ref_words": 19,
+              "items_without_reference": 0,
+              "hyp_chars_on_empty_reference": 0,
+              "undefined_cer_reason": null,
+              "hyp_chars": 111,
+              "matches": 92,
+              "precision_micro": 0.8288288288288288,
+              "recall_micro": 0.8141592920353983,
+              "f1_micro": 0.8214285714285715,
+              "bootstrap": {
+                "cer_strict": {
+                  "point": 0.19469026548672566,
+                  "low": 0.19469026548672566,
+                  "high": 0.19469026548672566,
+                  "n_boot": 1000
+                },
+                "wer_strict": {
+                  "point": 0.6842105263157895,
+                  "low": 0.6842105263157895,
+                  "high": 0.6842105263157895,
+                  "n_boot": 1000
+                },
+                "exact_match": {
+                  "point": 0.0,
+                  "low": 0.0,
+                  "high": 0.0,
+                  "n_boot": 1000
+                },
+                "precision_recall_f1": {
+                  "precision": 0.8288288288288288,
+                  "recall": 0.8141592920353983,
+                  "f1": 0.8214285714285715
+                }
+              }
+            },
+            "unknown": {
+              "metric_version": "lnx-bench-1/metrics/1",
+              "normalization": "fiel",
+              "scope": "ppocr-v5-server/original/unknown",
+              "items": 1,
+              "items_by_status": {
+                "ok": 1
+              },
+              "cer_micro": 0.36082474226804123,
+              "cer_macro": 0.36082474226804123,
+              "wer_micro": 0.8095238095238095,
+              "exact_match_rate": 0.0,
+              "char_edits": {
+                "substitutions": 10,
+                "deletions": 25,
+                "insertions": 0
+              },
+              "word_edits": {
+                "substitutions": 3,
+                "deletions": 14,
+                "insertions": 0
+              },
+              "ref_chars": 97,
+              "ref_words": 21,
+              "items_without_reference": 0,
+              "hyp_chars_on_empty_reference": 0,
+              "undefined_cer_reason": null,
+              "hyp_chars": 72,
+              "matches": 62,
+              "precision_micro": 0.8611111111111112,
+              "recall_micro": 0.6391752577319587,
+              "f1_micro": 0.7337278106508877,
+              "bootstrap": {
+                "cer_strict": {
+                  "point": 0.36082474226804123,
+                  "low": 0.36082474226804123,
+                  "high": 0.36082474226804123,
+                  "n_boot": 1000
+                },
+                "wer_strict": {
+                  "point": 0.8095238095238095,
+                  "low": 0.8095238095238095,
+                  "high": 0.8095238095238095,
+                  "n_boot": 1000
+                },
+                "exact_match": {
+                  "point": 0.0,
+                  "low": 0.0,
+                  "high": 0.0,
+                  "n_boot": 1000
+                },
+                "precision_recall_f1": {
+                  "precision": 0.8611111111111112,
+                  "recall": 0.6391752577319587,
+                  "f1": 0.7337278106508877
+                }
+              }
+            }
+          },
+          "latency": {
+            "n": 5,
+            "mean_ms": 55848.3,
+            "median_ms": 42077.1,
+            "p95_ms": 98865.0,
+            "max_ms": 98865.0
+          },
+          "memory": {
+            "rss_delta_mb_median": 0.0,
+            "rss_delta_mb_max": 84.6,
+            "tracemalloc_peak_mb_max": null
+          },
+          "line_counts": {
+            "engine_total": 40,
+            "reference_total": 40,
+            "engine_by_sample": [
+              7,
+              16,
+              5,
+              7,
+              5
+            ],
+            "reference_by_sample": [
+              7,
+              2,
+              5,
+              6,
+              20
+            ]
+          },
+          "errors": {
+            "substitutions": 73,
+            "deletions": 933,
+            "insertions": 10,
+            "accent_lost": 2,
+            "accent_added": 0,
+            "case_errors": 3,
+            "punctuation_errors": 215,
+            "digit_errors": 2,
+            "space_errors": 189,
+            "top_confusions": [
+              "o→e:4",
+              " →，:2",
+              "o→s:2",
+              " →\n:2",
+              "I→i:1",
+              "w→W:1",
+              " →1:1",
+              "?→1:1",
+              " →？:1",
+              " →-:1",
+              ".→1:1",
+              " →0:1"
+            ],
+            "top_lost": [
+              " :149",
+              "e:134",
+              "n:80",
+              "s:61",
+              "l:55",
+              "t:50",
+              "a:49",
+              "u:47",
+              "o:42",
+              "i:37",
+              "r:25",
+              "d:23"
+            ],
+            "top_invented": [
+              "l:2",
+              " :1",
+              "-:1",
+              "u:1",
+              "i:1",
+              "s:1",
+              "m:1",
+              "a:1",
+              "n:1"
+            ]
+          }
+        }
+      },
+      "items": [
+        {
+          "engine": "ppocr-v5-server",
+          "variant": "original",
+          "sample_id": 1,
+          "language": "unknown",
+          "image": "IMG_0001.JPG.jpeg",
+          "image_hash": "34cd9832b4013738349c43b0a0b6de8fbfa45b726225173e73fa93a3e5bd296f",
+          "image_width": 1600,
+          "image_height": 1200,
+          "reference": "ABCDEFGHIJ \nKLMNOPQRSTUV \nWXYZ \n\nabcdefghij\nklmnopqrstuv\nwxyz \n\n... * ,; : / , ~ + () ? - _ ! . =",
+          "status": "ok",
+          "error": "",
+          "latency_ms": 98865.0,
+          "load_ms": 1070.7,
+          "engine_version": "paddleocr 3.7.0 · paddlepaddle 3.3.1 · paddlex 3.7.2 · det=PP-OCRv5_server_det · rec=PP-OCRv5_server_rec · runtime paddlepaddle · device cpu",
+          "engine_lines": 7,
+          "ref_lines": 7,
+          "confidence": 0.8834,
+          "hypothesis": "ABCDEFGHiJ\nKLMNOPQRSTUV\nWXYZ\nabcdefghij\nklmnopqrstuv\nWxyz\n*，/，~+11？--10=",
+          "variant_geometry": {
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "offset_x": 0.0,
+            "offset_y": 0.0,
+            "rotation_deg": 0.0
+          },
+          "ref_chars": 97,
+          "hyp_chars": 72,
+          "cer": 0.36082474226804123,
+          "wer": 0.8095238095238095,
+          "exact_match": false,
+          "precision": 0.8611111111111112,
+          "recall": 0.6391752577319587,
+          "f1": 0.7337278106508877,
+          "cer_normalized": 0.3333333333333333,
+          "wer_normalized": 0.8095238095238095,
+          "exact_match_normalized": false,
+          "substitutions": 10,
+          "deletions": 25,
+          "insertions": 0,
+          "matches": 62
+        },
+        {
+          "engine": "ppocr-v5-server",
+          "variant": "original",
+          "sample_id": 8,
+          "language": "pt",
+          "image": "IMG_008.JPG.jpeg",
+          "image_hash": "89672e8ab6f8e64761e560380c0b1c3078ba453a2da28db7852d118950ff3767",
+          "image_width": 1599,
+          "image_height": 504,
+          "reference": "② Biblioteca de anúncios (pesquisar cria-tivos que já estão rodando à mais de 1 semana).\n③ Modelagem do criativo.",
+          "status": "ok",
+          "error": "",
+          "latency_ms": 77762.6,
+          "load_ms": 1070.7,
+          "engine_version": "paddleocr 3.7.0 · paddlepaddle 3.3.1 · paddlex 3.7.2 · det=PP-OCRv5_server_det · rec=PP-OCRv5_server_rec · runtime paddlepaddle · device cpu",
+          "engine_lines": 16,
+          "ref_lines": 2,
+          "confidence": 0.8072,
+          "hypothesis": "2 Biblisteca de anincies  (pesquisar cria-\nπwo que gū ustas redande à mais de1\nsemana).\n3 medelagem do criativo",
+          "variant_geometry": {
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "offset_x": 0.0,
+            "offset_y": 0.0,
+            "rotation_deg": 0.0
+          },
+          "ref_chars": 113,
+          "hyp_chars": 111,
+          "cer": 0.19469026548672566,
+          "wer": 0.6842105263157895,
+          "exact_match": false,
+          "precision": 0.8288288288288288,
+          "recall": 0.8141592920353983,
+          "f1": 0.8214285714285715,
+          "cer_normalized": 0.18584070796460178,
+          "wer_normalized": 0.6842105263157895,
+          "exact_match_normalized": false,
+          "substitutions": 18,
+          "deletions": 3,
+          "insertions": 1,
+          "matches": 92
+        },
+        {
+          "engine": "ppocr-v5-server",
+          "variant": "original",
+          "sample_id": 10,
+          "language": "en",
+          "image": "IMG_010.JPG.jpeg",
+          "image_hash": "56548c2209808a90c79c75351e56a7e58559a04c72ffb4240e4ed1127ede516d",
+          "image_width": 536,
+          "image_height": 394,
+          "reference": "If you could teach \nevery child one \nvalue, what would\nit be?\nOne word.",
+          "status": "ok",
+          "error": "",
+          "latency_ms": 25299.3,
+          "load_ms": 1070.7,
+          "engine_version": "paddleocr 3.7.0 · paddlepaddle 3.3.1 · paddlex 3.7.2 · det=PP-OCRv5_server_det · rec=PP-OCRv5_server_rec · runtime paddlepaddle · device cpu",
+          "engine_lines": 5,
+          "ref_lines": 5,
+          "confidence": 0.9779,
+          "hypothesis": "If you could teach\nevery child one\nvalue, what would\nit be?\nOne word.",
+          "variant_geometry": {
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "offset_x": 0.0,
+            "offset_y": 0.0,
+            "rotation_deg": 0.0
+          },
+          "ref_chars": 71,
+          "hyp_chars": 69,
+          "cer": 0.028169014084507043,
+          "wer": 0.0,
+          "exact_match": false,
+          "precision": 1.0,
+          "recall": 0.971830985915493,
+          "f1": 0.9857142857142858,
+          "cer_normalized": 0.0,
+          "wer_normalized": 0.0,
+          "exact_match_normalized": true,
+          "substitutions": 0,
+          "deletions": 2,
+          "insertions": 0,
+          "matches": 69
+        },
+        {
+          "engine": "ppocr-v5-server",
+          "variant": "original",
+          "sample_id": 17,
+          "language": "es",
+          "image": "IMG_017.JPG.JPG",
+          "image_hash": "571d2c8fc1b53dfeb975af658123e0028a7a0f9f009de3a78fdc4f2578555990",
+          "image_width": 736,
+          "image_height": 734,
+          "reference": "\"La risa no tiene tiempo, \n-luisman\nla imaginación \nno tiene edad \ny los sueños son para siempre\".\n\t\tWalt Disney",
+          "status": "ok",
+          "error": "",
+          "latency_ms": 42077.1,
+          "load_ms": 1070.7,
+          "engine_version": "paddleocr 3.7.0 · paddlepaddle 3.3.1 · paddlex 3.7.2 · det=PP-OCRv5_server_det · rec=PP-OCRv5_server_rec · runtime paddlepaddle · device cpu",
+          "engine_lines": 7,
+          "ref_lines": 6,
+          "confidence": 0.8624,
+          "hypothesis": "Ia pisa n tin tiempr, la imaginacion -luisman\nno tiene edad\ny los suis son\npara siempre?\nWallt Disney",
+          "variant_geometry": {
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "offset_x": 0.0,
+            "offset_y": 0.0,
+            "rotation_deg": 0.0
+          },
+          "ref_chars": 112,
+          "hyp_chars": 101,
+          "cer": 0.32142857142857145,
+          "wer": 0.5789473684210527,
+          "exact_match": false,
+          "precision": 0.8415841584158416,
+          "recall": 0.7589285714285714,
+          "f1": 0.7981220657276994,
+          "cer_normalized": 0.308411214953271,
+          "wer_normalized": 0.5789473684210527,
+          "exact_match_normalized": false,
+          "substitutions": 7,
+          "deletions": 20,
+          "insertions": 9,
+          "matches": 85
+        },
+        {
+          "engine": "ppocr-v5-server",
+          "variant": "original",
+          "sample_id": 24,
+          "language": "fr",
+          "image": "IMG_024.JPG",
+          "image_hash": "ad0e36af176e80586e2dd2b326d78db56d6d79baa012b6a399616f5c1b43f4d4",
+          "image_width": 724,
+          "image_height": 724,
+          "reference": "La natune est le cadeau le plus précieux de la \nTenne. Elle nous entoune de beauté, d'harmonie \net de vie. Des rayons donés du soleil matinal à la \ndouce leven angentée de la lune, chaque aspect \nde la natune neflite l'émerveillement et la sénérité. \nLes fonets vendoyantes, les niviènes qui coulent, les \nmontagnes majestueuses, les Fleurs colorées, les\net le chant des oiseaux créent un monde à la\nFois enchanteur et inspinant. La nature n'est \npas seulement belle, elle est aussi essentielle à \nnotre existence. Elle nous Fourmit l'ain frais\nque nous nespinons, l'eau. purme que nous burons\nle sol fentile qui produit notre nourniture et\nd'innombrables resounces qui soutiennet la vie.\nLes saisons appontant divensité et charme au \nmonde natural. Le printemps courne la fenne\nde fleurs et de nenouveau, l'été apponte chaleun et abondance, \nl'automne colone les paysages \nde feintes dorées, et l'hiver les necouvne d'um\nvoile de calme et de beauté.",
+          "status": "ok",
+          "error": "",
+          "latency_ms": 35237.4,
+          "load_ms": 1070.7,
+          "engine_version": "paddleocr 3.7.0 · paddlepaddle 3.3.1 · paddlex 3.7.2 · det=PP-OCRv5_server_det · rec=PP-OCRv5_server_rec · runtime paddlepaddle · device cpu",
+          "engine_lines": 5,
+          "ref_lines": 20,
+          "confidence": 0.8058,
+          "hypothesis": "AaBbbc DdEe Ff\nGgh IiJjKkLl\nMmNnOoPpQqRr\nSsTtUuNuWwx\nYyZz1234567890",
+          "variant_geometry": {
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "offset_x": 0.0,
+            "offset_y": 0.0,
+            "rotation_deg": 0.0
+          },
+          "ref_chars": 950,
+          "hyp_chars": 67,
+          "cer": 0.9694736842105263,
+          "wer": 1.0,
+          "exact_match": false,
+          "precision": 0.43283582089552236,
+          "recall": 0.030526315789473683,
+          "f1": 0.05703048180924287,
+          "cer_normalized": 0.9691160809371672,
+          "wer_normalized": 1.0,
+          "exact_match_normalized": false,
+          "substitutions": 38,
+          "deletions": 883,
+          "insertions": 0,
+          "matches": 29
+        }
+      ]
+    }
+  ]
+}

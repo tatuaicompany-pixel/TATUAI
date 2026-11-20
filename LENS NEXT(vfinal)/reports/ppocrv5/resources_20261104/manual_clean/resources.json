@@ -1,0 +1,457 @@
+{
+ "meta": {
+  "protocol": "lnx-bench-1 — custo de execução (inclui preparo de página; sem render/IO de rede)",
+  "set": ".lab_runtime/ppocrv5_set_C",
+  "set_manifest": "ppocrv5-triage/2",
+  "variant": "clean",
+  "mode": "manual",
+  "device": "cpu (onnxruntime CPUExecutionProvider); VRAM não se aplica",
+  "python": "3.12.10",
+  "executable": "C:\\Users\\sandr\\.tatuai\\lens-next\\venv\\Scripts\\python.exe",
+  "machine": "Windows-11-10.0.26200-SP0",
+  "processor": "Intel64 Family 6 Model 186 Stepping 3, GenuineIntel",
+  "cpu_logical": 12,
+  "ram_total_gb": 15.7
+ },
+ "summary": {
+  "pages": 59,
+  "cold_start_ms": 350.3,
+  "rss_start_mb": 50.3,
+  "rss_after_load_mb": 92.3,
+  "rss_end_mb": 483.9,
+  "rss_peak_mb": 494.7,
+  "latency_p50_ms": 569.2,
+  "latency_p90_ms": 1256.3200000000004,
+  "latency_p95_ms": 1530.5899999999997,
+  "latency_max_ms": 2800.5,
+  "throughput_pages_per_min": 86.55,
+  "recognizers_loaded_end": [
+   "latin",
+   "cyrillic",
+   "greek",
+   "arabic",
+   "devanagari",
+   "tamil",
+   "telugu",
+   "thai",
+   "korean",
+   "cjk"
+  ],
+  "failures": 0
+ },
+ "pages": [
+  {
+   "item": "pt-C1-f1-clean",
+   "expected": "latin",
+   "latency_ms": 861.0,
+   "rss_mb": 150.7,
+   "recognizers_loaded": 1
+  },
+  {
+   "item": "pt-C1-f2-clean",
+   "expected": "latin",
+   "latency_ms": 461.0,
+   "rss_mb": 155.4,
+   "recognizers_loaded": 1
+  },
+  {
+   "item": "es-C1-f1-clean",
+   "expected": "latin",
+   "latency_ms": 480.4,
+   "rss_mb": 179.5,
+   "recognizers_loaded": 1
+  },
+  {
+   "item": "es-C1-f2-clean",
+   "expected": "latin",
+   "latency_ms": 471.2,
+   "rss_mb": 185.7,
+   "recognizers_loaded": 1
+  },
+  {
+   "item": "fr-C1-f1-clean",
+   "expected": "latin",
+   "latency_ms": 345.3,
+   "rss_mb": 186.3,
+   "recognizers_loaded": 1
+  },
+  {
+   "item": "fr-C1-f2-clean",
+   "expected": "latin",
+   "latency_ms": 572.9,
+   "rss_mb": 186.3,
+   "recognizers_loaded": 1
+  },
+  {
+   "item": "de-C1-f1-clean",
+   "expected": "latin",
+   "latency_ms": 577.6,
+   "rss_mb": 187.2,
+   "recognizers_loaded": 1
+  },
+  {
+   "item": "de-C1-f2-clean",
+   "expected": "latin",
+   "latency_ms": 535.9,
+   "rss_mb": 187.2,
+   "recognizers_loaded": 1
+  },
+  {
+   "item": "it-C1-f1-clean",
+   "expected": "latin",
+   "latency_ms": 532.3,
+   "rss_mb": 187.3,
+   "recognizers_loaded": 1
+  },
+  {
+   "item": "it-C1-f2-clean",
+   "expected": "latin",
+   "latency_ms": 416.3,
+   "rss_mb": 187.3,
+   "recognizers_loaded": 1
+  },
+  {
+   "item": "pl-C1-f1-clean",
+   "expected": "latin",
+   "latency_ms": 830.0,
+   "rss_mb": 187.4,
+   "recognizers_loaded": 1
+  },
+  {
+   "item": "pl-C1-f2-clean",
+   "expected": "latin",
+   "latency_ms": 706.0,
+   "rss_mb": 187.4,
+   "recognizers_loaded": 1
+  },
+  {
+   "item": "tr-C1-f1-clean",
+   "expected": "latin",
+   "latency_ms": 630.7,
+   "rss_mb": 188.7,
+   "recognizers_loaded": 1
+  },
+  {
+   "item": "tr-C1-f2-clean",
+   "expected": "latin",
+   "latency_ms": 603.4,
+   "rss_mb": 188.7,
+   "recognizers_loaded": 1
+  },
+  {
+   "item": "vi-C1-f1-clean",
+   "expected": "latin",
+   "latency_ms": 462.3,
+   "rss_mb": 189.1,
+   "recognizers_loaded": 1
+  },
+  {
+   "item": "vi-C1-f2-clean",
+   "expected": "latin",
+   "latency_ms": 607.9,
+   "rss_mb": 189.1,
+   "recognizers_loaded": 1
+  },
+  {
+   "item": "cs-C1-f1-clean",
+   "expected": "latin",
+   "latency_ms": 551.8,
+   "rss_mb": 190.1,
+   "recognizers_loaded": 1
+  },
+  {
+   "item": "cs-C1-f2-clean",
+   "expected": "latin",
+   "latency_ms": 465.2,
+   "rss_mb": 190.1,
+   "recognizers_loaded": 1
+  },
+  {
+   "item": "en-C1-f1-clean",
+   "expected": "latin",
+   "latency_ms": 1221.6,
+   "rss_mb": 189.4,
+   "recognizers_loaded": 1
+  },
+  {
+   "item": "en-C1-f2-clean",
+   "expected": "latin",
+   "latency_ms": 692.4,
+   "rss_mb": 189.1,
+   "recognizers_loaded": 1
+  },
+  {
+   "item": "ru-C1-f1-clean",
+   "expected": "cyrillic",
+   "latency_ms": 1524.2,
+   "rss_mb": 223.0,
+   "recognizers_loaded": 2
+  },
+  {
+   "item": "ru-C1-f2-clean",
+   "expected": "cyrillic",
+   "latency_ms": 722.2,
+   "rss_mb": 225.3,
+   "recognizers_loaded": 2
+  },
+  {
+   "item": "uk-C1-f1-clean",
+   "expected": "cyrillic",
+   "latency_ms": 368.0,
+   "rss_mb": 224.6,
+   "recognizers_loaded": 2
+  },
+  {
+   "item": "uk-C1-f2-clean",
+   "expected": "cyrillic",
+   "latency_ms": 345.0,
+   "rss_mb": 224.8,
+   "recognizers_loaded": 2
+  },
+  {
+   "item": "bg-C1-f1-clean",
+   "expected": "cyrillic",
+   "latency_ms": 456.5,
+   "rss_mb": 225.5,
+   "recognizers_loaded": 2
+  },
+  {
+   "item": "bg-C1-f2-clean",
+   "expected": "cyrillic",
+   "latency_ms": 235.5,
+   "rss_mb": 225.5,
+   "recognizers_loaded": 2
+  },
+  {
+   "item": "sr-C1-f1-clean",
+   "expected": "cyrillic",
+   "latency_ms": 773.3,
+   "rss_mb": 225.5,
+   "recognizers_loaded": 2
+  },
+  {
+   "item": "sr-C1-f2-clean",
+   "expected": "cyrillic",
+   "latency_ms": 669.4,
+   "rss_mb": 225.5,
+   "recognizers_loaded": 2
+  },
+  {
+   "item": "kk-C1-f1-clean",
+   "expected": "cyrillic",
+   "latency_ms": 518.5,
+   "rss_mb": 225.5,
+   "recognizers_loaded": 2
+  },
+  {
+   "item": "kk-C1-f2-clean",
+   "expected": "cyrillic",
+   "latency_ms": 356.9,
+   "rss_mb": 226.4,
+   "recognizers_loaded": 2
+  },
+  {
+   "item": "mn-C1-f1-clean",
+   "expected": "cyrillic",
+   "latency_ms": 448.7,
+   "rss_mb": 225.6,
+   "recognizers_loaded": 2
+  },
+  {
+   "item": "mn-C1-f2-clean",
+   "expected": "cyrillic",
+   "latency_ms": 324.3,
+   "rss_mb": 225.6,
+   "recognizers_loaded": 2
+  },
+  {
+   "item": "el-C1-f1-clean",
+   "expected": "greek",
+   "latency_ms": 1435.6,
+   "rss_mb": 258.6,
+   "recognizers_loaded": 3
+  },
+  {
+   "item": "el-C1-f2-clean",
+   "expected": "greek",
+   "latency_ms": 569.2,
+   "rss_mb": 259.8,
+   "recognizers_loaded": 3
+  },
+  {
+   "item": "ar-C1-f1-clean",
+   "expected": "arabic",
+   "latency_ms": 741.6,
+   "rss_mb": 273.8,
+   "recognizers_loaded": 4
+  },
+  {
+   "item": "ar-C1-f2-clean",
+   "expected": "arabic",
+   "latency_ms": 312.9,
+   "rss_mb": 276.1,
+   "recognizers_loaded": 4
+  },
+  {
+   "item": "ar-C2-f1-clean",
+   "expected": "arabic",
+   "latency_ms": 340.3,
+   "rss_mb": 276.2,
+   "recognizers_loaded": 4
+  },
+  {
+   "item": "ar-C2-f2-clean",
+   "expected": "arabic",
+   "latency_ms": 315.9,
+   "rss_mb": 276.2,
+   "recognizers_loaded": 4
+  },
+  {
+   "item": "fa-C1-f1-clean",
+   "expected": "arabic",
+   "latency_ms": 407.5,
+   "rss_mb": 277.1,
+   "recognizers_loaded": 4
+  },
+  {
+   "item": "fa-C1-f2-clean",
+   "expected": "arabic",
+   "latency_ms": 414.7,
+   "rss_mb": 277.1,
+   "recognizers_loaded": 4
+  },
+  {
+   "item": "ur-C1-f1-clean",
+   "expected": "arabic",
+   "latency_ms": 522.7,
+   "rss_mb": 277.2,
+   "recognizers_loaded": 4
+  },
+  {
+   "item": "ur-C1-f2-clean",
+   "expected": "arabic",
+   "latency_ms": 466.4,
+   "rss_mb": 281.2,
+   "recognizers_loaded": 4
+  },
+  {
+   "item": "hi-C1-f1-clean",
+   "expected": "devanagari",
+   "latency_ms": 636.0,
+   "rss_mb": 302.9,
+   "recognizers_loaded": 5
+  },
+  {
+   "item": "hi-C2-f1-clean",
+   "expected": "devanagari",
+   "latency_ms": 265.9,
+   "rss_mb": 305.0,
+   "recognizers_loaded": 5
+  },
+  {
+   "item": "mr-C1-f1-clean",
+   "expected": "devanagari",
+   "latency_ms": 371.0,
+   "rss_mb": 305.7,
+   "recognizers_loaded": 5
+  },
+  {
+   "item": "ne-C1-f1-clean",
+   "expected": "devanagari",
+   "latency_ms": 649.2,
+   "rss_mb": 305.7,
+   "recognizers_loaded": 5
+  },
+  {
+   "item": "ta-C1-f1-clean",
+   "expected": "tamil",
+   "latency_ms": 1395.2,
+   "rss_mb": 332.5,
+   "recognizers_loaded": 6
+  },
+  {
+   "item": "te-C1-f1-clean",
+   "expected": "telugu",
+   "latency_ms": 982.3,
+   "rss_mb": 356.8,
+   "recognizers_loaded": 7
+  },
+  {
+   "item": "th-C1-f1-clean",
+   "expected": "thai",
+   "latency_ms": 1588.1,
+   "rss_mb": 381.6,
+   "recognizers_loaded": 8
+  },
+  {
+   "item": "th-C1-f2-clean",
+   "expected": "thai",
+   "latency_ms": 629.9,
+   "rss_mb": 381.6,
+   "recognizers_loaded": 8
+  },
+  {
+   "item": "th-C2-f1-clean",
+   "expected": "thai",
+   "latency_ms": 427.4,
+   "rss_mb": 381.6,
+   "recognizers_loaded": 8
+  },
+  {
+   "item": "th-C2-f2-clean",
+   "expected": "thai",
+   "latency_ms": 373.3,
+   "rss_mb": 381.6,
+   "recognizers_loaded": 8
+  },
+  {
+   "item": "ko-C1-f1-clean",
+   "expected": "korean",
+   "latency_ms": 2800.5,
+   "rss_mb": 427.4,
+   "recognizers_loaded": 9
+  },
+  {
+   "item": "ko-C2-f1-clean",
+   "expected": "korean",
+   "latency_ms": 606.0,
+   "rss_mb": 427.4,
+   "recognizers_loaded": 9
+  },
+  {
+   "item": "zh-Hans-C1-f1-clean",
+   "expected": "cjk",
+   "latency_ms": 2507.0,
+   "rss_mb": 469.0,
+   "recognizers_loaded": 10
+  },
+  {
+   "item": "zh-Hans-C1-f2-clean",
+   "expected": "cjk",
+   "latency_ms": 621.5,
+   "rss_mb": 469.3,
+   "recognizers_loaded": 10
+  },
+  {
+   "item": "zh-Hant-C1-f1-clean",
+   "expected": "cjk",
+   "latency_ms": 687.9,
+   "rss_mb": 470.9,
+   "recognizers_loaded": 10
+  },
+  {
+   "item": "ja-C1-f1-clean",
+   "expected": "cjk",
+   "latency_ms": 932.2,
+   "rss_mb": 483.9,
+   "recognizers_loaded": 10
+  },
+  {
+   "item": "ja-C1-f2-clean",
+   "expected": "cjk",
+   "latency_ms": 732.1,
+   "rss_mb": 483.9,
+   "recognizers_loaded": 10
+  }
+ ]
+}

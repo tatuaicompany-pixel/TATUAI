@@ -1,0 +1,24 @@
+{
+  // Type-check only (the module is bundled by EduTrack's Vite). Shared packages come from EduTrack's node_modules:
+  //   ..\..\EduTrack\frontend\node_modules\.bin\tsc -p tsconfig.json
+  "compilerOptions": {
+    "target": "ES2020",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "jsx": "react-jsx",
+    "strict": true,
+    "noEmit": true,
+    "skipLibCheck": true,
+    "isolatedModules": true,
+    "allowJs": false,
+    "types": [],
+    "baseUrl": ".",
+    "paths": {
+      "react": ["../../EduTrack/frontend/node_modules/@types/react/index.d.ts"],
+      "react/jsx-runtime": ["../../EduTrack/frontend/node_modules/@types/react/jsx-runtime.d.ts"]
+    }
+  },
+  "include": ["src"],
+  "exclude": ["src/**/*.test.ts", "src/**/*.test.tsx"]
+}

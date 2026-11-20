@@ -1,0 +1,22 @@
+scope,engine,runtime,strategy,n_samples,sample_ids,cer_micro,wer_micro,exact_match_rate,precision_micro,recall_micro,f1_micro,median_latency_ms,p95_latency_ms,status
+full_corpus_30,ppocr-current,onnxruntime,page,30,"[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30]",0.4293,0.6889,0.0333,0.8679,0.5782,0.6940,3951.1,6295.3,completed
+full_corpus_30,ppocr-current+linecrops,onnxruntime,linecrops,30,"[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30]",0.4704,0.7038,0.0000,0.8576,0.5411,0.6635,19772.8,48912.9,completed
+full_corpus_30,ppocr-v5-mobile,paddlepaddle,page,30,"[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30]",0.4418,0.7454,0.0333,0.8474,0.5672,0.6795,2875.1,9617.5,completed
+full_corpus_30,ppocr-v5-latin-mobile,paddlepaddle,page,30,"[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30]",0.4096,0.6659,0.0333,0.8734,0.6004,0.7116,2891.1,9199.3,completed
+full_corpus_30,ppocr-v5-latin-mobile+linecrops,paddlepaddle,linecrops,30,"[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30]",0.4156,0.6682,0.0000,0.8671,0.5931,0.7044,2829.6,7164.1,completed
+full_corpus_30,ppocr-v6-medium,paddlepaddle,page,10,"[1, 8, 10, 11, 17, 18, 23, 24, 25, 27]",NÃO COMPARÁVEL,NÃO COMPARÁVEL,NÃO COMPARÁVEL,NÃO COMPARÁVEL,NÃO COMPARÁVEL,NÃO COMPARÁVEL,N/A,N/A,amostras incompletas (10/30)
+full_corpus_30,ppocr-v5-server,paddlepaddle,page,5,"[1, 8, 10, 17, 24]",NÃO COMPARÁVEL,NÃO COMPARÁVEL,NÃO COMPARÁVEL,NÃO COMPARÁVEL,NÃO COMPARÁVEL,NÃO COMPARÁVEL,N/A,N/A,amostras incompletas (5/30)
+stratified_subset_10,ppocr-current,onnxruntime,page,10,"[1, 8, 10, 11, 17, 18, 23, 24, 25, 27]",0.5915,0.7857,0.0000,0.7981,0.4170,0.5478,3189.9,5804.2,completed
+stratified_subset_10,ppocr-current+linecrops,onnxruntime,linecrops,10,"[1, 8, 10, 11, 17, 18, 23, 24, 25, 27]",0.6170,0.8135,0.0000,0.8009,0.3959,0.5299,14049.2,85386.9,completed
+stratified_subset_10,ppocr-v5-mobile,paddlepaddle,page,10,"[1, 8, 10, 11, 17, 18, 23, 24, 25, 27]",0.5918,0.8294,0.0000,0.7949,0.4184,0.5482,2303.7,7721.0,completed
+stratified_subset_10,ppocr-v5-latin-mobile,paddlepaddle,page,10,"[1, 8, 10, 11, 17, 18, 23, 24, 25, 27]",0.5841,0.7659,0.0000,0.8063,0.4289,0.5599,2301.1,7413.0,completed
+stratified_subset_10,ppocr-v5-latin-mobile+linecrops,paddlepaddle,linecrops,10,"[1, 8, 10, 11, 17, 18, 23, 24, 25, 27]",0.5792,0.7639,0.0000,0.8096,0.4306,0.5622,2435.9,7164.1,completed
+stratified_subset_10,ppocr-v6-medium,paddlepaddle,page,10,"[1, 8, 10, 11, 17, 18, 23, 24, 25, 27]",0.5655,0.7302,0.0000,0.8261,0.4460,0.5793,13724.7,40261.5,completed
+stratified_subset_10,ppocr-v5-server,paddlepaddle,page,5,"[1, 8, 10, 17, 24]",NÃO COMPARÁVEL,NÃO COMPARÁVEL,NÃO COMPARÁVEL,NÃO COMPARÁVEL,NÃO COMPARÁVEL,NÃO COMPARÁVEL,N/A,N/A,amostras incompletas (5/10)
+reduced_stratified_5,ppocr-current,onnxruntime,page,5,"[1, 8, 10, 17, 24]",0.7312,0.8238,0.0000,0.8481,0.2703,0.4099,2737.5,5230.1,completed
+reduced_stratified_5,ppocr-current+linecrops,onnxruntime,linecrops,5,"[1, 8, 10, 17, 24]",0.7856,0.8634,0.0000,0.8649,0.2144,0.3437,26836.0,85386.9,completed
+reduced_stratified_5,ppocr-v5-mobile,paddlepaddle,page,5,"[1, 8, 10, 17, 24]",0.7439,0.8767,0.0000,0.8009,0.2606,0.3933,2201.0,3276.7,completed
+reduced_stratified_5,ppocr-v5-latin-mobile,paddlepaddle,page,5,"[1, 8, 10, 17, 24]",0.7416,0.8238,0.0000,0.8337,0.2651,0.4023,2219.1,4410.2,completed
+reduced_stratified_5,ppocr-v5-latin-mobile+linecrops,paddlepaddle,linecrops,5,"[1, 8, 10, 17, 24]",0.7364,0.8238,0.0000,0.8513,0.2643,0.4034,2057.7,3366.4,completed
+reduced_stratified_5,ppocr-v6-medium,paddlepaddle,page,5,"[1, 8, 10, 17, 24]",0.7238,0.7841,0.0000,0.8532,0.2770,0.4182,13724.7,32261.5,completed
+reduced_stratified_5,ppocr-v5-server,paddlepaddle,page,5,"[1, 8, 10, 17, 24]",0.7565,0.8590,0.0000,0.8024,0.2509,0.3823,42077.1,98865.0,completed

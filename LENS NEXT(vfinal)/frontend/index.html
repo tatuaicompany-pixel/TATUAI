@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>LENS NEXT</title>
+  <link rel="icon" type="image/png" href="/assets/brand/tatuai-symbol-64.png">
+  <link rel="stylesheet" href="/assets/css/app.css">
+  <script type="module" src="/assets/js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Pular para o conteúdo</a>
+  <div class="app" id="app" data-sidebar="expanded">
+    <aside class="sidebar" aria-label="Barra lateral">
+      <div class="brand">
+        <img class="brand-mark" src="/assets/brand/tatuai-symbol-128.png" alt="Símbolo TATU’AI" width="34" height="34">
+        <div class="brand-text">
+          <span class="brand-name">LENS NEXT</span>
+          <span class="brand-org">TATU’AI</span>
+        </div>
+      </div>
+      <nav class="nav" aria-label="Navegação principal">
+        <a class="nav-item" href="#/nova-leitura" data-route="nova-leitura" title="Nova leitura">
+          <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#i-scan"></use></svg><span>Nova leitura</span>
+        </a>
+        <a class="nav-item" href="#/historico" data-route="historico" title="Histórico">
+          <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#i-history"></use></svg><span>Histórico</span>
+        </a>
+        <a class="nav-item" href="#/configuracoes" data-route="configuracoes" title="Configurações">
+          <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#i-sliders"></use></svg><span>Configurações</span>
+        </a>
+      </nav>
+      <div class="sidebar-foot">
+        <section class="mini-card" aria-labelledby="sb-last-label">
+          <p class="mini-label" id="sb-last-label">Última leitura</p>
+          <p class="mini-value" id="sb-last-value">—</p>
+          <p class="mini-sub" id="sb-last-sub">Carregando…</p>
+        </section>
+        <section class="mini-card" aria-labelledby="sb-hist-label">
+          <p class="mini-label" id="sb-hist-label">Histórico</p>
+          <p class="mini-value" id="sb-hist-value">—</p>
+          <p class="mini-sub" id="sb-hist-sub">Leituras neste computador</p>
+        </section>
+        <div class="sidebar-tools">
+          <span class="version" id="app-version"></span>
+          <button class="btn btn-ghost btn-icon btn-sm collapse-btn" id="collapse-btn" type="button"
+                  aria-label="Recolher barra lateral" aria-expanded="true" aria-controls="app">
+            <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#i-panel"></use></svg>
+          </button>
+        </div>
+      </div>
+    </aside>
+
+    <div class="main-col">
+      <header class="topbar">
+        <button class="status-dot" id="status-dot" type="button" data-state="unknown"
+                aria-label="Estado do backend: ainda não verificado" aria-describedby="status-tip"
+                aria-haspopup="dialog" aria-expanded="false"></button>
+        <div class="tooltip" id="status-tip" role="tooltip" hidden>Estado do backend: ainda não verificado</div>
+        <div class="popover status-popover" id="status-popover" role="dialog" aria-label="Estado do backend" hidden></div>
+      </header>
+      <main class="main" id="main" tabindex="-1"></main>
+    </div>
+  </div>
+
+  <div class="toasts" id="toasts" aria-live="polite" aria-atomic="false"></div>
+  <div class="sr-only" id="announcer" aria-live="polite" aria-atomic="true"></div>
+  <input type="file" id="file-input" hidden>
+</body>
+</html>

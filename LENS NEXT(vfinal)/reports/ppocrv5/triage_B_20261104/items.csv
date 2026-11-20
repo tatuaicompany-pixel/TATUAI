@@ -1,0 +1,443 @@
+item,sample,split,lang,script,expected,font,variant,mode,latency_ms,cer,exact_page,lines_exact,lines_total,ref_chars,edits,status,primary,secondary,margin,top_scores,line_scripts,script_ok,rotation,orientation
+pt-B1-f1-clean,pt-B1,B,pt,Latin,latin,Arial,clean,auto,392.5,0.0,True,2,2,112,0,identified,latin,[],,"[('latin', 0.9993)]","['latin', 'latin']",True,0,not_applicable
+pt-B1-f1-clean,pt-B1,B,pt,Latin,latin,Arial,clean,manual,159.8,0.0,True,2,2,112,0,manual,latin,[],,[],"['latin', 'latin']",,0,not_applicable
+pt-B1-f1-clean,pt-B1,B,pt,Latin,latin,Arial,clean,v6,5089.0,0.0,True,2,2,112,0,,,[],,[],"[None, None]",,0,not_applicable
+pt-B1-f1-photo,pt-B1,B,pt,Latin,latin,Arial,photo,auto,428.5,0.0,True,2,2,112,0,identified,latin,[],,"[('latin', 0.9925)]","['latin', 'latin']",True,0,not_applicable
+pt-B1-f1-photo,pt-B1,B,pt,Latin,latin,Arial,photo,manual,273.9,0.0,True,2,2,112,0,manual,latin,[],,[],"['latin', 'latin']",,0,not_applicable
+pt-B1-f1-photo,pt-B1,B,pt,Latin,latin,Arial,photo,v6,2635.4,0.0,True,2,2,112,0,,,[],,[],"[None, None]",,0,not_applicable
+pt-B1-f2-clean,pt-B1,B,pt,Latin,latin,Times New Roman,clean,auto,642.5,0.0,True,2,2,112,0,identified,latin,[],,"[('latin', 0.9887)]","['latin', 'latin']",True,0,not_applicable
+pt-B1-f2-clean,pt-B1,B,pt,Latin,latin,Times New Roman,clean,manual,166.7,0.0,True,2,2,112,0,manual,latin,[],,[],"['latin', 'latin']",,0,not_applicable
+pt-B1-f2-clean,pt-B1,B,pt,Latin,latin,Times New Roman,clean,v6,3869.3,0.0,True,2,2,112,0,,,[],,[],"[None, None]",,0,not_applicable
+pt-B1-f2-photo,pt-B1,B,pt,Latin,latin,Times New Roman,photo,auto,664.2,0.0,True,2,2,112,0,identified,latin,[],,"[('latin', 0.9854)]","['latin', 'latin']",True,0,not_applicable
+pt-B1-f2-photo,pt-B1,B,pt,Latin,latin,Times New Roman,photo,manual,214.0,0.0,True,2,2,112,0,manual,latin,[],,[],"['latin', 'latin']",,0,not_applicable
+pt-B1-f2-photo,pt-B1,B,pt,Latin,latin,Times New Roman,photo,v6,2607.7,0.0,True,2,2,112,0,,,[],,[],"[None, None]",,0,not_applicable
+pt-B2-f1-clean,pt-B2,B,pt,Latin,latin,Arial,clean,auto,818.9,0.0,True,2,2,107,0,identified,latin,[],,"[('latin', 0.9772)]","['latin', 'latin']",True,0,not_applicable
+pt-B2-f1-clean,pt-B2,B,pt,Latin,latin,Arial,clean,manual,248.0,0.0,True,2,2,107,0,manual,latin,[],,[],"['latin', 'latin']",,0,not_applicable
+pt-B2-f1-clean,pt-B2,B,pt,Latin,latin,Arial,clean,v6,4555.7,0.0,True,2,2,107,0,,,[],,[],"[None, None]",,0,not_applicable
+pt-B2-f1-photo,pt-B2,B,pt,Latin,latin,Arial,photo,auto,628.7,0.0,True,2,2,107,0,identified,latin,[],,"[('latin', 0.9939)]","['latin', 'latin']",True,0,not_applicable
+pt-B2-f1-photo,pt-B2,B,pt,Latin,latin,Arial,photo,manual,290.2,0.0,True,2,2,107,0,manual,latin,[],,[],"['latin', 'latin']",,0,not_applicable
+pt-B2-f1-photo,pt-B2,B,pt,Latin,latin,Arial,photo,v6,3824.4,0.0,True,2,2,107,0,,,[],,[],"[None, None]",,0,not_applicable
+pt-B2-f2-clean,pt-B2,B,pt,Latin,latin,Times New Roman,clean,auto,509.1,0.0,True,2,2,107,0,identified,latin,[],,"[('latin', 0.994)]","['latin', 'latin']",True,0,not_applicable
+pt-B2-f2-clean,pt-B2,B,pt,Latin,latin,Times New Roman,clean,manual,254.9,0.0,True,2,2,107,0,manual,latin,[],,[],"['latin', 'latin']",,0,not_applicable
+pt-B2-f2-clean,pt-B2,B,pt,Latin,latin,Times New Roman,clean,v6,4585.0,0.0,True,2,2,107,0,,,[],,[],"[None, None]",,0,not_applicable
+pt-B2-f2-photo,pt-B2,B,pt,Latin,latin,Times New Roman,photo,auto,663.7,0.0,True,2,2,107,0,identified,latin,[],,"[('latin', 0.9786)]","['latin', 'latin']",True,0,not_applicable
+pt-B2-f2-photo,pt-B2,B,pt,Latin,latin,Times New Roman,photo,manual,257.3,0.0,True,2,2,107,0,manual,latin,[],,[],"['latin', 'latin']",,0,not_applicable
+pt-B2-f2-photo,pt-B2,B,pt,Latin,latin,Times New Roman,photo,v6,2722.0,0.0,True,2,2,107,0,,,[],,[],"[None, None]",,0,not_applicable
+es-B1-f1-clean,es-B1,B,es,Latin,latin,Arial,clean,auto,822.9,0.0,True,2,2,112,0,identified,latin,[],,"[('latin', 0.9997)]","['latin', 'latin']",True,0,not_applicable
+es-B1-f1-clean,es-B1,B,es,Latin,latin,Arial,clean,manual,253.0,0.0,True,2,2,112,0,manual,latin,[],,[],"['latin', 'latin']",,0,not_applicable
+es-B1-f1-clean,es-B1,B,es,Latin,latin,Arial,clean,v6,5199.2,0.0,True,2,2,112,0,,,[],,[],"[None, None]",,0,not_applicable
+es-B1-f1-photo,es-B1,B,es,Latin,latin,Arial,photo,auto,873.3,0.0,True,2,2,112,0,identified,latin,[],,"[('latin', 0.9707)]","['latin', 'latin']",True,0,not_applicable
+es-B1-f1-photo,es-B1,B,es,Latin,latin,Arial,photo,manual,303.6,0.0,True,2,2,112,0,manual,latin,[],,[],"['latin', 'latin']",,0,not_applicable
+es-B1-f1-photo,es-B1,B,es,Latin,latin,Arial,photo,v6,3244.1,0.0,True,2,2,112,0,,,[],,[],"[None, None]",,0,not_applicable
+es-B1-f2-clean,es-B1,B,es,Latin,latin,Times New Roman,clean,auto,649.8,0.0,True,2,2,112,0,identified,latin,[],,"[('latin', 0.9871)]","['latin', 'latin']",True,0,not_applicable
+es-B1-f2-clean,es-B1,B,es,Latin,latin,Times New Roman,clean,manual,187.9,0.0,True,2,2,112,0,manual,latin,[],,[],"['latin', 'latin']",,0,not_applicable
+es-B1-f2-clean,es-B1,B,es,Latin,latin,Times New Roman,clean,v6,3857.4,0.0,True,2,2,112,0,,,[],,[],"[None, None]",,0,not_applicable
+es-B1-f2-photo,es-B1,B,es,Latin,latin,Times New Roman,photo,auto,819.1,0.0,True,2,2,112,0,identified,latin,[],,"[('latin', 0.984)]","['latin', 'latin']",True,0,not_applicable
+es-B1-f2-photo,es-B1,B,es,Latin,latin,Times New Roman,photo,manual,254.8,0.0,True,2,2,112,0,manual,latin,[],,[],"['latin', 'latin']",,0,not_applicable
+es-B1-f2-photo,es-B1,B,es,Latin,latin,Times New Roman,photo,v6,3012.2,0.0,True,2,2,112,0,,,[],,[],"[None, None]",,0,not_applicable
+es-B2-f1-clean,es-B2,B,es,Latin,latin,Arial,clean,auto,670.2,0.008849557522123894,False,1,2,113,1,identified,latin,[],,"[('latin', 0.9889)]","['latin', 'latin']",True,0,not_applicable
+es-B2-f1-clean,es-B2,B,es,Latin,latin,Arial,clean,manual,237.6,0.008849557522123894,False,1,2,113,1,manual,latin,[],,[],"['latin', 'latin']",,0,not_applicable
+es-B2-f1-clean,es-B2,B,es,Latin,latin,Arial,clean,v6,4244.0,0.008849557522123894,False,1,2,113,1,,,[],,[],"[None, None]",,0,not_applicable
+es-B2-f1-photo,es-B2,B,es,Latin,latin,Arial,photo,auto,688.4,0.008849557522123894,False,1,2,113,1,identified,latin,[],,"[('latin', 0.9886)]","['latin', 'latin']",True,0,not_applicable
+es-B2-f1-photo,es-B2,B,es,Latin,latin,Arial,photo,manual,258.8,0.008849557522123894,False,1,2,113,1,manual,latin,[],,[],"['latin', 'latin']",,0,not_applicable
+es-B2-f1-photo,es-B2,B,es,Latin,latin,Arial,photo,v6,3067.1,0.008849557522123894,False,1,2,113,1,,,[],,[],"[None, None]",,0,not_applicable
+es-B2-f2-clean,es-B2,B,es,Latin,latin,Times New Roman,clean,auto,673.3,0.008849557522123894,False,1,2,113,1,identified,latin,[],,"[('latin', 1.0)]","['latin', 'latin']",True,0,not_applicable
+es-B2-f2-clean,es-B2,B,es,Latin,latin,Times New Roman,clean,manual,179.0,0.008849557522123894,False,1,2,113,1,manual,latin,[],,[],"['latin', 'latin']",,0,not_applicable
+es-B2-f2-clean,es-B2,B,es,Latin,latin,Times New Roman,clean,v6,3100.2,0.008849557522123894,False,1,2,113,1,,,[],,[],"[None, None]",,0,not_applicable
+es-B2-f2-photo,es-B2,B,es,Latin,latin,Times New Roman,photo,auto,779.2,0.008849557522123894,False,1,2,113,1,identified,latin,[],,"[('latin', 0.999)]","['latin', 'latin']",True,0,not_applicable
+es-B2-f2-photo,es-B2,B,es,Latin,latin,Times New Roman,photo,manual,253.6,0.008849557522123894,False,1,2,113,1,manual,latin,[],,[],"['latin', 'latin']",,0,not_applicable
+es-B2-f2-photo,es-B2,B,es,Latin,latin,Times New Roman,photo,v6,2319.5,0.008849557522123894,False,1,2,113,1,,,[],,[],"[None, None]",,0,not_applicable
+fr-B1-f1-clean,fr-B1,B,fr,Latin,latin,Arial,clean,auto,767.8,0.0,True,2,2,112,0,identified,latin,[],,"[('latin', 0.9903)]","['latin', 'latin']",True,0,not_applicable
+fr-B1-f1-clean,fr-B1,B,fr,Latin,latin,Arial,clean,manual,192.7,0.0,True,2,2,112,0,manual,latin,[],,[],"['latin', 'latin']",,0,not_applicable
+fr-B1-f1-clean,fr-B1,B,fr,Latin,latin,Arial,clean,v6,3789.5,0.008928571428571428,False,1,2,112,1,,,[],,[],"[None, None]",,0,not_applicable
+fr-B1-f1-photo,fr-B1,B,fr,Latin,latin,Arial,photo,auto,629.1,0.0,True,2,2,112,0,identified,latin,[],,"[('latin', 0.9877)]","['latin', 'latin']",True,0,not_applicable
+fr-B1-f1-photo,fr-B1,B,fr,Latin,latin,Arial,photo,manual,265.4,0.0,True,2,2,112,0,manual,latin,[],,[],"['latin', 'latin']",,0,not_applicable
+fr-B1-f1-photo,fr-B1,B,fr,Latin,latin,Arial,photo,v6,3223.1,0.0,True,2,2,112,0,,,[],,[],"[None, None]",,0,not_applicable
+fr-B1-f2-clean,fr-B1,B,fr,Latin,latin,Times New Roman,clean,auto,543.1,0.0,True,2,2,112,0,identified,latin,[],,"[('latin', 0.9929)]","['latin', 'latin']",True,0,not_applicable
+fr-B1-f2-clean,fr-B1,B,fr,Latin,latin,Times New Roman,clean,manual,203.2,0.0,True,2,2,112,0,manual,latin,[],,[],"['latin', 'latin']",,0,not_applicable
+fr-B1-f2-clean,fr-B1,B,fr,Latin,latin,Times New Roman,clean,v6,3720.9,0.0,True,2,2,112,0,,,[],,[],"[None, None]",,0,not_applicable
+fr-B1-f2-photo,fr-B1,B,fr,Latin,latin,Times New Roman,photo,auto,778.6,0.0,True,2,2,112,0,identified,latin,[],,"[('latin', 0.9914)]","['latin', 'latin']",True,0,not_applicable
+fr-B1-f2-photo,fr-B1,B,fr,Latin,latin,Times New Roman,photo,manual,276.1,0.0,True,2,2,112,0,manual,latin,[],,[],"['latin', 'latin']",,0,not_applicable
+fr-B1-f2-photo,fr-B1,B,fr,Latin,latin,Times New Roman,photo,v6,2511.9,0.0,True,2,2,112,0,,,[],,[],"[None, None]",,0,not_applicable
+fr-B2-f1-clean,fr-B2,B,fr,Latin,latin,Arial,clean,auto,734.1,0.0,True,2,2,106,0,identified,latin,[],,"[('latin', 0.9871)]","['latin', 'latin']",True,0,not_applicable
+fr-B2-f1-clean,fr-B2,B,fr,Latin,latin,Arial,clean,manual,205.3,0.0,True,2,2,106,0,manual,latin,[],,[],"['latin', 'latin']",,0,not_applicable
+fr-B2-f1-clean,fr-B2,B,fr,Latin,latin,Arial,clean,v6,4024.5,0.0,True,2,2,106,0,,,[],,[],"[None, None]",,0,not_applicable
+fr-B2-f1-photo,fr-B2,B,fr,Latin,latin,Arial,photo,auto,660.4,0.009433962264150943,False,1,2,106,1,identified,latin,[],,"[('latin', 0.9801)]","['latin', 'latin']",True,0,not_applicable
+fr-B2-f1-photo,fr-B2,B,fr,Latin,latin,Arial,photo,manual,220.9,0.009433962264150943,False,1,2,106,1,manual,latin,[],,[],"['latin', 'latin']",,0,not_applicable
+fr-B2-f1-photo,fr-B2,B,fr,Latin,latin,Arial,photo,v6,4566.3,0.009433962264150943,False,1,2,106,1,,,[],,[],"[None, None]",,0,not_applicable
+fr-B2-f2-clean,fr-B2,B,fr,Latin,latin,Times New Roman,clean,auto,1143.7,0.0,True,2,2,106,0,identified,latin,[],,"[('latin', 0.9742)]","['latin', 'latin']",True,0,not_applicable
+fr-B2-f2-clean,fr-B2,B,fr,Latin,latin,Times New Roman,clean,manual,509.5,0.0,True,2,2,106,0,manual,latin,[],,[],"['latin', 'latin']",,0,not_applicable
+fr-B2-f2-clean,fr-B2,B,fr,Latin,latin,Times New Roman,clean,v6,6012.0,0.0,True,2,2,106,0,,,[],,[],"[None, None]",,0,not_applicable
+fr-B2-f2-photo,fr-B2,B,fr,Latin,latin,Times New Roman,photo,auto,1052.9,0.0,True,2,2,106,0,identified,latin,[],,"[('latin', 0.9938)]","['latin', 'latin']",True,0,not_applicable
+fr-B2-f2-photo,fr-B2,B,fr,Latin,latin,Times New Roman,photo,manual,282.8,0.0,True,2,2,106,0,manual,latin,[],,[],"['latin', 'latin']",,0,not_applicable
+fr-B2-f2-photo,fr-B2,B,fr,Latin,latin,Times New Roman,photo,v6,3255.6,0.0,True,2,2,106,0,,,[],,[],"[None, None]",,0,not_applicable
+de-B1-f1-clean,de-B1,B,de,Latin,latin,Arial,clean,auto,1063.1,0.0,True,2,2,116,0,identified,latin,[],,"[('latin', 0.9885)]","['latin', 'latin']",True,0,not_applicable
+de-B1-f1-clean,de-B1,B,de,Latin,latin,Arial,clean,manual,451.0,0.0,True,2,2,116,0,manual,latin,[],,[],"['latin', 'latin']",,0,not_applicable
+de-B1-f1-clean,de-B1,B,de,Latin,latin,Arial,clean,v6,6184.8,0.0,True,2,2,116,0,,,[],,[],"[None, None]",,0,not_applicable
+de-B1-f1-photo,de-B1,B,de,Latin,latin,Arial,photo,auto,813.9,0.0,True,2,2,116,0,identified,latin,[],,"[('latin', 0.9982)]","['latin', 'latin']",True,0,not_applicable
+de-B1-f1-photo,de-B1,B,de,Latin,latin,Arial,photo,manual,290.0,0.0,True,2,2,116,0,manual,latin,[],,[],"['latin', 'latin']",,0,not_applicable
+de-B1-f1-photo,de-B1,B,de,Latin,latin,Arial,photo,v6,4533.6,0.0,True,2,2,116,0,,,[],,[],"[None, None]",,0,not_applicable
+de-B1-f2-clean,de-B1,B,de,Latin,latin,Times New Roman,clean,auto,663.5,0.0,True,2,2,116,0,identified,latin,[],,"[('latin', 0.9791)]","['latin', 'latin']",True,0,not_applicable
+de-B1-f2-clean,de-B1,B,de,Latin,latin,Times New Roman,clean,manual,329.2,0.0,True,2,2,116,0,manual,latin,[],,[],"['latin', 'latin']",,0,not_applicable
+de-B1-f2-clean,de-B1,B,de,Latin,latin,Times New Roman,clean,v6,4647.7,0.017241379310344827,False,1,2,116,2,,,[],,[],"[None, None]",,0,not_applicable
+de-B1-f2-photo,de-B1,B,de,Latin,latin,Times New Roman,photo,auto,639.8,0.0,True,2,2,116,0,identified,latin,[],,"[('latin', 0.9907)]","['latin', 'latin']",True,0,not_applicable
+de-B1-f2-photo,de-B1,B,de,Latin,latin,Times New Roman,photo,manual,276.6,0.0,True,2,2,116,0,manual,latin,[],,[],"['latin', 'latin']",,0,not_applicable
+de-B1-f2-photo,de-B1,B,de,Latin,latin,Times New Roman,photo,v6,2478.4,0.0,True,2,2,116,0,,,[],,[],"[None, None]",,0,not_applicable
+it-B1-f1-clean,it-B1,B,it,Latin,latin,Arial,clean,auto,651.3,0.0,True,2,2,112,0,identified,latin,[],,"[('latin', 0.9997)]","['latin', 'latin']",True,0,not_applicable
+it-B1-f1-clean,it-B1,B,it,Latin,latin,Arial,clean,manual,404.6,0.0,True,2,2,112,0,manual,latin,[],,[],"['latin', 'latin']",,0,not_applicable
+it-B1-f1-clean,it-B1,B,it,Latin,latin,Arial,clean,v6,4697.1,0.0,True,2,2,112,0,,,[],,[],"[None, None]",,0,not_applicable
+it-B1-f1-photo,it-B1,B,it,Latin,latin,Arial,photo,auto,686.6,0.0,True,2,2,112,0,identified,latin,[],,"[('latin', 0.9907)]","['latin', 'latin']",True,0,not_applicable
+it-B1-f1-photo,it-B1,B,it,Latin,latin,Arial,photo,manual,277.2,0.0,True,2,2,112,0,manual,latin,[],,[],"['latin', 'latin']",,0,not_applicable
+it-B1-f1-photo,it-B1,B,it,Latin,latin,Arial,photo,v6,2319.7,0.0,True,2,2,112,0,,,[],,[],"[None, None]",,0,not_applicable
+it-B1-f2-clean,it-B1,B,it,Latin,latin,Times New Roman,clean,auto,1101.3,0.0,True,2,2,112,0,identified,latin,[],,"[('latin', 0.9947)]","['latin', 'latin']",True,0,not_applicable
+it-B1-f2-clean,it-B1,B,it,Latin,latin,Times New Roman,clean,manual,328.2,0.0,True,2,2,112,0,manual,latin,[],,[],"['latin', 'latin']",,0,not_applicable
+it-B1-f2-clean,it-B1,B,it,Latin,latin,Times New Roman,clean,v6,4718.3,0.0,True,2,2,112,0,,,[],,[],"[None, None]",,0,not_applicable
+it-B1-f2-photo,it-B1,B,it,Latin,latin,Times New Roman,photo,auto,745.5,0.0,True,2,2,112,0,identified,latin,[],,"[('latin', 0.9959)]","['latin', 'latin']",True,0,not_applicable
+it-B1-f2-photo,it-B1,B,it,Latin,latin,Times New Roman,photo,manual,245.7,0.0,True,2,2,112,0,manual,latin,[],,[],"['latin', 'latin']",,0,not_applicable
+it-B1-f2-photo,it-B1,B,it,Latin,latin,Times New Roman,photo,v6,2970.3,0.0,True,2,2,112,0,,,[],,[],"[None, None]",,0,not_applicable
+pl-B1-f1-clean,pl-B1,B,pl,Latin,latin,Arial,clean,auto,724.8,0.0,True,2,2,114,0,identified,latin,[],,"[('latin', 0.9741)]","['latin', 'latin']",True,0,not_applicable
+pl-B1-f1-clean,pl-B1,B,pl,Latin,latin,Arial,clean,manual,224.6,0.0,True,2,2,114,0,manual,latin,[],,[],"['latin', 'latin']",,0,not_applicable
+pl-B1-f1-clean,pl-B1,B,pl,Latin,latin,Arial,clean,v6,4920.7,0.02631578947368421,False,1,2,114,3,,,[],,[],"[None, None]",,0,not_applicable
+pl-B1-f1-photo,pl-B1,B,pl,Latin,latin,Arial,photo,auto,429.0,0.008771929824561403,False,1,2,114,1,identified,latin,[],,"[('latin', 0.9749)]","['latin', 'latin']",True,0,not_applicable
+pl-B1-f1-photo,pl-B1,B,pl,Latin,latin,Arial,photo,manual,280.7,0.008771929824561403,False,1,2,114,1,manual,latin,[],,[],"['latin', 'latin']",,0,not_applicable
+pl-B1-f1-photo,pl-B1,B,pl,Latin,latin,Arial,photo,v6,2854.9,0.0,True,2,2,114,0,,,[],,[],"[None, None]",,0,not_applicable
+pl-B1-f2-clean,pl-B1,B,pl,Latin,latin,Times New Roman,clean,auto,814.6,0.0,True,2,2,114,0,identified,latin,[],,"[('latin', 0.9803)]","['latin', 'latin']",True,0,not_applicable
+pl-B1-f2-clean,pl-B1,B,pl,Latin,latin,Times New Roman,clean,manual,247.1,0.0,True,2,2,114,0,manual,latin,[],,[],"['latin', 'latin']",,0,not_applicable
+pl-B1-f2-clean,pl-B1,B,pl,Latin,latin,Times New Roman,clean,v6,3905.6,0.043859649122807015,False,0,2,114,5,,,[],,[],"[None, None]",,0,not_applicable
+pl-B1-f2-photo,pl-B1,B,pl,Latin,latin,Times New Roman,photo,auto,578.1,0.017543859649122806,False,0,2,114,2,identified,latin,[],,"[('latin', 0.9576)]","['latin', 'latin']",True,0,not_applicable
+pl-B1-f2-photo,pl-B1,B,pl,Latin,latin,Times New Roman,photo,manual,273.7,0.017543859649122806,False,0,2,114,2,manual,latin,[],,[],"['latin', 'latin']",,0,not_applicable
+pl-B1-f2-photo,pl-B1,B,pl,Latin,latin,Times New Roman,photo,v6,2852.1,0.008771929824561403,False,1,2,114,1,,,[],,[],"[None, None]",,0,not_applicable
+tr-B1-f1-clean,tr-B1,B,tr,Latin,latin,Arial,clean,auto,695.7,0.0,True,2,2,111,0,identified,latin,[],,"[('latin', 0.985)]","['latin', 'latin']",True,0,not_applicable
+tr-B1-f1-clean,tr-B1,B,tr,Latin,latin,Arial,clean,manual,237.1,0.0,True,2,2,111,0,manual,latin,[],,[],"['latin', 'latin']",,0,not_applicable
+tr-B1-f1-clean,tr-B1,B,tr,Latin,latin,Arial,clean,v6,3945.4,0.018018018018018018,False,1,2,111,2,,,[],,[],"[None, None]",,0,not_applicable
+tr-B1-f1-photo,tr-B1,B,tr,Latin,latin,Arial,photo,auto,712.9,0.0,True,2,2,111,0,identified,latin,[],,"[('latin', 0.9944)]","['latin', 'latin']",True,0,not_applicable
+tr-B1-f1-photo,tr-B1,B,tr,Latin,latin,Arial,photo,manual,234.7,0.0,True,2,2,111,0,manual,latin,[],,[],"['latin', 'latin']",,0,not_applicable
+tr-B1-f1-photo,tr-B1,B,tr,Latin,latin,Arial,photo,v6,2460.7,0.0,True,2,2,111,0,,,[],,[],"[None, None]",,0,not_applicable
+tr-B1-f2-clean,tr-B1,B,tr,Latin,latin,Times New Roman,clean,auto,747.8,0.009009009009009009,False,1,2,111,1,identified,latin,[],,"[('latin', 0.9848)]","['latin', 'latin']",True,0,not_applicable
+tr-B1-f2-clean,tr-B1,B,tr,Latin,latin,Times New Roman,clean,manual,180.6,0.009009009009009009,False,1,2,111,1,manual,latin,[],,[],"['latin', 'latin']",,0,not_applicable
+tr-B1-f2-clean,tr-B1,B,tr,Latin,latin,Times New Roman,clean,v6,3872.2,0.09009009009009009,False,0,2,111,10,,,[],,[],"[None, None]",,0,not_applicable
+tr-B1-f2-photo,tr-B1,B,tr,Latin,latin,Times New Roman,photo,auto,536.9,0.0,True,2,2,111,0,identified,latin,[],,"[('latin', 0.9748)]","['latin', 'latin']",True,0,not_applicable
+tr-B1-f2-photo,tr-B1,B,tr,Latin,latin,Times New Roman,photo,manual,217.1,0.0,True,2,2,111,0,manual,latin,[],,[],"['latin', 'latin']",,0,not_applicable
+tr-B1-f2-photo,tr-B1,B,tr,Latin,latin,Times New Roman,photo,v6,2340.8,0.0,True,2,2,111,0,,,[],,[],"[None, None]",,0,not_applicable
+vi-B1-f1-clean,vi-B1,B,vi,Latin,latin,Arial,clean,auto,672.0,0.10891089108910891,False,0,2,101,11,identified,latin,[],,"[('latin', 0.9772)]","['latin', 'latin']",True,0,not_applicable
+vi-B1-f1-clean,vi-B1,B,vi,Latin,latin,Arial,clean,manual,197.2,0.10891089108910891,False,0,2,101,11,manual,latin,[],,[],"['latin', 'latin']",,0,not_applicable
+vi-B1-f1-clean,vi-B1,B,vi,Latin,latin,Arial,clean,v6,3612.5,0.12871287128712872,False,0,2,101,13,,,[],,[],"[None, None]",,0,not_applicable
+vi-B1-f1-photo,vi-B1,B,vi,Latin,latin,Arial,photo,auto,516.9,0.1188118811881188,False,0,2,101,12,identified,latin,[],,"[('latin', 0.982)]","['latin', 'latin']",True,0,not_applicable
+vi-B1-f1-photo,vi-B1,B,vi,Latin,latin,Arial,photo,manual,224.7,0.1188118811881188,False,0,2,101,12,manual,latin,[],,[],"['latin', 'latin']",,0,not_applicable
+vi-B1-f1-photo,vi-B1,B,vi,Latin,latin,Arial,photo,v6,2466.6,0.1188118811881188,False,0,2,101,12,,,[],,[],"[None, None]",,0,not_applicable
+vi-B1-f2-clean,vi-B1,B,vi,Latin,latin,Times New Roman,clean,auto,650.0,0.10891089108910891,False,0,2,101,11,identified,latin,[],,"[('latin', 0.9927)]","['latin', 'latin']",True,0,not_applicable
+vi-B1-f2-clean,vi-B1,B,vi,Latin,latin,Times New Roman,clean,manual,180.7,0.10891089108910891,False,0,2,101,11,manual,latin,[],,[],"['latin', 'latin']",,0,not_applicable
+vi-B1-f2-clean,vi-B1,B,vi,Latin,latin,Times New Roman,clean,v6,3059.1,0.10891089108910891,False,0,2,101,11,,,[],,[],"[None, None]",,0,not_applicable
+vi-B1-f2-photo,vi-B1,B,vi,Latin,latin,Times New Roman,photo,auto,3468.1,0.4158415841584158,False,0,2,101,42,identified,latin,[],0.8717,"[('latin', 0.8717), ('cjk', 0.0), ('korean', 0.0)]","['latin', 'latin']",True,0,not_applicable
+vi-B1-f2-photo,vi-B1,B,vi,Latin,latin,Times New Roman,photo,manual,245.8,0.4158415841584158,False,0,2,101,42,manual,latin,[],,[],"['latin', 'latin']",,0,not_applicable
+vi-B1-f2-photo,vi-B1,B,vi,Latin,latin,Times New Roman,photo,v6,2611.1,0.1188118811881188,False,0,2,101,12,,,[],,[],"[None, None]",,0,not_applicable
+cs-B1-f1-clean,cs-B1,B,cs,Latin,latin,Arial,clean,auto,891.9,0.024096385542168676,False,1,2,83,2,identified,latin,[],,"[('latin', 0.9672)]","['latin', 'latin']",True,0,not_applicable
+cs-B1-f1-clean,cs-B1,B,cs,Latin,latin,Arial,clean,manual,174.5,0.024096385542168676,False,1,2,83,2,manual,latin,[],,[],"['latin', 'latin']",,0,not_applicable
+cs-B1-f1-clean,cs-B1,B,cs,Latin,latin,Arial,clean,v6,3560.3,0.03614457831325301,False,1,2,83,3,,,[],,[],"[None, None]",,0,not_applicable
+cs-B1-f1-photo,cs-B1,B,cs,Latin,latin,Arial,photo,auto,743.1,0.024096385542168676,False,1,2,83,2,identified,latin,[],,"[('latin', 0.962)]","['latin', 'latin']",True,0,not_applicable
+cs-B1-f1-photo,cs-B1,B,cs,Latin,latin,Arial,photo,manual,202.0,0.024096385542168676,False,1,2,83,2,manual,latin,[],,[],"['latin', 'latin']",,0,not_applicable
+cs-B1-f1-photo,cs-B1,B,cs,Latin,latin,Arial,photo,v6,1900.1,0.024096385542168676,False,1,2,83,2,,,[],,[],"[None, None]",,0,not_applicable
+cs-B1-f2-clean,cs-B1,B,cs,Latin,latin,Times New Roman,clean,auto,984.1,0.03614457831325301,False,1,2,83,3,identified,latin,[],,"[('latin', 0.9438)]","['latin', 'latin']",True,0,not_applicable
+cs-B1-f2-clean,cs-B1,B,cs,Latin,latin,Times New Roman,clean,manual,164.5,0.03614457831325301,False,1,2,83,3,manual,latin,[],,[],"['latin', 'latin']",,0,not_applicable
+cs-B1-f2-clean,cs-B1,B,cs,Latin,latin,Times New Roman,clean,v6,2823.7,0.37349397590361444,False,1,2,83,31,,,[],,[],"[None, None]",,0,not_applicable
+cs-B1-f2-photo,cs-B1,B,cs,Latin,latin,Times New Roman,photo,auto,772.4,0.024096385542168676,False,1,2,83,2,identified,latin,[],,"[('latin', 0.9704)]","['latin', 'latin']",True,0,not_applicable
+cs-B1-f2-photo,cs-B1,B,cs,Latin,latin,Times New Roman,photo,manual,207.4,0.024096385542168676,False,1,2,83,2,manual,latin,[],,[],"['latin', 'latin']",,0,not_applicable
+cs-B1-f2-photo,cs-B1,B,cs,Latin,latin,Times New Roman,photo,v6,2034.3,0.060240963855421686,False,1,2,83,5,,,[],,[],"[None, None]",,0,not_applicable
+en-B1-f1-clean,en-B1,B,en,Latin,latin,Arial,clean,auto,846.5,0.0,True,2,2,123,0,identified,latin,[],,"[('latin', 0.9998)]","['latin', 'latin']",True,0,not_applicable
+en-B1-f1-clean,en-B1,B,en,Latin,latin,Arial,clean,manual,213.2,0.0,True,2,2,123,0,manual,latin,[],,[],"['latin', 'latin']",,0,not_applicable
+en-B1-f1-clean,en-B1,B,en,Latin,latin,Arial,clean,v6,3809.1,0.0,True,2,2,123,0,,,[],,[],"[None, None]",,0,not_applicable
+en-B1-f1-photo,en-B1,B,en,Latin,latin,Arial,photo,auto,671.5,0.0,True,2,2,123,0,identified,latin,[],,"[('latin', 0.9889)]","['latin', 'latin']",True,0,not_applicable
+en-B1-f1-photo,en-B1,B,en,Latin,latin,Arial,photo,manual,261.1,0.0,True,2,2,123,0,manual,latin,[],,[],"['latin', 'latin']",,0,not_applicable
+en-B1-f1-photo,en-B1,B,en,Latin,latin,Arial,photo,v6,2457.6,0.0,True,2,2,123,0,,,[],,[],"[None, None]",,0,not_applicable
+en-B1-f2-clean,en-B1,B,en,Latin,latin,Times New Roman,clean,auto,676.7,0.0,True,2,2,123,0,identified,latin,[],,"[('latin', 0.9984)]","['latin', 'latin']",True,0,not_applicable
+en-B1-f2-clean,en-B1,B,en,Latin,latin,Times New Roman,clean,manual,222.6,0.0,True,2,2,123,0,manual,latin,[],,[],"['latin', 'latin']",,0,not_applicable
+en-B1-f2-clean,en-B1,B,en,Latin,latin,Times New Roman,clean,v6,3464.9,0.0,True,2,2,123,0,,,[],,[],"[None, None]",,0,not_applicable
+en-B1-f2-photo,en-B1,B,en,Latin,latin,Times New Roman,photo,auto,590.2,0.0,True,2,2,123,0,identified,latin,[],,"[('latin', 0.982)]","['latin', 'latin']",True,0,not_applicable
+en-B1-f2-photo,en-B1,B,en,Latin,latin,Times New Roman,photo,manual,250.6,0.0,True,2,2,123,0,manual,latin,[],,[],"['latin', 'latin']",,0,not_applicable
+en-B1-f2-photo,en-B1,B,en,Latin,latin,Times New Roman,photo,v6,2614.0,0.0,True,2,2,123,0,,,[],,[],"[None, None]",,0,not_applicable
+ru-B1-f1-clean,ru-B1,B,ru,Cyrillic,cyrillic,Arial,clean,auto,3263.5,0.0,True,2,2,110,0,undetermined,latin,['cyrillic'],0.1266,"[('latin', 0.2683), ('greek', 0.1417), ('thai', 0.0849)]","['cyrillic', 'cyrillic']",True,0,not_applicable
+ru-B1-f1-clean,ru-B1,B,ru,Cyrillic,cyrillic,Arial,clean,manual,336.4,0.0,True,2,2,110,0,manual,cyrillic,[],,[],"['cyrillic', 'cyrillic']",,0,not_applicable
+ru-B1-f1-clean,ru-B1,B,ru,Cyrillic,cyrillic,Arial,clean,v6,3293.1,0.8363636363636363,False,0,2,110,92,,,[],,[],"[None, None]",,0,not_applicable
+ru-B1-f1-photo,ru-B1,B,ru,Cyrillic,cyrillic,Arial,photo,auto,1286.8,0.0,True,2,2,110,0,identified,cyrillic,[],0.8488,"[('cyrillic', 0.9695), ('greek', 0.1207), ('thai', 0.0843)]","['cyrillic', 'cyrillic']",True,0,not_applicable
+ru-B1-f1-photo,ru-B1,B,ru,Cyrillic,cyrillic,Arial,photo,manual,286.4,0.0,True,2,2,110,0,manual,cyrillic,[],,[],"['cyrillic', 'cyrillic']",,0,not_applicable
+ru-B1-f1-photo,ru-B1,B,ru,Cyrillic,cyrillic,Arial,photo,v6,2370.1,0.8363636363636363,False,0,2,110,92,,,[],,[],"[None, None]",,0,not_applicable
+ru-B1-f2-clean,ru-B1,B,ru,Cyrillic,cyrillic,Times New Roman,clean,auto,1460.9,0.0,True,2,2,110,0,identified,cyrillic,[],0.8964,"[('cyrillic', 0.9972), ('greek', 0.1009), ('thai', 0.029)]","['cyrillic', 'cyrillic']",True,0,not_applicable
+ru-B1-f2-clean,ru-B1,B,ru,Cyrillic,cyrillic,Times New Roman,clean,manual,225.0,0.0,True,2,2,110,0,manual,cyrillic,[],,[],"['cyrillic', 'cyrillic']",,0,not_applicable
+ru-B1-f2-clean,ru-B1,B,ru,Cyrillic,cyrillic,Times New Roman,clean,v6,4646.7,0.8454545454545455,False,0,2,110,93,,,[],,[],"[None, None]",,0,not_applicable
+ru-B1-f2-photo,ru-B1,B,ru,Cyrillic,cyrillic,Times New Roman,photo,auto,1472.3,0.0,True,2,2,110,0,identified,cyrillic,[],0.6743,"[('cyrillic', 0.9911), ('greek', 0.3168), ('thai', 0.0291)]","['cyrillic', 'cyrillic']",True,0,not_applicable
+ru-B1-f2-photo,ru-B1,B,ru,Cyrillic,cyrillic,Times New Roman,photo,manual,365.8,0.0,True,2,2,110,0,manual,cyrillic,[],,[],"['cyrillic', 'cyrillic']",,0,not_applicable
+ru-B1-f2-photo,ru-B1,B,ru,Cyrillic,cyrillic,Times New Roman,photo,v6,3190.5,0.8454545454545455,False,0,2,110,93,,,[],,[],"[None, None]",,0,not_applicable
+ru-B2-f1-clean,ru-B2,B,ru,Cyrillic,cyrillic,Arial,clean,auto,1463.7,0.0,True,2,2,104,0,undetermined,cyrillic,[],0.1751,"[('cyrillic', 0.4786), ('greek', 0.3035), ('latin', 0.2)]","['cyrillic', 'cyrillic']",True,0,not_applicable
+ru-B2-f1-clean,ru-B2,B,ru,Cyrillic,cyrillic,Arial,clean,manual,321.2,0.0,True,2,2,104,0,manual,cyrillic,[],,[],"['cyrillic', 'cyrillic']",,0,not_applicable
+ru-B2-f1-clean,ru-B2,B,ru,Cyrillic,cyrillic,Arial,clean,v6,4279.1,0.7980769230769231,False,0,2,104,83,,,[],,[],"[None, None]",,0,not_applicable
+ru-B2-f1-photo,ru-B2,B,ru,Cyrillic,cyrillic,Arial,photo,auto,1358.6,0.0,True,2,2,104,0,undetermined,cyrillic,[],0.1403,"[('cyrillic', 0.4927), ('greek', 0.3524), ('latin', 0.2886)]","['cyrillic', 'cyrillic']",True,0,not_applicable
+ru-B2-f1-photo,ru-B2,B,ru,Cyrillic,cyrillic,Arial,photo,manual,352.4,0.0,True,2,2,104,0,manual,cyrillic,[],,[],"['cyrillic', 'cyrillic']",,0,not_applicable
+ru-B2-f1-photo,ru-B2,B,ru,Cyrillic,cyrillic,Arial,photo,v6,2908.2,0.7980769230769231,False,0,2,104,83,,,[],,[],"[None, None]",,0,not_applicable
+ru-B2-f2-clean,ru-B2,B,ru,Cyrillic,cyrillic,Times New Roman,clean,auto,1552.3,0.0,True,2,2,104,0,identified,cyrillic,[],0.4678,"[('cyrillic', 0.9829), ('greek', 0.5151), ('latin', 0.0)]","['cyrillic', 'cyrillic']",True,0,not_applicable
+ru-B2-f2-clean,ru-B2,B,ru,Cyrillic,cyrillic,Times New Roman,clean,manual,301.8,0.0,True,2,2,104,0,manual,cyrillic,[],,[],"['cyrillic', 'cyrillic']",,0,not_applicable
+ru-B2-f2-clean,ru-B2,B,ru,Cyrillic,cyrillic,Times New Roman,clean,v6,4364.0,0.8076923076923077,False,0,2,104,84,,,[],,[],"[None, None]",,0,not_applicable
+ru-B2-f2-photo,ru-B2,B,ru,Cyrillic,cyrillic,Times New Roman,photo,auto,1380.4,0.0,True,2,2,104,0,identified,cyrillic,[],0.3203,"[('cyrillic', 0.9873), ('greek', 0.667), ('latin', 0.0)]","['cyrillic', 'cyrillic']",True,0,not_applicable
+ru-B2-f2-photo,ru-B2,B,ru,Cyrillic,cyrillic,Times New Roman,photo,manual,292.3,0.0,True,2,2,104,0,manual,cyrillic,[],,[],"['cyrillic', 'cyrillic']",,0,not_applicable
+ru-B2-f2-photo,ru-B2,B,ru,Cyrillic,cyrillic,Times New Roman,photo,v6,2402.4,0.7980769230769231,False,0,2,104,83,,,[],,[],"[None, None]",,0,not_applicable
+uk-B1-f1-clean,uk-B1,B,uk,Cyrillic,cyrillic,Arial,clean,auto,3189.4,0.0,True,2,2,106,0,undetermined,latin,['cyrillic'],0.1009,"[('latin', 0.4317), ('greek', 0.3308), ('thai', 0.2943)]","['cyrillic', 'cyrillic']",True,0,not_applicable
+uk-B1-f1-clean,uk-B1,B,uk,Cyrillic,cyrillic,Arial,clean,manual,392.1,0.0,True,2,2,106,0,manual,cyrillic,[],,[],"['cyrillic', 'cyrillic']",,0,not_applicable
+uk-B1-f1-clean,uk-B1,B,uk,Cyrillic,cyrillic,Arial,clean,v6,4025.6,0.8490566037735849,False,0,2,106,90,,,[],,[],"[None, None]",,0,not_applicable
+uk-B1-f1-photo,uk-B1,B,uk,Cyrillic,cyrillic,Arial,photo,auto,1346.7,0.009433962264150943,False,1,2,106,1,identified,cyrillic,[],0.6518,"[('cyrillic', 0.9862), ('greek', 0.3344), ('latin', 0.0)]","['cyrillic', 'cyrillic']",True,0,not_applicable
+uk-B1-f1-photo,uk-B1,B,uk,Cyrillic,cyrillic,Arial,photo,manual,297.4,0.009433962264150943,False,1,2,106,1,manual,cyrillic,[],,[],"['cyrillic', 'cyrillic']",,0,not_applicable
+uk-B1-f1-photo,uk-B1,B,uk,Cyrillic,cyrillic,Arial,photo,v6,2678.6,0.839622641509434,False,0,2,106,89,,,[],,[],"[None, None]",,0,not_applicable
+uk-B1-f2-clean,uk-B1,B,uk,Cyrillic,cyrillic,Times New Roman,clean,auto,1599.5,0.0,True,2,2,106,0,undetermined,cyrillic,[],0.2102,"[('cyrillic', 0.4938), ('latin', 0.2836), ('greek', 0.1059)]","['cyrillic', 'cyrillic']",True,0,not_applicable
+uk-B1-f2-clean,uk-B1,B,uk,Cyrillic,cyrillic,Times New Roman,clean,manual,282.4,0.0,True,2,2,106,0,manual,cyrillic,[],,[],"['cyrillic', 'cyrillic']",,0,not_applicable
+uk-B1-f2-clean,uk-B1,B,uk,Cyrillic,cyrillic,Times New Roman,clean,v6,3471.2,0.8584905660377359,False,0,2,106,91,,,[],,[],"[None, None]",,0,not_applicable
+uk-B1-f2-photo,uk-B1,B,uk,Cyrillic,cyrillic,Times New Roman,photo,auto,1193.8,0.0,True,2,2,106,0,identified,cyrillic,[],0.6839,"[('cyrillic', 0.9881), ('greek', 0.3042), ('latin', 0.0)]","['cyrillic', 'cyrillic']",True,0,not_applicable
+uk-B1-f2-photo,uk-B1,B,uk,Cyrillic,cyrillic,Times New Roman,photo,manual,279.3,0.0,True,2,2,106,0,manual,cyrillic,[],,[],"['cyrillic', 'cyrillic']",,0,not_applicable
+uk-B1-f2-photo,uk-B1,B,uk,Cyrillic,cyrillic,Times New Roman,photo,v6,2453.1,0.839622641509434,False,0,2,106,89,,,[],,[],"[None, None]",,0,not_applicable
+bg-B1-f1-clean,bg-B1,B,bg,Cyrillic,cyrillic,Arial,clean,auto,1543.4,0.0,True,2,2,93,0,undetermined,cyrillic,[],0.4932,"[('cyrillic', 0.6571), ('greek', 0.1639), ('tamil', 0.0594)]","['cyrillic', 'cyrillic']",True,0,not_applicable
+bg-B1-f1-clean,bg-B1,B,bg,Cyrillic,cyrillic,Arial,clean,manual,305.8,0.0,True,2,2,93,0,manual,cyrillic,[],,[],"['cyrillic', 'cyrillic']",,0,not_applicable
+bg-B1-f1-clean,bg-B1,B,bg,Cyrillic,cyrillic,Arial,clean,v6,4264.1,0.8172043010752689,False,0,2,93,76,,,[],,[],"[None, None]",,0,not_applicable
+bg-B1-f1-photo,bg-B1,B,bg,Cyrillic,cyrillic,Arial,photo,auto,1523.9,0.0,True,2,2,93,0,identified,cyrillic,[],0.669,"[('cyrillic', 0.9806), ('greek', 0.3116), ('thai', 0.083)]","['cyrillic', 'cyrillic']",True,0,not_applicable
+bg-B1-f1-photo,bg-B1,B,bg,Cyrillic,cyrillic,Arial,photo,manual,317.1,0.0,True,2,2,93,0,manual,cyrillic,[],,[],"['cyrillic', 'cyrillic']",,0,not_applicable
+bg-B1-f1-photo,bg-B1,B,bg,Cyrillic,cyrillic,Arial,photo,v6,2893.8,0.8172043010752689,False,0,2,93,76,,,[],,[],"[None, None]",,0,not_applicable
+bg-B1-f2-clean,bg-B1,B,bg,Cyrillic,cyrillic,Times New Roman,clean,auto,1407.4,0.0,True,2,2,93,0,identified,cyrillic,[],0.8583,"[('cyrillic', 0.9956), ('greek', 0.1373), ('latin', 0.0)]","['cyrillic', 'cyrillic']",True,0,not_applicable
+bg-B1-f2-clean,bg-B1,B,bg,Cyrillic,cyrillic,Times New Roman,clean,manual,249.8,0.0,True,2,2,93,0,manual,cyrillic,[],,[],"['cyrillic', 'cyrillic']",,0,not_applicable
+bg-B1-f2-clean,bg-B1,B,bg,Cyrillic,cyrillic,Times New Roman,clean,v6,3440.7,0.8172043010752689,False,0,2,93,76,,,[],,[],"[None, None]",,0,not_applicable
+bg-B1-f2-photo,bg-B1,B,bg,Cyrillic,cyrillic,Times New Roman,photo,auto,1483.1,0.0,True,2,2,93,0,identified,cyrillic,[],0.7695,"[('cyrillic', 0.9801), ('greek', 0.2105), ('latin', 0.0)]","['cyrillic', 'cyrillic']",True,0,not_applicable
+bg-B1-f2-photo,bg-B1,B,bg,Cyrillic,cyrillic,Times New Roman,photo,manual,286.8,0.0,True,2,2,93,0,manual,cyrillic,[],,[],"['cyrillic', 'cyrillic']",,0,not_applicable
+bg-B1-f2-photo,bg-B1,B,bg,Cyrillic,cyrillic,Times New Roman,photo,v6,1984.0,0.8172043010752689,False,0,2,93,76,,,[],,[],"[None, None]",,0,not_applicable
+sr-B1-f1-clean,sr-B1,B,sr,Cyrillic,cyrillic,Arial,clean,auto,1474.3,0.0,True,2,2,91,0,undetermined,cyrillic,[],0.4141,"[('cyrillic', 0.7025), ('greek', 0.2883), ('thai', 0.0734)]","['cyrillic', 'cyrillic']",True,0,not_applicable
+sr-B1-f1-clean,sr-B1,B,sr,Cyrillic,cyrillic,Arial,clean,manual,253.6,0.0,True,2,2,91,0,manual,cyrillic,[],,[],"['cyrillic', 'cyrillic']",,0,not_applicable
+sr-B1-f1-clean,sr-B1,B,sr,Cyrillic,cyrillic,Arial,clean,v6,3617.9,0.8571428571428571,False,0,2,91,78,,,[],,[],"[None, None]",,0,not_applicable
+sr-B1-f1-photo,sr-B1,B,sr,Cyrillic,cyrillic,Arial,photo,auto,1000.8,0.0,True,2,2,91,0,identified,cyrillic,[],0.6967,"[('cyrillic', 0.9712), ('greek', 0.2745), ('latin', 0.0)]","['cyrillic', 'cyrillic']",True,0,not_applicable
+sr-B1-f1-photo,sr-B1,B,sr,Cyrillic,cyrillic,Arial,photo,manual,245.5,0.0,True,2,2,91,0,manual,cyrillic,[],,[],"['cyrillic', 'cyrillic']",,0,not_applicable
+sr-B1-f1-photo,sr-B1,B,sr,Cyrillic,cyrillic,Arial,photo,v6,2557.7,0.8351648351648352,False,0,2,91,76,,,[],,[],"[None, None]",,0,not_applicable
+sr-B1-f2-clean,sr-B1,B,sr,Cyrillic,cyrillic,Times New Roman,clean,auto,1472.7,0.0,True,2,2,91,0,identified,cyrillic,[],0.5748,"[('cyrillic', 0.8495), ('greek', 0.2747), ('latin', 0.2375)]","['cyrillic', 'cyrillic']",True,0,not_applicable
+sr-B1-f2-clean,sr-B1,B,sr,Cyrillic,cyrillic,Times New Roman,clean,manual,297.9,0.0,True,2,2,91,0,manual,cyrillic,[],,[],"['cyrillic', 'cyrillic']",,0,not_applicable
+sr-B1-f2-clean,sr-B1,B,sr,Cyrillic,cyrillic,Times New Roman,clean,v6,3704.0,0.8901098901098901,False,0,2,91,81,,,[],,[],"[None, None]",,0,not_applicable
+sr-B1-f2-photo,sr-B1,B,sr,Cyrillic,cyrillic,Times New Roman,photo,auto,1289.6,0.0,True,2,2,91,0,identified,cyrillic,[],0.6559,"[('cyrillic', 0.8476), ('latin', 0.1917), ('greek', 0.0801)]","['cyrillic', 'cyrillic']",True,0,not_applicable
+sr-B1-f2-photo,sr-B1,B,sr,Cyrillic,cyrillic,Times New Roman,photo,manual,335.4,0.0,True,2,2,91,0,manual,cyrillic,[],,[],"['cyrillic', 'cyrillic']",,0,not_applicable
+sr-B1-f2-photo,sr-B1,B,sr,Cyrillic,cyrillic,Times New Roman,photo,v6,2403.0,0.8461538461538461,False,0,2,91,77,,,[],,[],"[None, None]",,0,not_applicable
+kk-B1-f1-clean,kk-B1,B,kk,Cyrillic,cyrillic,Arial,clean,auto,1573.4,0.0,True,2,2,83,0,undetermined,cyrillic,[],0.1624,"[('cyrillic', 0.4564), ('latin', 0.294), ('thai', 0.0492)]","['cyrillic', 'cyrillic']",True,0,not_applicable
+kk-B1-f1-clean,kk-B1,B,kk,Cyrillic,cyrillic,Arial,clean,manual,299.0,0.0,True,2,2,83,0,manual,cyrillic,[],,[],"['cyrillic', 'cyrillic']",,0,not_applicable
+kk-B1-f1-clean,kk-B1,B,kk,Cyrillic,cyrillic,Arial,clean,v6,4157.2,0.8433734939759037,False,0,2,83,70,,,[],,[],"[None, None]",,0,not_applicable
+kk-B1-f1-photo,kk-B1,B,kk,Cyrillic,cyrillic,Arial,photo,auto,1225.9,0.012048192771084338,False,1,2,83,1,identified,cyrillic,[],0.9488,"[('cyrillic', 0.9488), ('latin', 0.0), ('cjk', 0.0)]","['cyrillic', 'cyrillic']",True,0,not_applicable
+kk-B1-f1-photo,kk-B1,B,kk,Cyrillic,cyrillic,Arial,photo,manual,280.8,0.012048192771084338,False,1,2,83,1,manual,cyrillic,[],,[],"['cyrillic', 'cyrillic']",,0,not_applicable
+kk-B1-f1-photo,kk-B1,B,kk,Cyrillic,cyrillic,Arial,photo,v6,2941.2,0.8313253012048193,False,0,2,83,69,,,[],,[],"[None, None]",,0,not_applicable
+kk-B1-f2-clean,kk-B1,B,kk,Cyrillic,cyrillic,Times New Roman,clean,auto,1156.0,0.012048192771084338,False,1,2,83,1,identified,cyrillic,[],0.4909,"[('cyrillic', 0.9575), ('latin', 0.4666), ('arabic', 0.0663)]","['cyrillic', 'cyrillic']",True,0,not_applicable
+kk-B1-f2-clean,kk-B1,B,kk,Cyrillic,cyrillic,Times New Roman,clean,manual,223.6,0.012048192771084338,False,1,2,83,1,manual,cyrillic,[],,[],"['cyrillic', 'cyrillic']",,0,not_applicable
+kk-B1-f2-clean,kk-B1,B,kk,Cyrillic,cyrillic,Times New Roman,clean,v6,2961.4,0.8313253012048193,False,0,2,83,69,,,[],,[],"[None, None]",,0,not_applicable
+kk-B1-f2-photo,kk-B1,B,kk,Cyrillic,cyrillic,Times New Roman,photo,auto,1684.1,0.04819277108433735,False,0,2,83,4,identified,cyrillic,[],0.8964,"[('cyrillic', 0.9694), ('greek', 0.073), ('latin', 0.0)]","['cyrillic', 'cyrillic']",True,0,not_applicable
+kk-B1-f2-photo,kk-B1,B,kk,Cyrillic,cyrillic,Times New Roman,photo,manual,324.9,0.04819277108433735,False,0,2,83,4,manual,cyrillic,[],,[],"['cyrillic', 'cyrillic']",,0,not_applicable
+kk-B1-f2-photo,kk-B1,B,kk,Cyrillic,cyrillic,Times New Roman,photo,v6,2662.8,0.8554216867469879,False,0,2,83,71,,,[],,[],"[None, None]",,0,not_applicable
+mn-B1-f1-clean,mn-B1,B,mn,Cyrillic,cyrillic,Arial,clean,auto,2031.1,0.0,True,2,2,90,0,identified,cyrillic,['latin'],0.3857,"[('cyrillic', 0.7803), ('latin', 0.3946), ('greek', 0.1843)]","['cyrillic', 'cyrillic']",True,0,not_applicable
+mn-B1-f1-clean,mn-B1,B,mn,Cyrillic,cyrillic,Arial,clean,manual,338.3,0.0,True,2,2,90,0,manual,cyrillic,[],,[],"['cyrillic', 'cyrillic']",,0,not_applicable
+mn-B1-f1-clean,mn-B1,B,mn,Cyrillic,cyrillic,Arial,clean,v6,3605.1,0.8333333333333334,False,0,2,90,75,,,[],,[],"[None, None]",,0,not_applicable
+mn-B1-f1-photo,mn-B1,B,mn,Cyrillic,cyrillic,Arial,photo,auto,1906.9,0.0,True,2,2,90,0,undetermined,cyrillic,[],0.4314,"[('cyrillic', 0.7716), ('latin', 0.3402), ('greek', 0.0262)]","['cyrillic', 'cyrillic']",True,0,not_applicable
+mn-B1-f1-photo,mn-B1,B,mn,Cyrillic,cyrillic,Arial,photo,manual,356.3,0.0,True,2,2,90,0,manual,cyrillic,[],,[],"['cyrillic', 'cyrillic']",,0,not_applicable
+mn-B1-f1-photo,mn-B1,B,mn,Cyrillic,cyrillic,Arial,photo,v6,2708.8,0.8555555555555555,False,0,2,90,77,,,[],,[],"[None, None]",,0,not_applicable
+mn-B1-f2-clean,mn-B1,B,mn,Cyrillic,cyrillic,Times New Roman,clean,auto,1528.1,0.0,True,2,2,90,0,identified,cyrillic,[],0.5291,"[('cyrillic', 0.9938), ('latin', 0.4646), ('greek', 0.3987)]","['cyrillic', 'cyrillic']",True,0,not_applicable
+mn-B1-f2-clean,mn-B1,B,mn,Cyrillic,cyrillic,Times New Roman,clean,manual,317.1,0.0,True,2,2,90,0,manual,cyrillic,[],,[],"['cyrillic', 'cyrillic']",,0,not_applicable
+mn-B1-f2-clean,mn-B1,B,mn,Cyrillic,cyrillic,Times New Roman,clean,v6,3879.5,0.8555555555555555,False,0,2,90,77,,,[],,[],"[None, None]",,0,not_applicable
+mn-B1-f2-photo,mn-B1,B,mn,Cyrillic,cyrillic,Times New Roman,photo,auto,1552.3,0.0,True,2,2,90,0,identified,cyrillic,[],0.7838,"[('cyrillic', 0.9892), ('greek', 0.2054), ('devanagari', 0.0206)]","['cyrillic', 'cyrillic']",True,0,not_applicable
+mn-B1-f2-photo,mn-B1,B,mn,Cyrillic,cyrillic,Times New Roman,photo,manual,341.5,0.0,True,2,2,90,0,manual,cyrillic,[],,[],"['cyrillic', 'cyrillic']",,0,not_applicable
+mn-B1-f2-photo,mn-B1,B,mn,Cyrillic,cyrillic,Times New Roman,photo,v6,2767.3,0.8555555555555555,False,0,2,90,77,,,[],,[],"[None, None]",,0,not_applicable
+el-B1-f1-clean,el-B1,B,el,Greek,greek,Arial,clean,auto,1458.3,0.008928571428571428,False,1,2,112,1,identified,greek,[],0.8943,"[('greek', 0.9706), ('cyrillic', 0.0763), ('latin', 0.0)]","['greek', 'greek']",True,0,not_applicable
+el-B1-f1-clean,el-B1,B,el,Greek,greek,Arial,clean,manual,393.1,0.008928571428571428,False,1,2,112,1,manual,greek,[],,[],"['greek', 'greek']",,0,not_applicable
+el-B1-f1-clean,el-B1,B,el,Greek,greek,Arial,clean,v6,3753.9,0.33035714285714285,False,0,2,112,37,,,[],,[],"[None, None]",,0,not_applicable
+el-B1-f1-photo,el-B1,B,el,Greek,greek,Arial,photo,auto,1346.2,0.0,True,2,2,112,0,identified,greek,[],0.9326,"[('greek', 0.9518), ('korean', 0.0192), ('latin', 0.0187)]","['greek', 'greek']",True,0,not_applicable
+el-B1-f1-photo,el-B1,B,el,Greek,greek,Arial,photo,manual,325.4,0.0,True,2,2,112,0,manual,greek,[],,[],"['greek', 'greek']",,0,not_applicable
+el-B1-f1-photo,el-B1,B,el,Greek,greek,Arial,photo,v6,2319.3,0.5714285714285714,False,0,2,112,64,,,[],,[],"[None, None]",,0,not_applicable
+el-B1-f2-clean,el-B1,B,el,Greek,greek,Times New Roman,clean,auto,1537.2,0.0,True,2,2,112,0,identified,greek,[],0.9669,"[('greek', 0.9977), ('cyrillic', 0.0308), ('latin', 0.0)]","['greek', 'greek']",True,0,not_applicable
+el-B1-f2-clean,el-B1,B,el,Greek,greek,Times New Roman,clean,manual,345.2,0.0,True,2,2,112,0,manual,greek,[],,[],"['greek', 'greek']",,0,not_applicable
+el-B1-f2-clean,el-B1,B,el,Greek,greek,Times New Roman,clean,v6,3980.7,0.5446428571428571,False,0,2,112,61,,,[],,[],"[None, None]",,0,not_applicable
+el-B1-f2-photo,el-B1,B,el,Greek,greek,Times New Roman,photo,auto,1289.2,0.0,True,2,2,112,0,identified,greek,[],0.9411,"[('greek', 0.9605), ('cjk', 0.0194), ('latin', 0.0)]","['greek', 'greek']",True,0,not_applicable
+el-B1-f2-photo,el-B1,B,el,Greek,greek,Times New Roman,photo,manual,257.5,0.0,True,2,2,112,0,manual,greek,[],,[],"['greek', 'greek']",,0,not_applicable
+el-B1-f2-photo,el-B1,B,el,Greek,greek,Times New Roman,photo,v6,1872.5,0.375,False,0,2,112,42,,,[],,[],"[None, None]",,0,not_applicable
+el-B2-f1-clean,el-B2,B,el,Greek,greek,Arial,clean,auto,1540.4,0.0,True,2,2,98,0,identified,greek,[],0.8671,"[('greek', 0.9843), ('thai', 0.1172), ('tamil', 0.0803)]","['greek', 'greek']",True,0,not_applicable
+el-B2-f1-clean,el-B2,B,el,Greek,greek,Arial,clean,manual,256.2,0.0,True,2,2,98,0,manual,greek,[],,[],"['greek', 'greek']",,0,not_applicable
+el-B2-f1-clean,el-B2,B,el,Greek,greek,Arial,clean,v6,3538.6,0.7448979591836735,False,0,2,98,73,,,[],,[],"[None, None]",,0,not_applicable
+el-B2-f1-photo,el-B2,B,el,Greek,greek,Arial,photo,auto,1489.6,0.0,True,2,2,98,0,identified,greek,[],0.9167,"[('greek', 0.9461), ('tamil', 0.0295), ('latin', 0.0)]","['greek', 'greek']",True,0,not_applicable
+el-B2-f1-photo,el-B2,B,el,Greek,greek,Arial,photo,manual,305.4,0.0,True,2,2,98,0,manual,greek,[],,[],"['greek', 'greek']",,0,not_applicable
+el-B2-f1-photo,el-B2,B,el,Greek,greek,Arial,photo,v6,2600.6,0.7346938775510204,False,0,2,98,72,,,[],,[],"[None, None]",,0,not_applicable
+el-B2-f2-clean,el-B2,B,el,Greek,greek,Times New Roman,clean,auto,1402.5,0.01020408163265306,False,1,2,98,1,identified,greek,[],0.9886,"[('greek', 0.9886), ('latin', 0.0), ('cjk', 0.0)]","['greek', 'greek']",True,0,not_applicable
+el-B2-f2-clean,el-B2,B,el,Greek,greek,Times New Roman,clean,manual,212.8,0.01020408163265306,False,1,2,98,1,manual,greek,[],,[],"['greek', 'greek']",,0,not_applicable
+el-B2-f2-clean,el-B2,B,el,Greek,greek,Times New Roman,clean,v6,4100.1,0.29591836734693877,False,0,2,98,29,,,[],,[],"[None, None]",,0,not_applicable
+el-B2-f2-photo,el-B2,B,el,Greek,greek,Times New Roman,photo,auto,1137.0,0.0,True,2,2,98,0,identified,greek,[],0.9546,"[('greek', 0.9817), ('latin', 0.0271), ('thai', 0.0229)]","['greek', 'greek']",True,0,not_applicable
+el-B2-f2-photo,el-B2,B,el,Greek,greek,Times New Roman,photo,manual,269.3,0.0,True,2,2,98,0,manual,greek,[],,[],"['greek', 'greek']",,0,not_applicable
+el-B2-f2-photo,el-B2,B,el,Greek,greek,Times New Roman,photo,v6,2331.0,0.47959183673469385,False,0,2,98,47,,,[],,[],"[None, None]",,0,not_applicable
+ar-B1-f1-clean,ar-B1,B,ar,Arabic,arabic,Arial,clean,auto,1531.8,0.10714285714285714,False,0,2,84,9,identified,arabic,[],0.9675,"[('arabic', 0.9675), ('latin', 0.0), ('cjk', 0.0)]","['arabic', 'arabic']",True,0,not_applicable
+ar-B1-f1-clean,ar-B1,B,ar,Arabic,arabic,Arial,clean,manual,210.3,0.10714285714285714,False,0,2,84,9,manual,arabic,[],,[],"['arabic', 'arabic']",,0,not_applicable
+ar-B1-f1-clean,ar-B1,B,ar,Arabic,arabic,Arial,clean,v6,1927.2,1.0,False,0,2,84,84,,,[],,[],[None],,0,not_applicable
+ar-B1-f1-photo,ar-B1,B,ar,Arabic,arabic,Arial,photo,auto,1817.5,0.39285714285714285,False,0,2,84,33,identified,arabic,[],0.755,"[('arabic', 0.755), ('latin', 0.0), ('cjk', 0.0)]","['arabic', 'arabic']",True,0,not_applicable
+ar-B1-f1-photo,ar-B1,B,ar,Arabic,arabic,Arial,photo,manual,250.8,0.39285714285714285,False,0,2,84,33,manual,arabic,[],,[],"['arabic', 'arabic']",,0,not_applicable
+ar-B1-f1-photo,ar-B1,B,ar,Arabic,arabic,Arial,photo,v6,1742.4,1.0,False,0,2,84,84,,,[],,[],[None],,0,not_applicable
+ar-B1-f2-clean,ar-B1,B,ar,Arabic,arabic,Times New Roman,clean,auto,1627.5,0.09523809523809523,False,0,2,84,8,identified,arabic,[],0.9605,"[('arabic', 0.9605), ('latin', 0.0), ('cjk', 0.0)]","['arabic', 'arabic']",True,0,not_applicable
+ar-B1-f2-clean,ar-B1,B,ar,Arabic,arabic,Times New Roman,clean,manual,213.3,0.09523809523809523,False,0,2,84,8,manual,arabic,[],,[],"['arabic', 'arabic']",,0,not_applicable
+ar-B1-f2-clean,ar-B1,B,ar,Arabic,arabic,Times New Roman,clean,v6,2230.8,0.9880952380952381,False,0,2,84,83,,,[],,[],"[None, None]",,0,not_applicable
+ar-B1-f2-photo,ar-B1,B,ar,Arabic,arabic,Times New Roman,photo,auto,1518.2,0.7023809523809523,False,0,2,84,59,undetermined,arabic,[],0.2156,"[('arabic', 0.4068), ('cjk', 0.1912), ('greek', 0.1821)]","['arabic', 'arabic']",True,0,not_applicable
+ar-B1-f2-photo,ar-B1,B,ar,Arabic,arabic,Times New Roman,photo,manual,251.2,0.7023809523809523,False,0,2,84,59,manual,arabic,[],,[],"['arabic', 'arabic']",,0,not_applicable
+ar-B1-f2-photo,ar-B1,B,ar,Arabic,arabic,Times New Roman,photo,v6,1682.4,1.0,False,0,2,84,84,,,[],,[],[None],,0,not_applicable
+ar-B2-f1-clean,ar-B2,B,ar,Arabic,arabic,Arial,clean,auto,1575.2,0.03636363636363636,False,0,2,55,2,identified,arabic,[],0.9209,"[('arabic', 0.9596), ('cjk', 0.0387), ('latin', 0.0)]","['arabic', 'arabic']",True,0,not_applicable
+ar-B2-f1-clean,ar-B2,B,ar,Arabic,arabic,Arial,clean,manual,185.4,0.03636363636363636,False,0,2,55,2,manual,arabic,[],,[],"['arabic', 'arabic']",,0,not_applicable
+ar-B2-f1-clean,ar-B2,B,ar,Arabic,arabic,Arial,clean,v6,1709.4,1.0,False,0,2,55,55,,,[],,[],[None],,0,not_applicable
+ar-B2-f1-photo,ar-B2,B,ar,Arabic,arabic,Arial,photo,auto,1434.7,0.07272727272727272,False,0,2,55,4,identified,arabic,[],0.8277,"[('arabic', 0.9467), ('cjk', 0.119), ('latin', 0.0)]","['arabic', 'arabic']",True,0,not_needed
+ar-B2-f1-photo,ar-B2,B,ar,Arabic,arabic,Arial,photo,manual,221.4,0.07272727272727272,False,0,2,55,4,manual,arabic,[],,[],"['arabic', 'arabic']",,0,not_needed
+ar-B2-f1-photo,ar-B2,B,ar,Arabic,arabic,Arial,photo,v6,1283.1,1.0,False,0,2,55,55,,,[],,[],[None],,0,not_needed
+ar-B2-f2-clean,ar-B2,B,ar,Arabic,arabic,Times New Roman,clean,auto,1674.0,0.03636363636363636,False,0,2,55,2,identified,arabic,[],0.882,"[('arabic', 0.9576), ('cjk', 0.0756), ('latin', 0.0)]","['arabic', 'arabic']",True,0,not_applicable
+ar-B2-f2-clean,ar-B2,B,ar,Arabic,arabic,Times New Roman,clean,manual,177.1,0.03636363636363636,False,0,2,55,2,manual,arabic,[],,[],"['arabic', 'arabic']",,0,not_applicable
+ar-B2-f2-clean,ar-B2,B,ar,Arabic,arabic,Times New Roman,clean,v6,1558.9,1.0,False,0,2,55,55,,,[],,[],[None],,0,not_applicable
+ar-B2-f2-photo,ar-B2,B,ar,Arabic,arabic,Times New Roman,photo,auto,1466.9,0.8727272727272727,False,0,2,55,48,undetermined,arabic,[],0.4339,"[('arabic', 0.4339), ('latin', 0.0), ('cjk', 0.0)]",['arabic'],False,0,not_needed
+ar-B2-f2-photo,ar-B2,B,ar,Arabic,arabic,Times New Roman,photo,manual,165.0,0.8727272727272727,False,0,2,55,48,manual,arabic,[],,[],['arabic'],,0,not_needed
+ar-B2-f2-photo,ar-B2,B,ar,Arabic,arabic,Times New Roman,photo,v6,1589.1,1.0,False,0,2,55,55,,,[],,[],[],,0,not_needed
+fa-B1-f1-clean,fa-B1,B,fa,Arabic,arabic,Arial,clean,auto,1564.7,0.08333333333333333,False,0,2,48,4,identified,arabic,[],0.9553,"[('arabic', 0.9553), ('latin', 0.0), ('cjk', 0.0)]","['arabic', 'arabic']",True,0,not_applicable
+fa-B1-f1-clean,fa-B1,B,fa,Arabic,arabic,Arial,clean,manual,194.2,0.08333333333333333,False,0,2,48,4,manual,arabic,[],,[],"['arabic', 'arabic']",,0,not_applicable
+fa-B1-f1-clean,fa-B1,B,fa,Arabic,arabic,Arial,clean,v6,1361.9,0.9791666666666666,False,0,2,48,47,,,[],,[],"[None, None]",,0,not_applicable
+fa-B1-f1-photo,fa-B1,B,fa,Arabic,arabic,Arial,photo,auto,1692.6,0.125,False,0,2,48,6,undetermined,arabic,[],0.2407,"[('arabic', 0.5116), ('cjk', 0.2709), ('latin', 0.0)]","['arabic', 'arabic']",True,0,not_needed
+fa-B1-f1-photo,fa-B1,B,fa,Arabic,arabic,Arial,photo,manual,281.4,0.125,False,0,2,48,6,manual,arabic,[],,[],"['arabic', 'arabic']",,0,not_needed
+fa-B1-f1-photo,fa-B1,B,fa,Arabic,arabic,Arial,photo,v6,1222.7,1.0,False,0,2,48,48,,,[],,[],[None],,0,not_needed
+fa-B1-f2-clean,fa-B1,B,fa,Arabic,arabic,Times New Roman,clean,auto,1826.5,0.10416666666666667,False,0,2,48,5,identified,arabic,[],0.9065,"[('arabic', 0.9572), ('cjk', 0.0507), ('latin', 0.0)]","['arabic', 'arabic']",True,0,not_applicable
+fa-B1-f2-clean,fa-B1,B,fa,Arabic,arabic,Times New Roman,clean,manual,152.3,0.10416666666666667,False,0,2,48,5,manual,arabic,[],,[],"['arabic', 'arabic']",,0,not_applicable
+fa-B1-f2-clean,fa-B1,B,fa,Arabic,arabic,Times New Roman,clean,v6,1494.4,0.9791666666666666,False,0,2,48,47,,,[],,[],"[None, None]",,0,not_applicable
+fa-B1-f2-photo,fa-B1,B,fa,Arabic,arabic,Times New Roman,photo,auto,1727.9,0.125,False,0,2,48,6,undetermined,arabic,[],0.175,"[('arabic', 0.4467), ('cjk', 0.2717), ('greek', 0.2268)]","['arabic', 'arabic']",True,0,not_needed
+fa-B1-f2-photo,fa-B1,B,fa,Arabic,arabic,Times New Roman,photo,manual,197.8,0.125,False,0,2,48,6,manual,arabic,[],,[],"['arabic', 'arabic']",,0,not_needed
+fa-B1-f2-photo,fa-B1,B,fa,Arabic,arabic,Times New Roman,photo,v6,1101.3,1.0,False,0,2,48,48,,,[],,[],[None],,0,not_needed
+ur-B1-f1-clean,ur-B1,B,ur,Arabic,arabic,Arial,clean,auto,1630.1,0.21052631578947367,False,0,2,57,12,identified,arabic,[],0.6721,"[('arabic', 0.9052), ('devanagari', 0.233), ('latin', 0.0)]","['arabic', 'arabic']",True,0,not_applicable
+ur-B1-f1-clean,ur-B1,B,ur,Arabic,arabic,Arial,clean,manual,343.6,0.21052631578947367,False,0,2,57,12,manual,arabic,[],,[],"['arabic', 'arabic']",,0,not_applicable
+ur-B1-f1-clean,ur-B1,B,ur,Arabic,arabic,Arial,clean,v6,3594.4,1.0,False,0,2,57,57,,,[],,[],[None],,0,not_applicable
+ur-B1-f1-photo,ur-B1,B,ur,Arabic,arabic,Arial,photo,auto,2075.6,0.3157894736842105,False,0,2,57,18,undetermined,arabic,[],0.2091,"[('arabic', 0.391), ('cjk', 0.1819), ('latin', 0.0)]","['arabic', 'arabic']",True,0,not_applicable
+ur-B1-f1-photo,ur-B1,B,ur,Arabic,arabic,Arial,photo,manual,501.7,0.3157894736842105,False,0,2,57,18,manual,arabic,[],,[],"['arabic', 'arabic']",,0,not_applicable
+ur-B1-f1-photo,ur-B1,B,ur,Arabic,arabic,Arial,photo,v6,1884.5,1.0,False,0,2,57,57,,,[],,[],[None],,0,not_applicable
+ur-B1-f2-clean,ur-B1,B,ur,Arabic,arabic,Times New Roman,clean,auto,1963.8,0.21052631578947367,False,0,2,57,12,identified,arabic,[],0.6812,"[('arabic', 0.8899), ('devanagari', 0.2087), ('latin', 0.0)]","['arabic', 'arabic']",True,0,not_applicable
+ur-B1-f2-clean,ur-B1,B,ur,Arabic,arabic,Times New Roman,clean,manual,264.2,0.21052631578947367,False,0,2,57,12,manual,arabic,[],,[],"['arabic', 'arabic']",,0,not_applicable
+ur-B1-f2-clean,ur-B1,B,ur,Arabic,arabic,Times New Roman,clean,v6,2765.3,0.9824561403508771,False,0,2,57,56,,,[],,[],"[None, None]",,0,not_applicable
+ur-B1-f2-photo,ur-B1,B,ur,Arabic,arabic,Times New Roman,photo,auto,1292.4,0.3508771929824561,False,0,2,57,20,undetermined,arabic,[],0.3624,"[('arabic', 0.441), ('cjk', 0.0785), ('latin', 0.0)]","['arabic', 'arabic']",True,0,not_applicable
+ur-B1-f2-photo,ur-B1,B,ur,Arabic,arabic,Times New Roman,photo,manual,303.4,0.3508771929824561,False,0,2,57,20,manual,arabic,[],,[],"['arabic', 'arabic']",,0,not_applicable
+ur-B1-f2-photo,ur-B1,B,ur,Arabic,arabic,Times New Roman,photo,v6,1704.8,1.0,False,0,2,57,57,,,[],,[],[None],,0,not_applicable
+hi-B1-f1-clean,hi-B1,B,hi,Devanagari,devanagari,Nirmala UI,clean,auto,1551.6,0.0,True,2,2,75,0,identified,devanagari,[],0.6749,"[('devanagari', 0.9322), ('arabic', 0.2574), ('greek', 0.2135)]","['devanagari', 'devanagari']",True,0,not_applicable
+hi-B1-f1-clean,hi-B1,B,hi,Devanagari,devanagari,Nirmala UI,clean,manual,198.4,0.0,True,2,2,75,0,manual,devanagari,[],,[],"['devanagari', 'devanagari']",,0,not_applicable
+hi-B1-f1-clean,hi-B1,B,hi,Devanagari,devanagari,Nirmala UI,clean,v6,3565.0,0.9333333333333333,False,0,2,75,70,,,[],,[],"[None, None]",,0,not_applicable
+hi-B1-f1-photo,hi-B1,B,hi,Devanagari,devanagari,Nirmala UI,photo,auto,2046.1,0.5866666666666667,False,1,2,75,44,undetermined,arabic,['devanagari'],0.0057,"[('arabic', 0.2551), ('devanagari', 0.2494), ('korean', 0.1664)]","['arabic', 'devanagari']",False,0,not_applicable
+hi-B1-f1-photo,hi-B1,B,hi,Devanagari,devanagari,Nirmala UI,photo,manual,278.6,0.013333333333333334,False,1,2,75,1,manual,devanagari,[],,[],"['devanagari', 'devanagari']",,0,not_applicable
+hi-B1-f1-photo,hi-B1,B,hi,Devanagari,devanagari,Nirmala UI,photo,v6,2258.5,0.9866666666666667,False,0,2,75,74,,,[],,[],"[None, None]",,0,not_applicable
+hi-B2-f1-clean,hi-B2,B,hi,Devanagari,devanagari,Nirmala UI,clean,auto,2217.1,0.0,True,2,2,57,0,undetermined,arabic,['devanagari'],0.015,"[('arabic', 0.148), ('devanagari', 0.133), ('korean', 0.0257)]","['devanagari', 'devanagari']",True,0,not_applicable
+hi-B2-f1-clean,hi-B2,B,hi,Devanagari,devanagari,Nirmala UI,clean,manual,193.8,0.0,True,2,2,57,0,manual,devanagari,[],,[],"['devanagari', 'devanagari']",,0,not_applicable
+hi-B2-f1-clean,hi-B2,B,hi,Devanagari,devanagari,Nirmala UI,clean,v6,2390.6,0.9298245614035088,False,0,2,57,53,,,[],,[],[None],,0,not_applicable
+hi-B2-f1-photo,hi-B2,B,hi,Devanagari,devanagari,Nirmala UI,photo,auto,1319.1,0.017543859649122806,False,1,2,57,1,undetermined,devanagari,[],0.0746,"[('devanagari', 0.2516), ('arabic', 0.1771), ('latin', 0.0)]","['devanagari', 'devanagari']",True,0,not_applicable
+hi-B2-f1-photo,hi-B2,B,hi,Devanagari,devanagari,Nirmala UI,photo,manual,201.7,0.017543859649122806,False,1,2,57,1,manual,devanagari,[],,[],"['devanagari', 'devanagari']",,0,not_applicable
+hi-B2-f1-photo,hi-B2,B,hi,Devanagari,devanagari,Nirmala UI,photo,v6,1429.7,0.9824561403508771,False,0,2,57,56,,,[],,[],[None],,0,not_applicable
+mr-B1-f1-clean,mr-B1,B,mr,Devanagari,devanagari,Nirmala UI,clean,auto,1510.4,0.07352941176470588,False,0,2,68,5,undetermined,devanagari,[],0.0407,"[('devanagari', 0.3331), ('greek', 0.2924), ('latin', 0.0)]","['devanagari', 'devanagari']",True,0,not_applicable
+mr-B1-f1-clean,mr-B1,B,mr,Devanagari,devanagari,Nirmala UI,clean,manual,168.9,0.07352941176470588,False,0,2,68,5,manual,devanagari,[],,[],"['devanagari', 'devanagari']",,0,not_applicable
+mr-B1-f1-clean,mr-B1,B,mr,Devanagari,devanagari,Nirmala UI,clean,v6,1869.7,0.9558823529411765,False,0,2,68,65,,,[],,[],"[None, None]",,0,not_applicable
+mr-B1-f1-photo,mr-B1,B,mr,Devanagari,devanagari,Nirmala UI,photo,auto,1735.2,0.47058823529411764,False,0,2,68,32,undetermined,arabic,['devanagari'],0.0946,"[('arabic', 0.0946), ('latin', 0.0), ('cjk', 0.0)]","['devanagari', 'arabic']",False,0,not_applicable
+mr-B1-f1-photo,mr-B1,B,mr,Devanagari,devanagari,Nirmala UI,photo,manual,191.5,0.058823529411764705,False,1,2,68,4,manual,devanagari,[],,[],"['devanagari', 'devanagari']",,0,not_applicable
+mr-B1-f1-photo,mr-B1,B,mr,Devanagari,devanagari,Nirmala UI,photo,v6,1538.8,0.9852941176470589,False,0,2,68,67,,,[],,[],"[None, None]",,0,not_applicable
+ne-B1-f1-clean,ne-B1,B,ne,Devanagari,devanagari,Nirmala UI,clean,auto,1439.9,0.01818181818181818,False,1,2,55,1,undetermined,devanagari,[],0.2736,"[('devanagari', 0.3837), ('cjk', 0.1101), ('latin', 0.0)]","['devanagari', 'devanagari']",True,0,not_applicable
+ne-B1-f1-clean,ne-B1,B,ne,Devanagari,devanagari,Nirmala UI,clean,manual,183.9,0.01818181818181818,False,1,2,55,1,manual,devanagari,[],,[],"['devanagari', 'devanagari']",,0,not_applicable
+ne-B1-f1-clean,ne-B1,B,ne,Devanagari,devanagari,Nirmala UI,clean,v6,2024.9,1.0,False,0,2,55,55,,,[],,[],[],,0,not_applicable
+ne-B1-f1-photo,ne-B1,B,ne,Devanagari,devanagari,Nirmala UI,photo,auto,2038.0,0.509090909090909,False,1,2,55,28,undetermined,korean,['devanagari'],0.0383,"[('korean', 0.0888), ('cjk', 0.0506), ('latin', 0.0)]","['korean', 'devanagari']",False,0,not_applicable
+ne-B1-f1-photo,ne-B1,B,ne,Devanagari,devanagari,Nirmala UI,photo,manual,241.8,0.0,True,2,2,55,0,manual,devanagari,[],,[],"['devanagari', 'devanagari']",,0,not_applicable
+ne-B1-f1-photo,ne-B1,B,ne,Devanagari,devanagari,Nirmala UI,photo,v6,1687.8,0.9636363636363636,False,0,2,55,53,,,[],,[],"[None, None]",,0,not_applicable
+ta-B1-f1-clean,ta-B1,B,ta,Tamil,tamil,Nirmala UI,clean,auto,1604.6,0.024691358024691357,False,0,2,81,2,identified,tamil,[],0.4898,"[('tamil', 0.94), ('devanagari', 0.4502), ('telugu', 0.325)]","['tamil', 'tamil']",True,0,not_applicable
+ta-B1-f1-clean,ta-B1,B,ta,Tamil,tamil,Nirmala UI,clean,manual,230.7,0.024691358024691357,False,0,2,81,2,manual,tamil,[],,[],"['tamil', 'tamil']",,0,not_applicable
+ta-B1-f1-clean,ta-B1,B,ta,Tamil,tamil,Nirmala UI,clean,v6,4168.6,0.8641975308641975,False,0,2,81,70,,,[],,[],"[None, None]",,0,not_applicable
+ta-B1-f1-photo,ta-B1,B,ta,Tamil,tamil,Nirmala UI,photo,auto,1296.3,0.024691358024691357,False,0,2,81,2,identified,tamil,[],0.4621,"[('tamil', 0.9792), ('devanagari', 0.5171), ('telugu', 0.3363)]","['tamil', 'tamil']",True,0,not_applicable
+ta-B1-f1-photo,ta-B1,B,ta,Tamil,tamil,Nirmala UI,photo,manual,320.5,0.024691358024691357,False,0,2,81,2,manual,tamil,[],,[],"['tamil', 'tamil']",,0,not_applicable
+ta-B1-f1-photo,ta-B1,B,ta,Tamil,tamil,Nirmala UI,photo,v6,3101.9,0.8641975308641975,False,0,2,81,70,,,[],,[],"[None, None]",,0,not_applicable
+te-B1-f1-clean,te-B1,B,te,Telugu,telugu,Nirmala UI,clean,auto,1461.0,0.06741573033707865,False,0,2,89,6,identified,telugu,[],0.5169,"[('telugu', 0.9646), ('greek', 0.4477), ('thai', 0.2154)]","['telugu', 'telugu']",True,0,not_applicable
+te-B1-f1-clean,te-B1,B,te,Telugu,telugu,Nirmala UI,clean,manual,236.1,0.06741573033707865,False,0,2,89,6,manual,telugu,[],,[],"['telugu', 'telugu']",,0,not_applicable
+te-B1-f1-clean,te-B1,B,te,Telugu,telugu,Nirmala UI,clean,v6,3998.9,0.9887640449438202,False,0,2,89,88,,,[],,[],[None],,0,not_applicable
+te-B1-f1-photo,te-B1,B,te,Telugu,telugu,Nirmala UI,photo,auto,1601.2,0.033707865168539325,False,0,2,89,3,identified,telugu,[],0.7193,"[('telugu', 0.9856), ('latin', 0.2663), ('greek', 0.1871)]","['telugu', 'telugu']",True,0,not_applicable
+te-B1-f1-photo,te-B1,B,te,Telugu,telugu,Nirmala UI,photo,manual,304.9,0.033707865168539325,False,0,2,89,3,manual,telugu,[],,[],"['telugu', 'telugu']",,0,not_applicable
+te-B1-f1-photo,te-B1,B,te,Telugu,telugu,Nirmala UI,photo,v6,2632.9,0.9550561797752809,False,0,2,89,85,,,[],,[],"[None, None]",,0,not_applicable
+th-B1-f1-clean,th-B1,B,th,Thai,thai,Leelawadee UI,clean,auto,1610.1,0.0,True,2,2,57,0,identified,thai,[],0.7227,"[('thai', 0.9721), ('latin', 0.2495), ('cjk', 0.0)]","['thai', 'thai']",True,0,not_applicable
+th-B1-f1-clean,th-B1,B,th,Thai,thai,Leelawadee UI,clean,manual,183.6,0.0,True,2,2,57,0,manual,thai,[],,[],"['thai', 'thai']",,0,not_applicable
+th-B1-f1-clean,th-B1,B,th,Thai,thai,Leelawadee UI,clean,v6,2195.2,0.9824561403508771,False,0,2,57,56,,,[],,[],"[None, None]",,0,not_applicable
+th-B1-f1-photo,th-B1,B,th,Thai,thai,Leelawadee UI,photo,auto,1351.2,0.017543859649122806,False,1,2,57,1,undetermined,thai,[],0.3723,"[('thai', 0.495), ('latin', 0.1227), ('greek', 0.0119)]","['thai', 'thai']",True,0,not_applicable
+th-B1-f1-photo,th-B1,B,th,Thai,thai,Leelawadee UI,photo,manual,173.3,0.017543859649122806,False,1,2,57,1,manual,thai,[],,[],"['thai', 'thai']",,0,not_applicable
+th-B1-f1-photo,th-B1,B,th,Thai,thai,Leelawadee UI,photo,v6,1378.8,0.9824561403508771,False,0,2,57,56,,,[],,[],"[None, None]",,0,not_applicable
+th-B1-f2-clean,th-B1,B,th,Thai,thai,Tahoma,clean,auto,2733.7,0.9824561403508771,False,0,2,57,56,undetermined,latin,[],0.1661,"[('latin', 0.3162), ('cyrillic', 0.1501), ('greek', 0.0334)]","['latin', 'latin']",False,0,not_applicable
+th-B1-f2-clean,th-B1,B,th,Thai,thai,Tahoma,clean,manual,218.8,0.0,True,2,2,57,0,manual,thai,[],,[],"['thai', 'thai']",,0,not_applicable
+th-B1-f2-clean,th-B1,B,th,Thai,thai,Tahoma,clean,v6,1966.2,0.9824561403508771,False,0,2,57,56,,,[],,[],"[None, None]",,0,not_applicable
+th-B1-f2-photo,th-B1,B,th,Thai,thai,Tahoma,photo,auto,2273.9,0.45614035087719296,False,1,2,57,26,undetermined,latin,['thai'],0.0661,"[('latin', 0.1183), ('cyrillic', 0.0522), ('greek', 0.0164)]","['latin', 'thai']",False,0,not_applicable
+th-B1-f2-photo,th-B1,B,th,Thai,thai,Tahoma,photo,manual,279.7,0.0,True,2,2,57,0,manual,thai,[],,[],"['thai', 'thai']",,0,not_applicable
+th-B1-f2-photo,th-B1,B,th,Thai,thai,Tahoma,photo,v6,1176.8,0.9824561403508771,False,0,2,57,56,,,[],,[],"[None, None]",,0,not_applicable
+ko-B1-f1-clean,ko-B1,B,ko,Hangul,korean,Malgun Gothic,clean,auto,1687.9,0.029411764705882353,False,1,2,34,1,identified,korean,[],0.3096,"[('korean', 0.8638), ('cjk', 0.5543), ('devanagari', 0.3552)]","['korean', 'korean']",True,0,not_applicable
+ko-B1-f1-clean,ko-B1,B,ko,Hangul,korean,Malgun Gothic,clean,manual,144.4,0.029411764705882353,False,1,2,34,1,manual,korean,[],,[],"['korean', 'korean']",,0,not_applicable
+ko-B1-f1-clean,ko-B1,B,ko,Hangul,korean,Malgun Gothic,clean,v6,2579.5,1.0,False,0,2,34,34,,,[],,[],[None],,0,not_applicable
+ko-B1-f1-photo,ko-B1,B,ko,Hangul,korean,Malgun Gothic,photo,auto,1798.9,0.4411764705882353,False,1,2,34,15,undetermined,cyrillic,['korean'],0.025,"[('cyrillic', 0.2572), ('latin', 0.2322), ('cjk', 0.1862)]","['cyrillic', 'korean']",False,0,not_applicable
+ko-B1-f1-photo,ko-B1,B,ko,Hangul,korean,Malgun Gothic,photo,manual,279.8,0.11764705882352941,False,1,2,34,4,manual,korean,[],,[],"['korean', 'korean']",,0,not_applicable
+ko-B1-f1-photo,ko-B1,B,ko,Hangul,korean,Malgun Gothic,photo,v6,1804.9,1.0,False,0,2,34,34,,,[],,[],[None],,0,not_applicable
+ko-B2-f1-clean,ko-B2,B,ko,Hangul,korean,Malgun Gothic,clean,auto,1359.7,0.0,True,2,2,39,0,identified,korean,[],0.556,"[('korean', 0.8008), ('latin', 0.2447), ('devanagari', 0.0994)]","['korean', 'korean']",True,0,not_applicable
+ko-B2-f1-clean,ko-B2,B,ko,Hangul,korean,Malgun Gothic,clean,manual,250.1,0.0,True,2,2,39,0,manual,korean,[],,[],"['korean', 'korean']",,0,not_applicable
+ko-B2-f1-clean,ko-B2,B,ko,Hangul,korean,Malgun Gothic,clean,v6,2671.1,0.8461538461538461,False,0,2,39,33,,,[],,[],"[None, None]",,0,not_applicable
+ko-B2-f1-photo,ko-B2,B,ko,Hangul,korean,Malgun Gothic,photo,auto,1366.5,0.1282051282051282,False,0,2,39,5,identified,korean,[],0.6425,"[('korean', 0.696), ('greek', 0.0535), ('latin', 0.0)]","['korean', 'korean']",True,0,not_applicable
+ko-B2-f1-photo,ko-B2,B,ko,Hangul,korean,Malgun Gothic,photo,manual,231.1,0.1282051282051282,False,0,2,39,5,manual,korean,[],,[],"['korean', 'korean']",,0,not_applicable
+ko-B2-f1-photo,ko-B2,B,ko,Hangul,korean,Malgun Gothic,photo,v6,1858.0,0.9487179487179487,False,0,2,39,37,,,[],,[],"[None, None]",,0,not_applicable
+zh-Hans-B1-f1-clean,zh-Hans-B1,B,zh-Hans,Han,cjk,Microsoft YaHei,clean,auto,1511.7,0.0,True,2,2,28,0,identified,cjk,[],0.7394,"[('cjk', 0.9996), ('latin', 0.2602), ('korean', 0.0)]","['cjk', 'cjk']",True,0,not_applicable
+zh-Hans-B1-f1-clean,zh-Hans-B1,B,zh-Hans,Han,cjk,Microsoft YaHei,clean,manual,206.1,0.0,True,2,2,28,0,manual,cjk,[],,[],"['cjk', 'cjk']",,0,not_applicable
+zh-Hans-B1-f1-clean,zh-Hans-B1,B,zh-Hans,Han,cjk,Microsoft YaHei,clean,v6,2352.5,0.0,True,2,2,28,0,,,[],,[],"[None, None]",,0,not_applicable
+zh-Hans-B1-f1-photo,zh-Hans-B1,B,zh-Hans,Han,cjk,Microsoft YaHei,photo,auto,1784.6,0.0,True,2,2,28,0,identified,cjk,[],0.8765,"[('cjk', 0.999), ('greek', 0.1224), ('latin', 0.0)]","['cjk', 'cjk']",True,0,not_applicable
+zh-Hans-B1-f1-photo,zh-Hans-B1,B,zh-Hans,Han,cjk,Microsoft YaHei,photo,manual,224.0,0.0,True,2,2,28,0,manual,cjk,[],,[],"['cjk', 'cjk']",,0,not_applicable
+zh-Hans-B1-f1-photo,zh-Hans-B1,B,zh-Hans,Han,cjk,Microsoft YaHei,photo,v6,1531.3,0.0,True,2,2,28,0,,,[],,[],"[None, None]",,0,not_applicable
+zh-Hans-B1-f2-clean,zh-Hans-B1,B,zh-Hans,Han,cjk,SimSun,clean,auto,1503.5,0.0,True,2,2,28,0,identified,cjk,[],0.6388,"[('cjk', 0.9976), ('latin', 0.3588), ('korean', 0.0)]","['cjk', 'cjk']",True,0,not_applicable
+zh-Hans-B1-f2-clean,zh-Hans-B1,B,zh-Hans,Han,cjk,SimSun,clean,manual,158.0,0.0,True,2,2,28,0,manual,cjk,[],,[],"['cjk', 'cjk']",,0,not_applicable
+zh-Hans-B1-f2-clean,zh-Hans-B1,B,zh-Hans,Han,cjk,SimSun,clean,v6,2223.8,0.0,True,2,2,28,0,,,[],,[],"[None, None]",,0,not_applicable
+zh-Hans-B1-f2-photo,zh-Hans-B1,B,zh-Hans,Han,cjk,SimSun,photo,auto,1594.3,0.03571428571428571,False,1,2,28,1,identified,cjk,[],0.8935,"[('cjk', 0.9826), ('greek', 0.0892), ('latin', 0.0)]","['cjk', 'cjk']",True,0,not_applicable
+zh-Hans-B1-f2-photo,zh-Hans-B1,B,zh-Hans,Han,cjk,SimSun,photo,manual,216.4,0.03571428571428571,False,1,2,28,1,manual,cjk,[],,[],"['cjk', 'cjk']",,0,not_applicable
+zh-Hans-B1-f2-photo,zh-Hans-B1,B,zh-Hans,Han,cjk,SimSun,photo,v6,1674.0,0.0,True,2,2,28,0,,,[],,[],"[None, None]",,0,not_applicable
+zh-Hant-B1-f1-clean,zh-Hant-B1,B,zh-Hant,Han,cjk,Microsoft JhengHei,clean,auto,2126.3,0.06060606060606061,False,1,2,33,2,identified,cjk,['latin'],0.9225,"[('cjk', 0.9368), ('latin', 0.0143), ('cyrillic', 0.0112)]","['cjk', 'cjk']",True,0,not_applicable
+zh-Hant-B1-f1-clean,zh-Hant-B1,B,zh-Hant,Han,cjk,Microsoft JhengHei,clean,manual,192.1,0.06060606060606061,False,1,2,33,2,manual,cjk,[],,[],"['cjk', 'cjk']",,0,not_applicable
+zh-Hant-B1-f1-clean,zh-Hant-B1,B,zh-Hant,Han,cjk,Microsoft JhengHei,clean,v6,3372.1,0.12121212121212122,False,0,2,33,4,,,[],,[],"[None, None]",,0,not_applicable
+zh-Hant-B1-f1-photo,zh-Hant-B1,B,zh-Hant,Han,cjk,Microsoft JhengHei,photo,auto,1338.6,0.09090909090909091,False,0,2,33,3,identified,cjk,[],0.9453,"[('cjk', 0.9802), ('devanagari', 0.0349), ('latin', 0.0)]","['cjk', 'cjk']",True,0,not_applicable
+zh-Hant-B1-f1-photo,zh-Hant-B1,B,zh-Hant,Han,cjk,Microsoft JhengHei,photo,manual,261.7,0.09090909090909091,False,0,2,33,3,manual,cjk,[],,[],"['cjk', 'cjk']",,0,not_applicable
+zh-Hant-B1-f1-photo,zh-Hant-B1,B,zh-Hant,Han,cjk,Microsoft JhengHei,photo,v6,2221.4,0.030303030303030304,False,1,2,33,1,,,[],,[],"[None, None]",,0,not_applicable
+ja-B1-f1-clean,ja-B1,B,ja,Han+Kana,cjk,Yu Gothic,clean,auto,1364.2,0.0,True,2,2,33,0,identified,cjk,[],0.9994,"[('cjk', 0.9994), ('latin', 0.0), ('korean', 0.0)]","['cjk', 'cjk']",True,0,not_applicable
+ja-B1-f1-clean,ja-B1,B,ja,Han+Kana,cjk,Yu Gothic,clean,manual,185.5,0.0,True,2,2,33,0,manual,cjk,[],,[],"['cjk', 'cjk']",,0,not_applicable
+ja-B1-f1-clean,ja-B1,B,ja,Han+Kana,cjk,Yu Gothic,clean,v6,2097.9,0.0,True,2,2,33,0,,,[],,[],"[None, None]",,0,not_applicable
+ja-B1-f1-photo,ja-B1,B,ja,Han+Kana,cjk,Yu Gothic,photo,auto,1141.9,0.0,True,2,2,33,0,identified,cjk,[],0.9957,"[('cjk', 0.9957), ('latin', 0.0), ('korean', 0.0)]","['cjk', 'cjk']",True,0,not_applicable
+ja-B1-f1-photo,ja-B1,B,ja,Han+Kana,cjk,Yu Gothic,photo,manual,182.9,0.0,True,2,2,33,0,manual,cjk,[],,[],"['cjk', 'cjk']",,0,not_applicable
+ja-B1-f1-photo,ja-B1,B,ja,Han+Kana,cjk,Yu Gothic,photo,v6,1707.8,0.0,True,2,2,33,0,,,[],,[],"[None, None]",,0,not_applicable
+ja-B1-f2-clean,ja-B1,B,ja,Han+Kana,cjk,MS Gothic,clean,auto,1431.2,0.030303030303030304,False,1,2,33,1,identified,cjk,[],0.9991,"[('cjk', 0.9991), ('latin', 0.0), ('korean', 0.0)]","['cjk', 'cjk']",True,0,not_applicable
+ja-B1-f2-clean,ja-B1,B,ja,Han+Kana,cjk,MS Gothic,clean,manual,145.3,0.030303030303030304,False,1,2,33,1,manual,cjk,[],,[],"['cjk', 'cjk']",,0,not_applicable
+ja-B1-f2-clean,ja-B1,B,ja,Han+Kana,cjk,MS Gothic,clean,v6,2377.9,0.0,True,2,2,33,0,,,[],,[],"[None, None]",,0,not_applicable
+ja-B1-f2-photo,ja-B1,B,ja,Han+Kana,cjk,MS Gothic,photo,auto,1445.9,0.030303030303030304,False,1,2,33,1,identified,cjk,[],0.998,"[('cjk', 0.998), ('latin', 0.0), ('korean', 0.0)]","['cjk', 'cjk']",True,0,not_applicable
+ja-B1-f2-photo,ja-B1,B,ja,Han+Kana,cjk,MS Gothic,photo,manual,263.8,0.030303030303030304,False,1,2,33,1,manual,cjk,[],,[],"['cjk', 'cjk']",,0,not_applicable
+ja-B1-f2-photo,ja-B1,B,ja,Han+Kana,cjk,MS Gothic,photo,v6,2234.4,0.0,True,2,2,33,0,,,[],,[],"[None, None]",,0,not_applicable
+he-B1-f1-clean,he-B1,B,he,Hebrew,,Arial,clean,auto,1702.7,0.9107142857142857,False,0,2,56,51,undetermined,thai,[],0.4115,"[('thai', 0.5845), ('greek', 0.1729), ('korean', 0.0243)]","['thai', 'thai']",,0,not_applicable
+he-B1-f1-clean,he-B1,B,he,Hebrew,,Arial,clean,v6,2072.1,0.8035714285714286,False,0,2,56,45,,,[],,[],"[None, None]",,0,not_applicable
+he-B1-f1-photo,he-B1,B,he,Hebrew,,Arial,photo,auto,2252.6,0.8035714285714286,False,0,2,56,45,undetermined,latin,[],0.4102,"[('latin', 0.5421), ('greek', 0.1318), ('cyrillic', 0.0813)]","['latin', 'latin']",,0,not_applicable
+he-B1-f1-photo,he-B1,B,he,Hebrew,,Arial,photo,v6,1703.5,0.8035714285714286,False,0,2,56,45,,,[],,[],"[None, None]",,0,not_applicable
+bn-B1-f1-clean,bn-B1,B,bn,Bengali,,Nirmala UI,clean,auto,2566.2,0.8666666666666667,False,0,2,60,52,undetermined,latin,[],0.0956,"[('latin', 0.2833), ('devanagari', 0.1877), ('cjk', 0.1415)]","['latin', 'latin']",,0,not_applicable
+bn-B1-f1-clean,bn-B1,B,bn,Bengali,,Nirmala UI,clean,v6,2326.7,0.9666666666666667,False,0,2,60,58,,,[],,[],"[None, None]",,0,not_applicable
+bn-B1-f1-photo,bn-B1,B,bn,Bengali,,Nirmala UI,photo,auto,2240.1,0.9,False,0,2,60,54,undetermined,latin,[],0.2466,"[('latin', 0.2466), ('cjk', 0.0), ('korean', 0.0)]","['latin', 'latin']",,0,not_applicable
+bn-B1-f1-photo,bn-B1,B,bn,Bengali,,Nirmala UI,photo,v6,2049.2,0.9,False,0,2,60,54,,,[],,[],"[None, None]",,0,not_applicable
+hy-B1-f1-clean,hy-B1,B,hy,Armenian,,Sylfaen,clean,auto,1364.0,0.8955223880597015,False,0,2,67,60,undetermined,latin,[],0.5994,"[('latin', 0.5994), ('cjk', 0.0), ('korean', 0.0)]","['latin', 'latin']",,0,not_applicable
+hy-B1-f1-clean,hy-B1,B,hy,Armenian,,Sylfaen,clean,v6,3034.3,0.8955223880597015,False,0,2,67,60,,,[],,[],"[None, None]",,0,not_applicable
+hy-B1-f1-photo,hy-B1,B,hy,Armenian,,Sylfaen,photo,auto,2060.5,0.8805970149253731,False,0,2,67,59,undetermined,latin,[],0.3814,"[('latin', 0.4285), ('greek', 0.0471), ('cjk', 0.0)]","['latin', 'latin']",,0,not_applicable
+hy-B1-f1-photo,hy-B1,B,hy,Armenian,,Sylfaen,photo,v6,2310.3,0.8805970149253731,False,0,2,67,59,,,[],,[],"[None, None]",,0,not_applicable
+ka-B1-f1-clean,ka-B1,B,ka,Georgian,,Sylfaen,clean,auto,2638.0,0.8382352941176471,False,0,2,68,57,undetermined,latin,[],0.6728,"[('latin', 0.6728), ('cjk', 0.0), ('korean', 0.0)]","['latin', 'latin']",,0,not_applicable
+ka-B1-f1-clean,ka-B1,B,ka,Georgian,,Sylfaen,clean,v6,2908.2,0.8529411764705882,False,0,2,68,58,,,[],,[],"[None, None]",,0,not_applicable
+ka-B1-f1-photo,ka-B1,B,ka,Georgian,,Sylfaen,photo,auto,1842.7,0.8382352941176471,False,0,2,68,57,undetermined,latin,[],0.1939,"[('latin', 0.2796), ('telugu', 0.0857), ('cjk', 0.0)]","['latin', 'latin']",,0,not_applicable
+ka-B1-f1-photo,ka-B1,B,ka,Georgian,,Sylfaen,photo,v6,1992.1,0.9264705882352942,False,0,2,68,63,,,[],,[],[None],,0,not_applicable
+am-B1-f1-clean,am-B1,B,am,Ethiopic,,Ebrima,clean,auto,2629.2,0.8222222222222222,False,0,2,45,37,undetermined,greek,[],0.2327,"[('greek', 0.3841), ('thai', 0.1514), ('cjk', 0.0479)]","['greek', 'greek']",,0,not_applicable
+am-B1-f1-clean,am-B1,B,am,Ethiopic,,Ebrima,clean,v6,2550.3,0.8222222222222222,False,0,2,45,37,,,[],,[],"[None, None]",,0,not_applicable
+am-B1-f1-photo,am-B1,B,am,Ethiopic,,Ebrima,photo,auto,2139.4,0.8444444444444444,False,0,2,45,38,undetermined,greek,[],0.2848,"[('greek', 0.3481), ('thai', 0.0633), ('cjk', 0.0429)]","['greek', 'greek']",,0,not_applicable
+am-B1-f1-photo,am-B1,B,am,Ethiopic,,Ebrima,photo,v6,2026.0,0.9111111111111111,False,0,2,45,41,,,[],,[],"[None, None]",,0,not_applicable
+km-B1-f1-clean,km-B1,B,km,Khmer,,Leelawadee UI,clean,auto,2464.0,0.9852941176470589,False,0,2,68,67,undetermined,thai,[],0.0596,"[('thai', 0.3157), ('latin', 0.2561), ('cyrillic', 0.18)]","['thai', 'thai']",,0,not_applicable
+km-B1-f1-clean,km-B1,B,km,Khmer,,Leelawadee UI,clean,v6,2455.8,0.9852941176470589,False,0,2,68,67,,,[],,[],"[None, None]",,0,not_applicable
+km-B1-f1-photo,km-B1,B,km,Khmer,,Leelawadee UI,photo,auto,1313.3,0.9852941176470589,False,0,2,68,67,undetermined,thai,[],0.1667,"[('thai', 0.5387), ('tamil', 0.372), ('latin', 0.3319)]","['thai', 'thai']",,0,not_applicable
+km-B1-f1-photo,km-B1,B,km,Khmer,,Leelawadee UI,photo,v6,1682.5,0.9852941176470589,False,0,2,68,67,,,[],,[],"[None, None]",,0,not_applicable
+lo-B1-f1-clean,lo-B1,B,lo,Lao,,Leelawadee UI,clean,auto,2306.8,0.9666666666666667,False,0,2,60,58,undetermined,latin,['thai'],0.1837,"[('latin', 0.2362), ('thai', 0.0525), ('greek', 0.0172)]","['thai', 'latin']",,0,not_applicable
+lo-B1-f1-clean,lo-B1,B,lo,Lao,,Leelawadee UI,clean,v6,1667.2,1.0,False,0,2,60,60,,,[],,[],[None],,0,not_applicable
+lo-B1-f1-photo,lo-B1,B,lo,Lao,,Leelawadee UI,photo,auto,1696.0,0.9833333333333333,False,0,2,60,59,undetermined,latin,[],0.1854,"[('latin', 0.2842), ('greek', 0.0988), ('cjk', 0.0)]","['latin', 'latin']",,0,not_applicable
+lo-B1-f1-photo,lo-B1,B,lo,Lao,,Leelawadee UI,photo,v6,1587.5,0.95,False,0,2,60,57,,,[],,[],"[None, None]",,0,not_applicable
+mix-pt-ru-f1-clean,mix-pt-ru,B,pt+ru,Mixed,latin,Arial,clean,auto,2127.3,0.0,True,3,3,114,0,identified,latin,['cyrillic'],0.3402,"[('latin', 0.6659), ('cyrillic', 0.3257), ('greek', 0.0572)]","['latin', 'cyrillic', 'latin']",True,0,not_applicable
+mix-pt-ru-f1-clean,mix-pt-ru,B,pt+ru,Mixed,latin,Arial,clean,v6,2490.6,0.21052631578947367,False,1,3,114,24,,,[],,[],"[None, None, None]",,0,not_applicable
+mix-pt-ru-f1-photo,mix-pt-ru,B,pt+ru,Mixed,latin,Arial,photo,auto,1683.7,0.0,True,3,3,114,0,identified,latin,['cyrillic'],0.3062,"[('latin', 0.6549), ('cyrillic', 0.3487), ('thai', 0.0525)]","['latin', 'cyrillic', 'latin']",True,0,not_applicable
+mix-pt-ru-f1-photo,mix-pt-ru,B,pt+ru,Mixed,latin,Arial,photo,v6,1937.8,0.19298245614035087,False,2,3,114,22,,,[],,[],"[None, None, None]",,0,not_applicable
+mix-en-el-f1-clean,mix-en-el,B,en+el,Mixed,latin,Arial,clean,auto,1760.2,0.0,True,3,3,101,0,identified,latin,['greek'],0.3521,"[('latin', 0.6845), ('greek', 0.3323), ('cyrillic', 0.0162)]","['latin', 'greek', 'latin']",True,0,not_applicable
+mix-en-el-f1-clean,mix-en-el,B,en+el,Mixed,latin,Arial,clean,v6,1887.0,0.0891089108910891,False,2,3,101,9,,,[],,[],"[None, None, None]",,0,not_applicable
+mix-en-el-f1-photo,mix-en-el,B,en+el,Mixed,latin,Arial,photo,auto,1789.5,0.0,True,3,3,101,0,identified,latin,['greek'],0.3518,"[('latin', 0.678), ('greek', 0.3262), ('cyrillic', 0.0136)]","['latin', 'greek', 'latin']",True,0,not_applicable
+mix-en-el-f1-photo,mix-en-el,B,en+el,Mixed,latin,Arial,photo,v6,1701.8,0.15841584158415842,False,2,3,101,16,,,[],,[],"[None, None, None]",,0,not_applicable
+mix-ja-ko-f1-clean,mix-ja-ko,B,ja+ko,Mixed,cjk,Malgun Gothic,clean,auto,1893.9,0.027777777777777776,False,2,3,36,1,identified,cjk,['korean'],0.3288,"[('cjk', 0.6605), ('korean', 0.3317), ('devanagari', 0.1486)]","['cjk', 'korean', 'cjk']",True,0,not_applicable
+mix-ja-ko-f1-clean,mix-ja-ko,B,ja+ko,Mixed,cjk,Malgun Gothic,clean,v6,1870.3,0.3611111111111111,False,1,3,36,13,,,[],,[],"[None, None]",,0,not_applicable
+mix-ja-ko-f1-photo,mix-ja-ko,B,ja+ko,Mixed,cjk,Malgun Gothic,photo,auto,1572.7,0.027777777777777776,False,2,3,36,1,identified,cjk,['korean'],0.5003,"[('cjk', 0.7842), ('korean', 0.2839), ('devanagari', 0.1392)]","['cjk', 'korean', 'cjk']",True,0,not_needed
+mix-ja-ko-f1-photo,mix-ja-ko,B,ja+ko,Mixed,cjk,Malgun Gothic,photo,v6,1920.7,0.3055555555555556,False,1,3,36,11,,,[],,[],"[None, None]",,0,not_needed

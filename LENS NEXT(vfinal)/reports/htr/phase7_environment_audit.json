@@ -1,0 +1,165 @@
+{
+  "generated_at": "2026-11-01T18:17:05.321424+00:00",
+  "audit_version": "phase7-env/2",
+  "project": {
+    "root": "C:\\Users\\sandr\\OneDrive\\Área de Trabalho\\LENS NEXT",
+    "shortcut": {
+      "checked": [
+        "C:\\Users\\sandr\\Desktop\\LENS_NEXT.lnk",
+        "C:\\Users\\sandr\\OneDrive\\Área de Trabalho\\LENS_NEXT.lnk",
+        "C:\\Users\\sandr\\OneDrive\\Desktop\\LENS_NEXT.lnk"
+      ],
+      "found": "C:\\Users\\sandr\\OneDrive\\Área de Trabalho\\LENS_NEXT.lnk",
+      "target": "C:\\Windows\\System32\\wscript.exe",
+      "args": "\"C:\\Users\\sandr\\OneDrive\\Área de Trabalho\\LENS NEXT\\launcher\\lens-next.vbs\"",
+      "workdir": "C:\\Users\\sandr\\OneDrive\\Área de Trabalho\\LENS NEXT"
+    },
+    "shortcut_matches_project": true,
+    "non_ascii_path": true,
+    "git_commit": "c268d257511b0371a606e3e2fd5eb638052cb526"
+  },
+  "application_runtime": {
+    "executable": "C:\\Users\\sandr\\.tatuai\\lens-next\\venv\\Scripts\\python.exe",
+    "python": "3.12.10",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "in_venv": true,
+    "packages": {
+      "paddleocr": null,
+      "paddlepaddle": null,
+      "paddlepaddle-gpu": null,
+      "paddlex": null,
+      "rapidocr": "3.10.0",
+      "onnxruntime": "1.31.1",
+      "onnxruntime-gpu": null,
+      "opencv-python-headless": "5.0.0.93",
+      "opencv-python": null,
+      "numpy": "2.5.4",
+      "pillow": "13.0.0",
+      "torch": null,
+      "pytest": "9.2.0",
+      "psutil": "7.2.2"
+    },
+    "ram_total_gb": 15.69,
+    "ram_available_gb": 4.04,
+    "cpu_logical": 12,
+    "swap_used_gb": 4.3,
+    "onnx_providers": [
+      "AzureExecutionProvider",
+      "CPUExecutionProvider"
+    ]
+  },
+  "paddle_runtime": {
+    "executable": "C:\\Users\\sandr\\LENS_ZERO_runtime\\venv-paddle312\\Scripts\\python.exe",
+    "python": "3.12.10",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "packages": {
+      "paddleocr": "3.7.0",
+      "paddlepaddle": "3.3.1",
+      "paddlepaddle-gpu": null,
+      "paddlex": "3.7.2",
+      "rapidocr": null,
+      "onnxruntime": null,
+      "onnxruntime-gpu": null,
+      "opencv-python-headless": null,
+      "opencv-python": null,
+      "numpy": "2.3.5",
+      "pillow": "13.0.0",
+      "torch": null,
+      "pytest": null,
+      "psutil": "7.2.2"
+    },
+    "paddle": "3.3.1",
+    "paddle_device": "cpu",
+    "paddle_cuda": false,
+    "available": true
+  },
+  "models": [
+    {
+      "model": "latin_PP-OCRv5_mobile_rec",
+      "size_mb": 7.8,
+      "files": 15,
+      "has_inference_json": true,
+      "has_weights": true,
+      "path": "C:\\Users\\sandr\\OneDrive\\Área de Trabalho\\LENS NEXT\\.lab_runtime\\paddlex_cache\\official_models\\latin_PP-OCRv5_mobile_rec"
+    },
+    {
+      "model": "PP-OCRv5_mobile_det",
+      "size_mb": 4.7,
+      "files": 15,
+      "has_inference_json": true,
+      "has_weights": true,
+      "path": "C:\\Users\\sandr\\OneDrive\\Área de Trabalho\\LENS NEXT\\.lab_runtime\\paddlex_cache\\official_models\\PP-OCRv5_mobile_det"
+    },
+    {
+      "model": "PP-OCRv5_server_det",
+      "size_mb": 84.3,
+      "files": 15,
+      "has_inference_json": true,
+      "has_weights": true,
+      "path": "C:\\Users\\sandr\\OneDrive\\Área de Trabalho\\LENS NEXT\\.lab_runtime\\paddlex_cache\\official_models\\PP-OCRv5_server_det"
+    },
+    {
+      "model": "PP-OCRv5_server_rec",
+      "size_mb": 81.3,
+      "files": 15,
+      "has_inference_json": true,
+      "has_weights": true,
+      "path": "C:\\Users\\sandr\\OneDrive\\Área de Trabalho\\LENS NEXT\\.lab_runtime\\paddlex_cache\\official_models\\PP-OCRv5_server_rec"
+    },
+    {
+      "model": "PP-OCRv6_medium_det",
+      "size_mb": 59.4,
+      "files": 13,
+      "has_inference_json": true,
+      "has_weights": true,
+      "path": "C:\\Users\\sandr\\OneDrive\\Área de Trabalho\\LENS NEXT\\.lab_runtime\\paddlex_cache\\official_models\\PP-OCRv6_medium_det"
+    },
+    {
+      "model": "PP-OCRv6_medium_rec",
+      "size_mb": 73.3,
+      "files": 13,
+      "has_inference_json": true,
+      "has_weights": true,
+      "path": "C:\\Users\\sandr\\OneDrive\\Área de Trabalho\\LENS NEXT\\.lab_runtime\\paddlex_cache\\official_models\\PP-OCRv6_medium_rec"
+    },
+    {
+      "model": "PP-OCRv6_small_det",
+      "size_mb": 9.6,
+      "files": 13,
+      "has_inference_json": true,
+      "has_weights": true,
+      "path": "C:\\Users\\sandr\\OneDrive\\Área de Trabalho\\LENS NEXT\\.lab_runtime\\paddlex_cache\\official_models\\PP-OCRv6_small_det"
+    },
+    {
+      "model": "PP-OCRv6_small_rec",
+      "size_mb": 20.5,
+      "files": 13,
+      "has_inference_json": true,
+      "has_weights": true,
+      "path": "C:\\Users\\sandr\\OneDrive\\Área de Trabalho\\LENS NEXT\\.lab_runtime\\paddlex_cache\\official_models\\PP-OCRv6_small_rec"
+    }
+  ],
+  "connectivity": {
+    "pypi.org": "resolve",
+    "paddleocr.bj.bcebos.com": "resolve",
+    "huggingface.co": "resolve",
+    "github.com": "resolve"
+  },
+  "hardware": {
+    "nvidia_smi": true,
+    "gpu": [
+      "NVIDIA GeForce MX550, 2048 MiB, 610.60"
+    ],
+    "disk_free_gb": 615.3,
+    "disk_total_gb": 930.1
+  },
+  "constraints": {
+    "non_ascii_path": true,
+    "ascii_short_path_used": true,
+    "tempfile_mkdtemp_patched": true,
+    "onednn_disabled": true,
+    "text_recognition_batch_size": 1,
+    "reason_onednn": "Paddle 3.3.1 falha no detector com oneDNN: ConvertPirAttribute2RuntimeAttribute not support",
+    "reason_batch": "lote 8 medido como patologicamente lento neste CPU; lote 1 é o caminho estável"
+  }
+}

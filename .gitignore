@@ -1,0 +1,54 @@
+# ---- Segredos: nunca no repositório (cada máquina tem os seus) ----
+.env
+*.env
+.env.*
+!.env.example
+api_key.txt
+*.dpapi
+
+# ---- Dados pessoais e de execução ----
+tatuai-ocr/data/
+tatuai-ocr/camera/captures/
+*.db
+*.db-journal
+*.sqlite3
+history.jsonl
+*.log
+*_pid.txt
+
+# ---- Ambientes, dependências e builds (recriados pelo instalar.ps1) ----
+.venv/
+.venv*/
+venv/
+env/
+node_modules/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+build/
+dist/
+tatuai-build/
+*.spec
+
+# ---- LENS NEXT: dados de laboratório e cache de pesos ----
+LENS NEXT(vfinal)/var/
+LENS NEXT(vfinal)/lab/data/
+LENS NEXT(vfinal)/lab/runs/
+LENS NEXT(vfinal)/lab/.venv/
+LENS NEXT(vfinal)/corpus/
+LENS NEXT(vfinal)/.lab_runtime/
+*.onnx
+*.pth
+*.part
+
+# ---- Ferramentas locais e sistema ----
+.claude/
+.idea/
+.vscode/
+Thumbs.db
+desktop.ini
+.DS_Store
