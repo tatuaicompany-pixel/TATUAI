@@ -17,6 +17,9 @@ param(
     [switch]$SemAuditivo,
     [switch]$SemExecutavel,
     [switch]$SemAtalho,
+    # Sem perguntas (teste automático): o administrador do EduTrack vem de ADMIN_EMAIL/ADMIN_PASSWORD e a
+    # chave da Groq de GROQ_API_KEY; o que faltar fica para depois.
+    [switch]$NaoInterativo,
     # Pasta do build (venv + executável). Padrão: %USERPROFILE%\tatuai-build (caminho curto: o torch
     # estoura o limite de 260 caracteres do Windows em pastas profundas).
     [string]$BuildDir = ""
@@ -36,15 +39,41 @@ function Have([string]$cmd) { [bool](Get-Command $cmd -ErrorAction SilentlyConti
 function Refresh-Path {
     $env:Path = [Environment]::GetEnvironmentVariable("Path", "Machine") + ";" + [Environment]::GetEnvironmentVariable("Path", "User")
 }
-function Winget-Install([string]$id) {
-    if (-not (Have winget)) {
-        throw "winget não encontrado. Instale o 'Instalador de Aplicativo' pela Microsoft Store, ou instale $id manualmente e rode de novo."
-    }
-    Write-Host "    instalando $id (o Windows pode pedir permissão de administrador)..."
-    winget install --id $id -e --accept-package-agreements --accept-source-agreements --silent --disable-interactivity
-    # -1978335189 = já instalado / nada a atualizar
-    if ($LASTEXITCODE -ne 0 -and $LASTEXITCODE -ne -1978335189) { throw "winget falhou ao instalar $id (código $LASTEXITCODE)." }
+$Interativo = [Environment]::UserInteractive -and -not $NaoInterativo
+$ProgressPreference = "SilentlyContinue"  # a barra de progresso do Invoke-WebRequest deixa o download 10x mais lento
+[Net.ServicePointManager]::SecurityProtocol = [Net.ServicePointManager]::SecurityProtocol -bor [Net.SecurityProtocolType]::Tls12
+
+function Download-Run([string]$url, [string]$file, [string]$exe, [string]$arguments) {
+    $path = Join-Path $env:TEMP $file
+    Write-Host "    baixando $url ..."
+    Invoke-WebRequest -Uri $url -OutFile $path -UseBasicParsing
+    $p = Start-Process -FilePath $exe -ArgumentList $arguments.Replace("{file}", "`"$path`"") -Wait -PassThru
+    if ($p.ExitCode -ne 0 -and $p.ExitCode -ne 3010) { throw "Instalação de $file falhou (código $($p.ExitCode))." }
+    Remove-Item $path -ErrorAction SilentlyContinue
     Refresh-Path
+}
+# Pelo winget quando existir; senão (Windows Sandbox, Windows sem a Microsoft Store), direto do site oficial.
+function Install-Python312 {
+    if (Have winget) {
+        Write-Host "    instalando Python 3.12 pelo winget..."
+        winget install --id Python.Python.3.12 -e --scope user --accept-package-agreements --accept-source-agreements --silent --disable-interactivity
+        Refresh-Path
+        if (Find-Python312) { return }
+    }
+    Download-Run "https://www.python.org/ftp/python/3.12.10/python-3.12.10-amd64.exe" "python-3.12.10-amd64.exe" `
+        "{file}" "/quiet InstallAllUsers=0 PrependPath=1 Include_launcher=1 Include_test=0"
+}
+function Install-NodeLts {
+    if (Have winget) {
+        Write-Host "    instalando Node.js LTS pelo winget (o Windows pode pedir permissão de administrador)..."
+        winget install --id OpenJS.NodeJS.LTS -e --accept-package-agreements --accept-source-agreements --silent --disable-interactivity
+        Refresh-Path
+        if (Find-Npm) { return }
+    }
+    $index = Invoke-RestMethod -Uri "https://nodejs.org/dist/index.json" -UseBasicParsing
+    $lts = $index | Where-Object { $_.lts } | Select-Object -First 1
+    $msi = "node-$($lts.version)-x64.msi"
+    Download-Run "https://nodejs.org/dist/$($lts.version)/$msi" $msi "msiexec.exe" "/i {file} /qn /norestart"
 }
 # Roda um comando nativo só pelo código de saída. No PowerShell 5.1, redirecionar o stderr de um .exe com
 # $ErrorActionPreference = "Stop" interrompe o script na primeira linha de erro (ex.: import que falha).
@@ -91,14 +120,14 @@ Ok "Windows $([Environment]::OSVersion.Version) 64 bits; repositório em $repo"
 # ------------------------------------------------------------------ Python e Node
 Step "Python 3.12"
 $py = Find-Python312
-if (-not $py) { Winget-Install "Python.Python.3.12"; $py = Find-Python312 }
+if (-not $py) { Install-Python312; $py = Find-Python312 }
 if (-not $py) { throw "Python 3.12 não foi encontrado depois da instalação. Instale pelo python.org e rode de novo." }
 Ok $py
 
 if (-not $SemAuditivo) {
     Step "Node.js (site do EduTrack)"
     $npm = Find-Npm
-    if (-not $npm) { Winget-Install "OpenJS.NodeJS.LTS"; $npm = Find-Npm }
+    if (-not $npm) { Install-NodeLts; $npm = Find-Npm }
     if (-not $npm) { throw "Node.js não foi encontrado depois da instalação. Instale pelo nodejs.org (LTS) e rode de novo." }
     $env:Path = (Split-Path $npm) + ";" + $env:Path
     Ok $npm
@@ -151,7 +180,10 @@ if (-not $SemAuditivo) {
         if ($LASTEXITCODE -ne 0) { throw "Falha ao cadastrar as matérias do EduTrack." }
         $check = Invoke-Quiet { & $venvPy -c "from sqlalchemy import select; from app.db.session import SessionLocal; from app.models import User; db=SessionLocal(); print(bool(db.scalar(select(User).where(User.role=='admin'))))" }
         if ("$($check.out)".Trim() -ne "True") {
-            if ([Environment]::UserInteractive) {
+            if ($env:ADMIN_EMAIL -and $env:ADMIN_PASSWORD) {
+                & $venvPy -m app.seed.admin --email $env:ADMIN_EMAIL --name "Administrador"
+                if ($LASTEXITCODE -ne 0) { throw "Falha ao criar o administrador do EduTrack." }
+            } elseif ($Interativo) {
                 Write-Host "    Crie o administrador do EduTrack (é o login das legendas)."
                 $email = Read-Host -Prompt "    E-mail do administrador"
                 $env:ADMIN_PASSWORD = Read-Secret "    Senha do administrador (não aparece ao digitar)"
@@ -178,7 +210,7 @@ if (-not $SemAuditivo) {
     $hasKey = (Test-Path $whisperEnv) -and ((Get-Content $whisperEnv) -match "^GROQ_API_KEY=\S+")
     if ($hasKey -or $env:GROQ_API_KEY) {
         Ok "já configurada"
-    } elseif ([Environment]::UserInteractive) {
+    } elseif ($Interativo) {
         $key = Read-Secret "    Cole a chave da Groq (gsk_...) ou deixe vazio para colocar depois"
         if ($key) {
             $lines = Get-Content (Join-Path $whisper "backend\.env.example") | ForEach-Object {
